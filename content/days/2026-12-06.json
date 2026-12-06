@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-06",
+  "cards": [
+    {
+      "title": "The Discovery of India",
+      "author": "Jawaharlal Nehru",
+      "origin": "India",
+      "era": "1946",
+      "cat": "arts",
+      "learnings": [
+        "A culture is like an old manuscript, written over many times, with every layer still faintly visible beneath the new.",
+        "Even in a prison cell, you can travel far by studying the long story of the people you come from.",
+        "Keep a scientific temper: test ideas against evidence, stay open to change, and let curiosity outlive old certainties."
+      ],
+      "try": "Ask an elder in your family one question about how life was when they were young, and write down their answer."
+    },
+    {
+      "title": "Gift from the Sea",
+      "author": "Anne Morrow Lindbergh",
+      "origin": "USA",
+      "era": "1955",
+      "cat": "mind",
+      "learnings": [
+        "A full life needs empty spaces too; regular time alone refills what daily giving slowly drains away.",
+        "Simplify what you own and what you carry, and you make room for attention, rest and real conversation.",
+        "Relationships move like tides, with closeness and distance in turn; neither phase means something is broken."
+      ],
+      "try": "Set aside fifteen minutes today with no phone and no task, and simply sit somewhere quiet by yourself."
+    },
+    {
+      "title": "The Courage to Be Disliked",
+      "author": "Ichiro Kishimi & Fumitake Koga",
+      "origin": "Japan",
+      "era": "2013",
+      "cat": "dev",
+      "learnings": [
+        "Your past explains you but does not decide you; what matters is the purpose you choose now.",
+        "Separate your tasks from other people's: how they judge your choices is their task, not yours.",
+        "Freedom has a price: living by your own values means accepting that some people will not like you."
+      ],
+      "try": "Notice one worry today about someone's opinion of you, and ask whose task it really is."
+    }
+  ],
+  "reads": [
+    {
+      "id": "anger-2026-12-06",
+      "cat": "mind",
+      "scene": "mind",
+      "title": "From fire to lamp",
+      "sub": "Anger through Seneca, Shantideva, Thich Nhat Hanh, Rosenberg, Goleman and Chemaly",
+      "books": [
+        "On Anger — Seneca",
+        "The Way of the Bodhisattva — Shantideva",
+        "Anger — Thich Nhat Hanh",
+        "Nonviolent Communication — Marshall B. Rosenberg",
+        "Emotional Intelligence — Daniel Goleman",
+        "Rage Becomes Her — Soraya Chemaly"
+      ],
+      "sections": [
+        [
+          "The oldest visitor",
+          "Anger is one of the oldest visitors in the human house. It arrives quickly, it speaks loudly, and it usually leaves something broken behind: a harsh word to a child, a message we wish we had never sent, a friendship that cools for years over a single afternoon. Almost everyone has felt it rise in the chest like heat, and almost everyone has later looked back and wondered who that person was.",
+          "Yet anger is not simply a villain. It is also the feeling that tells us a line has been crossed, that something we value is under threat, that a wrong should be put right. A world without any anger would be a world where injustice met no resistance. The question that the wisest books ask is not how to kill anger, but how to understand it well enough that it stops ruling us and starts informing us.",
+          "This read brings together six very different guides: a Roman statesman, an Indian Buddhist monk, a Vietnamese Zen teacher, an American psychologist of conversation, a science writer on emotional intelligence, and a contemporary writer on women's anger. They disagree on some points, which is useful. Between them, they offer a map of the fire and some ways to carry a lamp instead of a torch."
+        ],
+        [
+          "Seneca: a brief madness",
+          "In the first century, Seneca wrote a long essay called On Anger, addressed to his brother Novatus, who had asked how this passion might be calmed. Seneca's answer is uncompromising. He describes anger as a short burst of madness: it ignores reason, refuses advice, and is so eager to punish that it often harms the angry person more than the target. He paints its face in vivid detail, the flushed skin, the trembling lips, the clenched hands, as if to say: look at yourself in this state, and ask whether this is who you want to be.",
+          "Seneca also argues directly against an older view, associated with Aristotle, that a measured dose of anger can be useful, for example to give a soldier courage. For Seneca, anger is an unreliable servant that soon becomes the master. Courage, justice and firmness can all be practised calmly. A judge who punishes in rage is no longer a judge.",
+          "His most practical advice is about time. The best remedy for anger, he says, is delay. The first impulse is the strongest and the least wise; if we can wait, the heat fades and judgment returns. He also recommends a nightly habit: before sleep, review the day, notice where you lost your temper and why, and resolve gently to do better. Seneca does not scold himself in this review. He treats it like a calm conversation with a friend who wants him to grow."
+        ],
+        [
+          "Shantideva: the stick and the hand",
+          "Around the eighth century in India, the monk Shantideva composed The Way of the Bodhisattva, a guide to living for the good of all beings. Its sixth chapter, on patience, is one of the most searching examinations of anger ever written. Shantideva treats anger as the most destructive of inner states, capable of burning up in a moment the goodness built over a long time.",
+          "One of his best-known arguments is simple and almost mathematical. If a problem can be fixed, there is no need to be upset; just fix it. If it cannot be fixed, being upset adds nothing except more suffering. Either way, anger does not help. It is a small piece of logic, but repeated often it begins to loosen the grip of resentment.",
+          "He offers another striking image. When someone strikes us with a stick, we do not become angry at the stick, because the stick is moved by the hand. But the hand, too, is moved by the person's anger. So if we must be angry at something, Shantideva suggests, we should be angry at anger itself, the force that drives people to harm. This does not excuse cruelty, but it shifts our attention from the person to the cause.",
+          "Most radically, Shantideva says that the people who provoke us are our teachers. Without them, we would never get to practise patience. A difficult colleague or a rude stranger becomes, in this view, an unexpected opportunity, a gym for the heart. This is not easy advice, and he knows it. That is why he calls patience the hardest of practices."
+        ],
+        [
+          "Thich Nhat Hanh: holding the crying baby",
+          "Thich Nhat Hanh's book Anger, published in 2001, carries Buddhist insight into ordinary family life. His central image is gentle. When anger arises, he says, treat it like a crying baby. A mother does not shout at a crying child or throw it away; she picks it up and holds it with tenderness until it calms. In the same way, we can hold our anger with mindful breathing, without suppressing it and without acting on it.",
+          "He insists that anger is not an enemy to be destroyed but a part of us that needs care. Like compost, it can become something nourishing if handled patiently. He also notices that anger is usually connected to suffering: the person who hurt us is often in pain themselves, and so are we. Seeing this does not mean ignoring harm. It means looking deeply enough to see that both sides are caught in the same fire.",
+          "His practices are concrete. Breathe consciously before speaking. Go for a slow walk and let the body cool the mind. Within a set time, tell the person you are angry, explain that you are suffering, and ask for help in understanding what happened, rather than staying silent and proud. For couples and families, he suggests a kind of peace agreement: both agree not to speak or act in anger, and to return to the matter when calmer."
+        ],
+        [
+          "Marshall Rosenberg: the need beneath the heat",
+          "Marshall Rosenberg, the American psychologist who developed Nonviolent Communication, approached anger from the angle of language. His book of that name, first published in 1999, teaches a four-part way of speaking: describe what you observe without judging it, name what you feel, identify the need behind the feeling, and make a clear request.",
+          "Rosenberg's key point about anger is that other people's actions are the trigger, but not the cause. The cause, he argues, lies in our thinking, especially in thoughts about what others should or should not have done. When we think the other person is selfish, lazy or careless, the anger flares. When we look beneath that judgment, we usually find an unmet need: for respect, rest, fairness, help or safety.",
+          "He did not ask people to swallow their anger. Instead, he suggested expressing it more fully, by translating it into the feelings and needs underneath. Instead of telling a housemate that they never think of anyone else, we might say that we came home tired, saw the dishes still in the sink, felt discouraged, and need some sharing of the work. The anger is honoured, but it now carries information instead of an attack. People can respond to a need far more easily than to a verdict on their character."
+        ],
+        [
+          "Daniel Goleman: when the alarm takes over",
+          "Daniel Goleman's Emotional Intelligence, published in 1995, popularised a way of understanding anger through the brain. He described how an ancient alarm system can react to a perceived threat before the thinking parts of the brain have fully caught up. In those moments, we may say or do things that our calmer self would never choose. Goleman called this an emotional hijacking.",
+          "One of his most useful observations concerns the idea of venting. Many people believe that letting anger out, by shouting or hitting a pillow, will release it and leave us calmer. Goleman reviewed research suggesting the opposite: venting in anger often prolongs and intensifies the feeling, because it keeps feeding the stream of angry thoughts. Each new thought adds fuel, and the body stays aroused.",
+          "What helps, according to the research he describes, is a combination of cooling down physically, for example by taking time away or walking, and changing the story we tell ourselves about what happened. If we discover that a driver who cut us off was rushing to a hospital, the anger can drain away in seconds. We rarely have such complete information, but we can practise asking whether there might be another explanation. Emotional intelligence, in his sense, is less about feeling less and more about steering well."
+        ],
+        [
+          "Soraya Chemaly: anger as a signal of injustice",
+          "The older books on this list focus mostly on calming anger. Soraya Chemaly's Rage Becomes Her, published in 2018, adds an important counterweight. Writing about women's anger in particular, she argues that many people, especially women and girls, are taught from childhood that their anger is unattractive, unreasonable or dangerous, while the same emotion in others may be accepted or even admired.",
+          "Chemaly's point is not that anger should be let loose without thought. It is that anger often carries real knowledge about unfairness, and that suppressing it can turn it inward, into exhaustion, self-doubt or silence. When anger is denied any legitimate outlet, the problems it points to also go unaddressed.",
+          "Read alongside the contemplative authors, her book sharpens a distinction they also make: the difference between the energy of anger and the actions we take with it. Anger at injustice can fuel careful, sustained work for change. What it should not do is turn into contempt, cruelty or revenge. Gandhi, King and many others showed that deep moral anger can be channelled into firm, disciplined and nonviolent action."
+        ],
+        [
+          "Common traps and misunderstandings",
+          "The first trap is believing that a calm person never feels anger. None of these authors claims that. Seneca, Shantideva and Thich Nhat Hanh all describe anger arising in themselves. The practice is about what happens next, not about never feeling the spark.",
+          "The second trap is confusing calm with suppression. Pushing anger down while smiling politely is not peace; it is postponement. The feeling may leak out later as sarcasm, coldness or sudden explosions. Holding anger with awareness, as Thich Nhat Hanh describes, is different from pretending it is not there.",
+          "The third trap is the venting myth. Shouting into a pillow or ranting to a friend for an hour may feel satisfying, but it often rehearses the anger rather than resolving it. Talking can help, but it helps most when it moves towards understanding and needs, not towards ever more vivid accounts of the other person's faults.",
+          "The fourth trap is using spiritual language to avoid real problems. Saying that the person who wronged us is our teacher can be a profound insight, but it should not become a reason to tolerate ongoing harm. Patience and boundaries belong together. It is possible to forgive, understand and still say clearly: this must stop.",
+          "The fifth trap is thinking that anger always means you are right. Strength of feeling is not proof. Sometimes anger points to a genuine wrong; sometimes it points to tiredness, hunger, fear or a misunderstanding. Rosenberg's question, what need is behind this, helps us tell the difference."
+        ],
+        [
+          "What the books agree on",
+          "Despite their different centuries and cultures, these authors share several insights. Anger begins with a judgment, a story that we have been wronged, and stories can be examined. The first moments are the most dangerous, so time and breath are powerful allies. Anger is rarely alone; beneath it there is often hurt, fear or an unmet need. And the person who acts in anger usually suffers along with the person who receives it.",
+          "They also share a quiet confidence that change is possible. Seneca believed reason could be trained. Shantideva believed patience could be cultivated like a muscle. Thich Nhat Hanh believed mindfulness could transform anger the way a gardener transforms waste into soil. Rosenberg and Goleman believed new habits of thinking and speaking could be learned at any age. None of them saw a hot temper as a fixed destiny."
+        ],
+        [
+          "A seven-day practice",
+          "Day one: simply notice. Each time you feel irritation or anger today, name it silently, and note where you feel it in the body. Do not try to change anything yet.",
+          "Day two: practise delay. When anger rises, take three slow breaths before saying anything. If you can, wait ten minutes before replying to any message that upsets you.",
+          "Day three: find the need. After one moment of anger, ask yourself what you were needing in that moment: respect, rest, help, fairness or something else. Write it down in a single line.",
+          "Day four: question the story. Pick one recent irritation and imagine two other explanations for the other person's behaviour that would make it less personal.",
+          "Day five: speak from the need. In one small situation, try saying what you observed, how you felt and what you need, followed by a simple request, without blame.",
+          "Day six: hold the baby. When anger comes, put a hand on your chest, breathe, and treat the feeling with the same patience you would show a crying child. Take a short walk if possible.",
+          "Day seven: evening review. Before sleep, look back over the week as Seneca did, without harshness. Where did anger help you see something true? Where did it lead you astray? What will you carry forward?",
+          "Anger will still visit. It is part of being human. But with practice, it can become less like a fire that burns down the house and more like a lamp that shows us what needs attention. That is the quiet gift these books offer: not a life without heat, but a life where the heat serves wisdom."
+        ]
+      ]
+    }
+  ]
+}
