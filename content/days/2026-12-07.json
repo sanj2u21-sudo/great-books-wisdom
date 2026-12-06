@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-07",
+ "cards": [
+  {
+   "title": "Thirukkural",
+   "author": "Thiruvalluvar",
+   "origin": "India (Tamil)",
+   "era": "Ancient; date debated",
+   "cat": "dev",
+   "learnings": [
+    "Kind words cost nothing, so choosing harsh ones is like picking unripe fruit when ripe fruit is within reach.",
+    "Learning matters most when it changes how you live, not only what you can say.",
+    "A small kindness given at the right moment can be larger than the world to the one who receives it."
+   ],
+   "try": "Before one difficult message or conversation today, replace the sharpest word you planned to use with a kinder, equally honest one."
+  },
+  {
+   "title": "Unbowed",
+   "author": "Wangari Maathai",
+   "origin": "Kenya",
+   "era": "2006",
+   "cat": "work",
+   "learnings": [
+    "A movement that changes a country can begin with a few seedlings and people willing to water them.",
+    "You do not need to be an expert to begin caring for the place where you live.",
+    "Setbacks are part of meaningful work; what counts is getting up and returning to it."
+   ],
+   "try": "Water a plant, pick up litter or tend one small patch of your neighbourhood for ten minutes today."
+  },
+  {
+   "title": "Make It Stick",
+   "author": "Peter C. Brown, Henry L. Roediger III & Mark A. McDaniel",
+   "origin": "USA",
+   "era": "2014",
+   "cat": "learn",
+   "learnings": [
+    "Rereading feels like learning, but pulling an idea out of your own memory is what makes it last.",
+    "When learning feels slow and effortful, it may be going deeper than when it feels easy.",
+    "Leave a little time to forget between practice sessions, and each return will strengthen what you know."
+   ],
+   "try": "Close something you read today and write down its three main ideas from memory before checking."
+  }
+ ],
+ "reads": [
+  {
+   "id": "ageing-well-2026-12-07",
+   "cat": "mind",
+   "scene": "work",
+   "title": "The long golden light",
+   "sub": "Ageing well through Cicero, Kenkō, Erikson, Scott-Maxwell, Beauvoir, Gawande and Levy",
+   "books": [
+    "On Old Age — Cicero",
+    "Essays in Idleness — Yoshida Kenkō",
+    "The Life Cycle Completed — Erik H. Erikson",
+    "The Measure of My Days — Florida Scott-Maxwell",
+    "The Coming of Age — Simone de Beauvoir",
+    "Being Mortal — Atul Gawande",
+    "Breaking the Age Code — Becca Levy"
+   ],
+   "sections": [
+    [
+     "The stranger in the photograph",
+     "Most of us meet our own ageing by accident. A photograph arrives from a family wedding, and for half a second we wonder who that older person is, standing where we stood. Or a young man on the bus offers us his seat, and we look behind us to see whom he means. Inside, we feel much as we always have. Outside, time has been quietly at work.",
+     "We are taught a great deal about growing up and very little about growing old. Advertisements treat age as a fault to be repaired. Birthday cards treat it as a joke. Families sometimes treat it as a subject to be postponed. Yet everyone who is lucky enough to keep living is ageing, whether they are twenty-five or eighty-five. It is the one journey we are all already on.",
+     "The seven books in this read come from ancient Rome, medieval Japan, modern Europe and America, with a visit to a farming village in Maharashtra. They do not agree on everything. Some are cheerful and some are angry. Together they suggest that ageing well has less to do with staying young than with staying present, connected and fully ourselves."
+    ],
+    [
+     "Cicero: answering the four complaints",
+     "In 44 BCE the Roman statesman Cicero was in his early sixties. His political world was collapsing, and he had recently lost his beloved daughter. In that dark season he wrote a small, sunny book about old age. He gave the speaking part to Cato the Elder, imagined at eighty-four, in conversation with two admiring younger men.",
+     "Cato considers four common complaints: that age takes us away from useful work, weakens the body, removes our pleasures, and brings death near. He answers each patiently. Useful work changes its form, he says. On a ship, the young climb the masts while the old helmsman sits quietly at the stern, and nobody thinks the helmsman is doing nothing. Judgement, experience and counsel are work too.",
+     "As for strength, he suggests using what we have rather than mourning what we had. A young man does not grieve because he lacks the strength of a bull. Nor does the loss of some appetites trouble Cato much, because it leaves more room for conversation, study and the garden. He is especially happy talking about farming, and he admires old farmers who plant trees whose fruit they will never taste.",
+     "Cicero's most useful insight may be that the faults we blame on age are often faults of character. A bitter person can be bitter at thirty. The habits we practise now, such as patience, interest in others and a love of learning, are the ones we will live among later. Preparation for old age begins long before it arrives."
+    ],
+    [
+     "Kenkō: the moon behind the clouds",
+     "Around 1330 a Japanese Buddhist monk named Yoshida Kenkō wrote a collection of short, wandering reflections that became one of the most loved books in Japan. He writes about gossip, architecture, manners, drinking and death, often on neighbouring pages. Beneath it all runs one quiet conviction: things are precious because they do not last.",
+     "Kenkō asks why we should admire cherry blossoms only in full bloom, or the moon only when the sky is clear. There is a deeper feeling, he thinks, in branches about to flower, in a garden scattered with fallen petals, in a moon half hidden by cloud. Beginnings and endings have a beauty that the perfect middle cannot offer. Applied to a human life, this is a gentle revolution. It means our peak is not the only part worth looking at.",
+     "He also noticed something lovely about the seasons. Old leaves do not fall first and then make way for buds. New growth is already pressing from within while the old leaf hangs on. Change does not wait politely for one thing to finish before another begins. In the same way, something new may be forming in us at the very time we feel only loss.",
+     "Kenkō was no flawless guide. In one passage he claims, rather grandly, that it is best to die before forty, when one can still do so gracefully. He himself went on to live for many years beyond that birthday. Perhaps life persuaded him to stay for the falling petals."
+    ],
+    [
+     "Erikson: the work that each age brings",
+     "The psychologist Erik Erikson changed how we think about growth by insisting that it never stops. Childhood is not the whole story. In The Life Cycle Completed, published in 1982 when he was around eighty, he looked back over his famous map of eight stages, each with its own inner tension to work through.",
+     "In the long middle of adulthood, the tension is between generativity and stagnation. Generativity is the wish to care for what will outlive us. It may mean raising children, but it can equally mean teaching an apprentice, building an institution, tending a craft or welcoming a newcomer. Without it, Erikson felt, people can become their own only project, and slowly grow bored with it.",
+     "In later life the tension is between integrity and despair. Integrity here does not mean honesty alone. It means being able to look at our one life, with its wrong turns and unfinished corners, and accept it as ours. Despair is the feeling that it went wrong and there is no time to begin again. Erikson did not imagine that a wise person never feels despair. Wisdom grows when we hold both feelings and let acceptance carry slightly more weight.",
+     "After his death, his wife and lifelong collaborator Joan Erikson added new chapters, written in her nineties. She described a ninth stage, in which the body becomes less reliable and old questions about trust and independence return. Her honesty is refreshing. Growth continues, she suggests, but it can ask for a new kind of courage each day."
+    ],
+    [
+     "Scott-Maxwell: the fire that surprised her",
+     "Florida Scott-Maxwell had already lived several lives by the time she was eighty-two. Born in Florida, she had been an actress, a writer, a campaigner for women's right to vote and, from middle age, a psychologist who had trained with Carl Jung. In her eighties, living alone in a flat, she began to keep a private notebook. It was published in 1968 as The Measure of My Days.",
+     "She had expected old age to be calm. Instead she found it passionate. Her convictions burned more strongly than before, even as her body tired more quickly. She wanted to put the world right and then had to sit down. She writes about this comic mismatch with great charm, and it overturns the idea that older people have faded into mildness. A quiet face may hide a very lively interior.",
+     "She is equally honest about dependence, pain and the fear of being a burden. After an operation, she describes the fierce delight of regaining small freedoms. Ordinary independence, such as managing one's own morning, becomes a triumph.",
+     "Her deepest idea is about ownership. She believed we become whole by claiming everything that has happened to us, including what we did badly and what we wish had been different. Nothing has to be edited out. This is close to Erikson's integrity, but seen from the inside: not a theory, but a woman at a desk, gathering up the pieces of her life and recognising each one as her own."
+    ],
+    [
+     "Beauvoir: what a society owes its elders",
+     "Simone de Beauvoir would have distrusted a read like this one if it stopped at inner attitude. When she published The Coming of Age in 1970, at sixty-two, she wanted to break what she saw as a conspiracy of silence. She gathered history, anthropology, literature and social research to show how differently the old have been treated, and how often they have been treated badly.",
+     "She pointed out that Cicero's dignified old men were wealthy and powerful. Serenity is easier with land, servants and an audience. For a labourer worn out by decades of hard work and then discarded, advice about noble leisure can sound like an insult. How a society treats people who can no longer produce, she argued, reveals what it thought of them all along.",
+     "Beauvoir also described the strangeness of learning our age from other people's eyes. We rarely feel old from within; the news reaches us from outside. Her answer is not to deny it but to keep living towards something. Later life stays meaningful when we remain devoted to people, to causes, to creative or intellectual work, and when we still care enough to be moved by love, friendship and indignation.",
+     "So her book asks two things of us. Personally, keep your projects alive. Collectively, help build a world in which everyone has the security, company and respect that make such projects possible."
+    ],
+    [
+     "Gawande: what matters to you now?",
+     "The surgeon Atul Gawande opens a window between two worlds in Being Mortal, published in 2014. His grandfather, a farmer in a village in Maharashtra, lived to nearly one hundred and ten. He ate at the head of the family, was consulted on important matters and still insisted on inspecting his fields. He needed daily help, and the family around him gave it. In America, Gawande saw many elders with far less need placed in institutions that organised their days for them.",
+     "He does not romanticise the village. Such care often rested on the unpaid labour of particular relatives, and both young and old have often chosen more independence when they could afford it. His point is that longer lives need new arrangements, and that safety alone is too small a goal. People also want purpose, privacy and some say in how the day goes.",
+     "One of his most cheerful stories concerns a doctor named Bill Thomas, who filled a nursing home with plants, dogs, cats and about a hundred birds. There was chaos at first. Then withdrawn residents began to speak, walk and volunteer to look after the animals. Being needed had woken something up.",
+     "Gawande learned, partly through his own father's illness, to ask simple questions. What do you understand about what is happening? What do you fear? What do you hope for? What would you not want to give up? These questions are not only for hospitals. Asked early and lovingly at a kitchen table, they can spare a family years of guessing."
+    ],
+    [
+     "Levy, and the traps in how we think about age",
+     "Becca Levy, a professor at Yale, studies what our beliefs about age do to us. In Breaking the Age Code, published in 2022, she describes research in which people who held more positive views of their own ageing lived, at the midpoint, about seven and a half years longer than those with more negative views. Such a study shows a link and not a guarantee, and nobody should be blamed for falling ill. Still, it suggests that the stories we absorb are not harmless.",
+     "The first trap, then, is believing the joke. Every time we explain a lost key as a sign of age, we rehearse a story. Young people lose keys too. Levy encourages us to notice such messages, to see that they come from the culture rather than from the truth about us, and to question them.",
+     "The second trap is the opposite: compulsory youthfulness. If ageing well means running marathons at eighty, then most people will fail at it. Scott-Maxwell at her desk was ageing well. So is someone who receives help with grace.",
+     "The third trap is assuming that years automatically bring wisdom. They bring experience. Wisdom needs reflection, and the willingness to be corrected by someone younger. The fourth is postponement, the belief that closeness, rest or apology can wait for retirement. Kenkō would smile sadly at that. He warned that death does not always approach from the front, where we are watching for it."
+    ],
+    [
+     "Seven days of growing older on purpose",
+     "These small practices suit any age. Take one a day, and keep whichever one stays with you.",
+     "Day one: notice the story. Write down the first five words that come to mind when you think of an old person. Look at them kindly, and add two that describe an elder you admire. Day two: ask an older person about a decision they made at your age, and listen without hurrying.",
+     "Day three: plant a tree you may not sit under. Teach someone a skill, record a family recipe, or label the people in an old photograph. Day four: claim a chapter. Choose one period of your life you usually skip over, and write a few lines about what it gave you as well as what it cost.",
+     "Day five: look at something past its peak, such as a fading flower or an evening sky, and stay with it for five minutes. Day six: begin something. Read the first page of a difficult book, or learn ten words of a new language. Day seven: share one of Gawande's questions with someone you love, and offer your own answer too.",
+     "Evening light does not compete with noon. It falls at a lower angle, touches things that noon passes over, and shows the texture of the hills. Perhaps our later years can be like that: not a dimming, but a different way of seeing. And today, whatever your age, is a good day to start learning how to look."
+    ]
+   ]
+  }
+ ]
+}
