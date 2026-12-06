@@ -1,0 +1,228 @@
+{
+ "cards": [
+  {
+   "title": "Meditations",
+   "author": "Marcus Aurelius"
+  },
+  {
+   "title": "Letters from a Stoic",
+   "author": "Seneca"
+  },
+  {
+   "title": "The Analects",
+   "author": "Confucius"
+  },
+  {
+   "title": "Tao Te Ching",
+   "author": "Laozi"
+  },
+  {
+   "title": "Bhagavad Gita",
+   "author": "Vyasa (trad.)"
+  },
+  {
+   "title": "Karma Yoga",
+   "author": "Swami Vivekananda"
+  },
+  {
+   "title": "Sadhana",
+   "author": "Rabindranath Tagore"
+  },
+  {
+   "title": "The Story of My Experiments with Truth",
+   "author": "Mahatma Gandhi"
+  },
+  {
+   "title": "Wings of Fire",
+   "author": "A. P. J. Abdul Kalam"
+  },
+  {
+   "title": "Man's Search for Meaning",
+   "author": "Viktor Frankl"
+  },
+  {
+   "title": "Mindset",
+   "author": "Carol Dweck"
+  },
+  {
+   "title": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman"
+  },
+  {
+   "title": "Atomic Habits",
+   "author": "James Clear"
+  },
+  {
+   "title": "Deep Work",
+   "author": "Cal Newport"
+  },
+  {
+   "title": "Flow",
+   "author": "Mihaly Csikszentmihalyi"
+  },
+  {
+   "title": "The Art of War",
+   "author": "Sun Tzu"
+  },
+  {
+   "title": "The Book of Five Rings",
+   "author": "Miyamoto Musashi"
+  },
+  {
+   "title": "Masnavi",
+   "author": "Jalaluddin Rumi"
+  },
+  {
+   "title": "The Prophet",
+   "author": "Kahlil Gibran"
+  },
+  {
+   "title": "The Miracle of Mindfulness",
+   "author": "Thich Nhat Hanh"
+  },
+  {
+   "title": "The Muqaddimah",
+   "author": "Ibn Khaldun"
+  },
+  {
+   "title": "Essays",
+   "author": "Michel de Montaigne"
+  },
+  {
+   "title": "Letters to a Young Poet",
+   "author": "Rainer Maria Rilke"
+  },
+  {
+   "title": "The Book of Tea",
+   "author": "Okakura Kakuzo"
+  },
+  {
+   "title": "In Praise of Shadows",
+   "author": "Jun'ichiro Tanizaki"
+  },
+  {
+   "title": "Ways of Seeing",
+   "author": "John Berger"
+  },
+  {
+   "title": "Things Fall Apart",
+   "author": "Chinua Achebe"
+  },
+  {
+   "title": "The Absorbent Mind",
+   "author": "Maria Montessori"
+  },
+  {
+   "title": "Pedagogy of the Oppressed",
+   "author": "Paulo Freire"
+  },
+  {
+   "title": "Surely You're Joking, Mr. Feynman!",
+   "author": "Richard Feynman"
+  },
+  {
+   "title": "A Mind for Numbers",
+   "author": "Barbara Oakley"
+  },
+  {
+   "title": "Nicomachean Ethics",
+   "author": "Aristotle"
+  },
+  {
+   "title": "Walden",
+   "author": "Henry David Thoreau"
+  },
+  {
+   "title": "Long Walk to Freedom",
+   "author": "Nelson Mandela"
+  },
+  {
+   "title": "Ikigai",
+   "author": "Héctor García & Francesc Miralles"
+  },
+  {
+   "title": "The Effective Executive",
+   "author": "Peter Drucker"
+  }
+ ],
+ "reads": [
+  {
+   "id": "self",
+   "title": "Becoming who you are",
+   "theme": "Self-development from Aristotle to Atomic Habits",
+   "books": [
+    "Nicomachean Ethics — Aristotle",
+    "Bhagavad Gita — Vyasa",
+    "Meditations — Marcus Aurelius",
+    "Mindset — Carol Dweck",
+    "Atomic Habits — James Clear",
+    "Ikigai — García & Miralles"
+   ]
+  },
+  {
+   "id": "love",
+   "title": "The art of being close",
+   "theme": "Relationships through Fromm, Gibran, Buber and Gottman",
+   "books": [
+    "The Art of Loving — Erich Fromm",
+    "The Prophet — Kahlil Gibran",
+    "I and Thou — Martin Buber",
+    "The Seven Principles for Making Marriage Work — John Gottman",
+    "True Love — Thich Nhat Hanh",
+    "How to Win Friends and Influence People — Dale Carnegie"
+   ]
+  },
+  {
+   "id": "arts",
+   "title": "Learning to see",
+   "theme": "Art and beauty through Rilke, Okakura, Tanizaki and Berger",
+   "books": [
+    "Letters to a Young Poet — Rainer Maria Rilke",
+    "The Book of Tea — Okakura Kakuzo",
+    "In Praise of Shadows — Jun'ichiro Tanizaki",
+    "Ways of Seeing — John Berger",
+    "The Artist's Way — Julia Cameron",
+    "The Story of Art — E. H. Gombrich"
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "Many ways of being human",
+   "theme": "Cultures through Ibn Khaldun, Confucius, Montaigne, Achebe and Sen",
+   "books": [
+    "The Muqaddimah — Ibn Khaldun",
+    "The Analects — Confucius",
+    "Of Cannibals (Essays) — Michel de Montaigne",
+    "Patterns of Culture — Ruth Benedict",
+    "Things Fall Apart — Chinua Achebe",
+    "The Argumentative Indian — Amartya Sen"
+   ]
+  },
+  {
+   "id": "peace",
+   "title": "The quiet within",
+   "theme": "Inner peace through the Upanishads, Laozi, Rumi, Thich Nhat Hanh and Frankl",
+   "books": [
+    "The Upanishads",
+    "Tao Te Ching — Laozi",
+    "Masnavi — Rumi",
+    "The Miracle of Mindfulness — Thich Nhat Hanh",
+    "The Power of Now — Eckhart Tolle",
+    "Man's Search for Meaning — Viktor Frankl"
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Work as meaning",
+   "theme": "Purpose and excellence through the Gita, Vivekananda, Kalam, Drucker and Newport",
+   "books": [
+    "Bhagavad Gita — Vyasa",
+    "Karma Yoga — Swami Vivekananda",
+    "Wings of Fire — A. P. J. Abdul Kalam",
+    "The Effective Executive — Peter Drucker",
+    "Deep Work — Cal Newport",
+    "Flow — Mihaly Csikszentmihalyi"
+   ]
+  }
+ ]
+}
