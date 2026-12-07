@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-08",
+ "cards": [
+  {
+   "title": "So Long a Letter",
+   "author": "Mariama Bâ",
+   "origin": "Senegal",
+   "era": "1979",
+   "cat": "dev",
+   "learnings": [
+    "A true friend can steady you through losses that family and custom do not know how to hold.",
+    "Dignity is choosing your own answer to a hard situation, even when everyone around you expects a different one.",
+    "Writing honestly about pain can turn a confusing season of life into something you understand."
+   ],
+   "try": "Write a short, honest letter or message to an old friend and tell them one way they have helped you."
+  },
+  {
+   "title": "Small Is Beautiful",
+   "author": "E. F. Schumacher",
+   "origin": "Germany/UK",
+   "era": "1973",
+   "cat": "work",
+   "learnings": [
+    "Good work does three things: it grows your abilities, joins you with others, and makes something people need.",
+    "Bigger is not always better; the right size is the one where people still matter.",
+    "A wise life seeks the most wellbeing from enough, rather than the most consumption from more."
+   ],
+   "try": "Choose one task today and do it at a human pace, noticing who will benefit from it."
+  },
+  {
+   "title": "Pather Panchali",
+   "author": "Bibhutibhushan Bandyopadhyay",
+   "origin": "India",
+   "era": "1929",
+   "cat": "arts",
+   "learnings": [
+    "A child with little money can still be rich in fields, stories, rain and imagination.",
+    "Hardship and beauty often live in the same house, and noticing one does not deny the other.",
+    "The road keeps moving, and the places and people we loved travel onward inside us."
+   ],
+   "try": "Recall one small place from your childhood and describe it to someone in full detail: its smells, sounds and light."
+  }
+ ],
+ "reads": [
+  {
+   "id": "wonder-2026-12-08",
+   "cat": "mind",
+   "scene": "learn",
+   "title": "The world, seen again",
+   "sub": "Nature and wonder through Carson, Bashō, Salim Ali, Shepherd, Kimmerer and Keltner",
+   "books": [
+    "The Sense of Wonder — Rachel Carson",
+    "The Narrow Road to the Deep North — Matsuo Bashō",
+    "The Fall of a Sparrow — Salim Ali",
+    "The Living Mountain — Nan Shepherd",
+    "Braiding Sweetgrass — Robin Wall Kimmerer",
+    "Awe — Dacher Keltner"
+   ],
+   "sections": [
+    [
+     "The child on the dark beach",
+     "On a stormy autumn night on the coast of Maine, a woman wrapped her baby grand-nephew in a blanket and carried him down to the sea. It was dark and wet, and huge waves were breaking somewhere beyond the edge of sight. By most standards it was an odd outing for a child not yet two. Yet the two of them stood there and laughed together, for the sheer joy of all that roar and foam.",
+     "The woman was Rachel Carson, a marine biologist and one of the most influential nature writers of the twentieth century. She could have told the boy a great deal about the ocean. Instead she simply shared it with him. That choice is a good doorway into our theme, because it suggests that wonder is less about what we know and more about how we arrive.",
+     "Most of us remember arriving that way. A line of ants could fill an afternoon, and the moon seemed to follow the car home. Then life became busy, and the world slowly turned into scenery. This read brings together six writers who kept the door open, or found it again: a biologist, a wandering poet, a birdwatcher, a hill walker, a botanist and a psychologist. Their shared message is encouraging. Wonder is not a gift that only children have. It is a way of paying attention, and it can be practised at any age."
+    ],
+    [
+     "Rachel Carson: feeling comes first",
+     "Carson's small book The Sense of Wonder began as a magazine essay in 1956 and was published as a book in 1965, the year after she died. It describes walks along the shore and through the woods with her young relative, Roger. There were no lessons and no tests. She would call out in pleasure at something she liked, and he would look. Later she was surprised by how many plants and creatures he could name. The names had stuck because delight had gone before them.",
+     "Her central idea is that feeling prepares the ground for knowledge. Facts are like seeds, and emotions and impressions are the soil they need. Once we have been moved by something, by its beauty or strangeness, we naturally want to understand it. Push the facts in first and they often fail to take root.",
+     "She also has a comforting word for adults who feel unqualified. Many parents worry that they cannot tell one bird from another, so how could they teach a child about nature? Carson replies that a child mainly needs company: one grown-up willing to rediscover the world alongside them. You do not need to know which star you are looking at to stand under it together. And for adults on their own, she offers a simple way of seeing afresh. Look at a familiar thing as if for the first time, or as if you might never see it again."
+    ],
+    [
+     "Matsuo Bashō: the road as a teacher",
+     "In the spring of 1689, the Japanese poet Matsuo Bashō gave up his small house and set out on foot towards the remote north of Japan. He was in his mid-forties, his health was uncertain, and travel was risky enough that he did not assume he would return. His companion Sora went with him for most of the way. The journey lasted about five months, and it became The Narrow Road to the Deep North, a slim travel diary that mixes prose with haiku. It was published in 1702, some years after his death.",
+     "What strikes a modern reader is how little he separates the grand from the humble. He visits famous temples and bays, and he also records a miserable night spent among fleas, with a horse close by. Both belong to the road. Wonder, for Bashō, does not require perfect conditions. It asks only that we be truly present to the conditions we have.",
+     "At one site he finds that a place once full of warriors and ambition is now covered in summer grass, and he weeps. This is wonder of a quieter kind. It notices that everything passes, and loves things more tenderly because of it. At Matsushima, a bay of pine-covered islands celebrated for its beauty, he includes no verse of his own in the diary. Sometimes the most honest response to beauty is silence. In an age when we reach for a camera within seconds, that silence is worth remembering."
+    ],
+    [
+     "Salim Ali: one small bird, one long life",
+     "The great Indian ornithologist Salim Ali called his autobiography The Fall of a Sparrow, and the title is quite literal. As a boy in Bombay, around the beginning of the twentieth century, he shot a sparrow with his airgun. Then he noticed something odd: a yellow patch on its throat. He could not say what it was, and neither could his family. So he was sent, rather nervously, to the Bombay Natural History Society to ask.",
+     "There an official named W. S. Millard took the boy seriously. He identified the bird as a yellow-throated sparrow, and then opened drawer after drawer of the society's collection to show him how many kinds of birds India held. A life turned on that afternoon. Two things made it possible: a child curious enough to ask about a patch of yellow, and an adult generous enough to answer well.",
+     "The path afterwards was not smooth. Ali struggled to find a secure post in the field he loved. During one spell without a job, while living by the coast at Kihim, he used the time to watch a colony of baya weaver birds near the house. Patient observation, day after day, revealed something that had not been properly understood. The males build nest after nest, and the females inspect the work before choosing a home. A season that might have looked like failure became one of his finest pieces of research. He published his autobiography in his late eighties, still in love with birds. His story suggests that attention given to something small, and kept up for a long time, can hold a whole life together."
+    ],
+    [
+     "Nan Shepherd: going into the mountain",
+     "Nan Shepherd taught future teachers in Aberdeen and spent her free days walking in the Cairngorm mountains of Scotland. During the last years of the Second World War she wrote a short book about them, The Living Mountain. It then lay in a drawer for roughly three decades before it was published in 1977. Today it is regarded as a classic.",
+     "Much mountain writing is about reaching the top. Shepherd admits that as a young woman she, too, was hungry for heights. Over time her interest changed. She began to go into the mountain rather than up it, exploring its hollows, streams and plateaus with no summit in mind. She went as you might visit a friend, for the company and not for the achievement.",
+     "She also uses every sense. She walks barefoot through heather, listens to the different voices of moving water, tastes berries, and studies the way ice forms in a running stream. She even recommends bending down and looking at the landscape upside down, so that the familiar view becomes strange again. Her deepest lesson may be about returning. She visited the same hills for a lifetime and never used them up. The more she knew, the more there was to know. This gently corrects the belief that wonder lives only in new places. Depth can be as surprising as distance."
+    ],
+    [
+     "Robin Wall Kimmerer: wonder that gives back",
+     "Robin Wall Kimmerer is a botanist and a member of the Citizen Potawatomi Nation. In Braiding Sweetgrass, published in 2013, she tells of arriving at university and explaining why she wanted to study plants. She wished to know why purple asters and yellow goldenrod look so beautiful growing side by side. She was told that this was not science.",
+     "Years later she returned to the question and found that it was a very good one. Purple and gold are opposites that make each other more vivid, and to the eyes of bees, too, the pairing stands out. Growing together, the flowers draw more pollinators than they would alone. Beauty had been pointing towards knowledge all along. Kimmerer's work brings together two ways of seeing: the careful measurement of science and the Indigenous understanding that plants are relatives and teachers.",
+     "She then takes wonder one step further. If wild strawberries are a gift, and not merely a product, how should we receive them? A gift creates a relationship. It invites thanks, restraint and some return. She describes the principles of an honourable harvest: ask first, take only what you need, leave plenty for others, waste nothing, share, and give something back. Wonder without care can become another kind of consumption, in which we collect sunsets and leave our litter behind. Wonder with gratitude matures into responsibility."
+    ],
+    [
+     "Dacher Keltner: what awe does to us",
+     "Dacher Keltner, a psychologist at the University of California, Berkeley, has spent years studying the feeling these writers describe. In his 2023 book Awe, he defines it as what we feel before something vast and mysterious that goes beyond our present understanding of the world. The book is also personal, written in the wake of his brother's death, when he went searching for awe as a grieving man as well as a scientist.",
+     "Keltner and his colleagues gathered stories of awe from people in twenty-six countries. They expected mountains and oceans, and these did appear, along with music, art, spiritual life, birth and death, great ideas, and moving together with others in dance or ceremony. But the most common source was something else: the goodness of other people. Someone's courage, kindness or strength in difficulty moved people more often than any landscape.",
+     "He also found that awe makes the self feel smaller, in a pleasant way. In one study, older adults took a short weekly walk with the simple instruction to look for things that amazed them. Over eight weeks, the selfies they took changed. They filled less of the frame, the surroundings filled more, and their smiles grew. Being a little less important to ourselves, it seems, can be a relief. Our worries remain, but they are set in a much larger picture."
+    ],
+    [
+     "Four misunderstandings about wonder",
+     "The first is that wonder needs wilderness. It is lovely to visit the Himalayas, but Salim Ali's great study took place close to home. A city offers clouds, crows, rain on a tin roof, a peepal growing from a crack in a wall, and the moon between buildings.",
+     "The second is that knowledge kills wonder. For Carson, Ali and Kimmerer, the opposite was true. Learning that a small bird has crossed a continent makes it more astonishing, not less. What dulls wonder is the feeling that we already know, which is quite different from knowing.",
+     "The third is that wonder is an escape from real problems. Carson, who wrote so tenderly about tide pools, also wrote Silent Spring, the book that warned the world about the careless use of pesticides. Love of the world gave her the strength to defend it. People protect what they have learned to notice.",
+     "The fourth trap is turning wonder into a performance. If each sunset must be captured, posted and rated, we begin to look at ourselves looking. There is nothing wrong with a photograph. Just let the eyes go first. And if you look and feel nothing on a tired day, that is no failure either. Wonder cannot be forced. We can only leave the door open and be there when it comes."
+    ],
+    [
+     "What the six have in common",
+     "Read side by side, these writers describe one movement with several steps. First, slow down, as Bashō did by travelling at the speed of his own feet. Then notice something particular, such as a yellow patch on a throat. Let yourself feel it before you explain it, as Carson advised. Return to it, as Shepherd returned to her hills. Say thank you and give something back, as Kimmerer asks. And look for it in people too, as Keltner's stories suggest.",
+     "None of this requires money, talent or much free time. It asks for a small change in posture, from using the world to meeting it. The difference may last only a minute, yet minutes of this kind colour a day, and days colour a life."
+    ],
+    [
+     "A seven-day practice of wonder",
+     "Day one: go outside for ten minutes without your phone in your hand, and find one thing you have never noticed on your own street. Day two: choose a tree, a plant or a patch of sky to be your companion for the week, and visit it daily. Day three: use a sense other than sight. Close your eyes somewhere safe and count the different sounds you can hear.",
+     "Day four: learn one true fact about your companion, perhaps its name or how it feeds or flowers, and see how the fact changes your looking. Day five: notice one act of human goodness, however small, and tell somebody about it. Day six: give something back. Water a plant, pick up some litter, or put out fresh water for birds. Day seven: share the practice with a child, a parent or a friend. Say very little, and simply look together.",
+     "At the end of the week, carry three questions with you. What did I almost walk past? What is close to me that I have stopped seeing? And what, having been given so much, would I like to take care of? The sea was roaring long before we came to the shore, and the stars are out whether or not we look up. But it is good to look up. The world has been waiting patiently, and it is still full of surprises."
+    ]
+   ]
+  }
+ ]
+}
