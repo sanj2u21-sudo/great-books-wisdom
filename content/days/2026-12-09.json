@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-09",
+  "cards": [
+    {
+      "title": "The Conference of the Birds",
+      "author": "Farid ud-Din Attar",
+      "origin": "Persia (Iran)",
+      "era": "12th century",
+      "cat": "mind",
+      "learnings": [
+        "The excuse you repeat most often usually points to the comfort you are most afraid to lose.",
+        "A long journey changes the traveller so deeply that the destination turns out to be a truer self.",
+        "You may set out looking for a great teacher and discover that the searching was teaching you all along."
+      ],
+      "try": "Write down the excuse you use most often, then take one five-minute step that ignores it."
+    },
+    {
+      "title": "A Room of One's Own",
+      "author": "Virginia Woolf",
+      "origin": "England",
+      "era": "1929",
+      "cat": "arts",
+      "learnings": [
+        "Talent needs ordinary things to grow: a little money, a quiet space and time that nobody interrupts.",
+        "For every celebrated genius, history holds many gifted people who were never given a chance to begin.",
+        "Great work rarely comes from one person alone; it grows from the efforts of many who came before."
+      ],
+      "try": "Claim thirty uninterrupted minutes for your own work today, or protect thirty for someone at home who rarely gets them."
+    },
+    {
+      "title": "How to Solve It",
+      "author": "George Pólya",
+      "origin": "Hungary/USA",
+      "era": "1945",
+      "cat": "learn",
+      "learnings": [
+        "Before hunting for an answer, make sure you can explain the problem clearly in your own words.",
+        "When a problem defeats you, find a simpler one like it, solve that, and carry the method back.",
+        "The best learning often comes after the answer, when you look back and ask why it worked."
+      ],
+      "try": "Take one problem that has you stuck and write three lines: what I know, what I want, what connects them."
+    }
+  ],
+  "reads": [
+    {
+      "id": "friendship-2026-12-09",
+      "cat": "dev",
+      "scene": "dev",
+      "title": "The ones who stay",
+      "sub": "Friendship through the Panchatantra, Zhuangzi, Cicero, Aelred, Lewis, Ferrante and Dunbar",
+      "books": [
+        "The Panchatantra — Vishnu Sharma (trad.)",
+        "Zhuangzi — Zhuang Zhou (trad.)",
+        "On Friendship (Laelius de Amicitia) — Cicero",
+        "Spiritual Friendship — Aelred of Rievaulx",
+        "The Four Loves — C. S. Lewis",
+        "My Brilliant Friend — Elena Ferrante",
+        "Friends — Robin Dunbar"
+      ],
+      "sections": [
+        [
+          "The bond nobody makes you keep",
+          "Most of our important ties come with some kind of structure. Families share a name and a history. Marriages have ceremonies. Jobs have contracts. Friendship has almost nothing. No one registers it, no festival insists on it in every home, and if it fades there is often no clear day on which it ended. Two people simply keep choosing each other, or they stop.",
+          "That freedom is its beauty and its weakness. Because a friend can always wait, a friend is often what we postpone when work grows heavy, children arrive or we move to another city. Many people reach the middle of life with a long list of contacts and an uncertain answer to a simple question: whom could I call tonight, without a reason?",
+          "Writers have thought about this for more than two thousand years. The seven books here come from India, China, Rome, a Yorkshire monastery, Oxford, a poor neighbourhood in Naples and a modern research group. They disagree in interesting ways. Together they suggest that friendship is less a matter of luck than we suppose, and more like a craft: something we can learn, neglect, repair and practise."
+        ],
+        [
+          "The crow, the mouse and the net",
+          "The Panchatantra, traditionally credited to Vishnu Sharma, is a Sanskrit collection of animal stories meant to teach young princes how to live wisely. The second of its five books is devoted to winning friends. It opens with a flock of doves caught in a hunter's net. Pulling separately, they would stay trapped. Their king tells them to rise together, and they carry the whole net into the sky, to the home of his friend, a mouse. When the mouse begins to cut the king free, the king asks him to release the others first.",
+          "A crow has watched all this and longs for a friend like that mouse. The mouse is not flattered. Crows eat mice, he points out, and charming words are cheap. So the crow waits, returns, talks and proves himself, and trust grows by small degrees. Later a tortoise and a deer join them. When the deer is snared, and then the slow tortoise is caught while coming to help, each animal uses its own particular gift in the rescue.",
+          "Two ideas sit quietly inside the story. The first is that caution and warmth can live together. The mouse is right to be careful, and he is also right, in time, to open the door. The second is that good friends do not need to be alike. Wings, teeth, speed and patience are worth more together than four copies of the same strength. If everyone close to you thinks, earns and votes as you do, this old tale offers a gentle nudge to look further."
+        ],
+        [
+          "The one who lets you be fully yourself",
+          "The Zhuangzi, one of the great books of Chinese Daoism, gives its hero an unlikely companion. Huizi is a logician who loves definitions and proofs. Zhuangzi loves paradox, jokes and wandering. They argue constantly: about whether a giant tree is useless, and about whether a man on a bridge can possibly know that the fish below are happy. Neither ever seems to win the other over.",
+          "Then comes a small, piercing scene. Zhuangzi passes Huizi's grave and tells his followers about a craftsman so skilled that he could swing his axe and slice a speck of plaster from a friend's nose without scratching him. A ruler later asked to see the trick. The craftsman replied that he had once been able to do it, but the partner who could stand so calmly was long dead. Since Huizi died, Zhuangzi says, he too has had nobody to really talk with.",
+          "We often imagine a friend as someone who agrees with us. This story suggests something richer. A friend may be the person whose steadiness allows us to use our full skill, to say the half-formed thought or make the daring joke, because we trust them not to flinch. Disagreement did not weaken that bond. It was the very thing they did together."
+        ],
+        [
+          "Cicero and the question of character",
+          "Cicero wrote his short dialogue on friendship in 44 BCE, in the violent and uncertain months after Julius Caesar's murder, and dedicated it to his own lifelong friend Atticus. He places the thoughts in the mouth of Laelius, a Roman of an earlier generation who has just lost his closest companion, Scipio. So the book is also a study in mourning: a man working out what exactly he had, now that it is gone.",
+          "Laelius rejects the popular idea that we make friends because we are weak and need favours. Help certainly flows between friends, he says, but it follows from affection rather than causing it. If usefulness were the root, friendship would vanish the moment it stopped paying. What draws us is a glimpse of goodness in another person. He does not mean perfection, which nobody has. He means everyday decency: people who are loyal, fair and generous in ordinary life.",
+          "From this comes his firmest rule. We should not ask a friend to do something wrong, and we should not do wrong because a friend asks. In Cicero's Rome, where personal loyalty could pull men into political disaster, this was no abstract point. He adds that friends owe each other honesty, offered without harshness, and that flattery is a kind of poison because it leaves us alone with our illusions. A friend who tells us the truth kindly is giving us something we cannot easily give ourselves."
+        ],
+        [
+          "Aelred: choose slowly, hold firmly",
+          "More than a thousand years later, an English abbot named Aelred, who had loved Cicero's book as a boy, rewrote its ideas for his own monastery at Rievaulx in Yorkshire. Some religious teachers were nervous about close friendships, fearing they would distract monks from God. Aelred thought the opposite. For him, learning to love one particular person well could be a path towards the divine, and he pictured God as a quiet third presence in any true conversation between two friends.",
+          "He is also wonderfully practical. He separates friendships built on shared pleasure, those built on gain, and those built on shared values and care for each other's good. The last kind, he says, grows in stages: we choose, we test, we admit the person into our confidence, and then we enjoy a deep harmony. By testing he does not mean setting traps. He means giving it time, and noticing whether someone is loyal, has sincere motives, shows good judgement and can be patient.",
+          "Many of us do this backwards. We confide everything in a week and begin to judge character only after being hurt. Aelred's order is kinder to everyone. And once a friend has been admitted, he asks for great patience with their faults. He speaks warmly of a friend with a quick temper whom he continues to love, sometimes by giving way. Be slow at the door, he seems to say, and generous inside the house."
+        ],
+        [
+          "Side by side",
+          "C. S. Lewis, the Oxford scholar who wrote the Narnia stories, published The Four Loves in 1960. He felt that modern people had nearly forgotten friendship, treating it as a pleasant extra beside romance and family. His most helpful picture is about direction. Lovers, he suggests, tend to look at each other. Friends stand next to each other, looking at something they both care about: a craft, a question, a cause, a game, a piece of music.",
+          "This explains why hunting directly for friends so often feels awkward. If there is nothing to look at together, there is little for the friendship to be about. Join the choir, the cricket team, the reading group or the Sunday clean-up, and friendship may arrive while you are busy with something else. It often begins with a small shock of recognition, when you find that another person cares about the odd thing you believed was yours alone.",
+          "Lewis noticed something else. In a group of three, each friend draws out a side of the others that nobody else can reach. Lose one, and you also lose the part of the second that only the first could bring alive. So sharing a friend does not divide them; it gives you more of them. Some of his remarks about men and women belong to his time and have aged badly. He was wise, though, about one danger: a happy circle can slide into a smug one, proud mainly of whom it keeps out."
+        ],
+        [
+          "When love and envy share a room",
+          "Elena Ferrante's novel My Brilliant Friend, first published in Italian in 2011, brings the subject down to the street. Elena and Lila grow up in a poor, rough neighbourhood of Naples in the 1950s. Lila is fearless and dazzlingly clever. Elena is diligent and watchful, forever measuring herself against her friend. When Elena's family allows her to continue at school and Lila's does not, their paths begin to part, though neither girl deserved more or less than the other.",
+          "What makes the book feel so true is that Ferrante never tidies the feelings. Elena adores Lila and is sometimes relieved when she stumbles. Lila pushes Elena onward and sometimes wounds her. Each becomes sharper because the other exists. Each also believes, in her own way, that the other is the gifted one.",
+          "Most of us have felt that small cold drop when a friend announces good news. It does not make us false friends. It usually means their life has touched a wish we have not admitted to ourselves. Envy does most harm in hiding. Noticed early, it can become information: what is it that I want? Then we can return to our friend and celebrate more honestly. It also helps to remember that the friend we envy may be looking back at us with the same quiet ache."
+        ],
+        [
+          "What the research adds",
+          "The evolutionary psychologist Robin Dunbar has spent decades studying how many relationships people can actually maintain. In Friends, published in 2021, he describes a set of widening circles: roughly five people at the heart, about fifteen good friends including those five, around fifty in the next ring, and some hundred and fifty meaningful contacts in all. Other researchers have questioned how exact these numbers are, and people differ a good deal. The general shape still rings true. Our time is limited, and closeness costs time.",
+          "He reports that a large share of our social effort goes to the innermost handful. He also finds that friendships, more than family ties, tend to cool when people stop seeing or contacting each other. This need not be a sad fact. It means that a distant friendship has often not failed at all. It has simply not been fed.",
+          "And the food is simple. Dunbar points to laughing, singing, dancing, eating together and telling stories as things that bond people, partly because they seem to trigger the body's own feel-good chemistry. Serious talks matter, but so does silliness. The evening when nothing important was said, and everyone laughed until it hurt, was doing real work."
+        ],
+        [
+          "Five common traps",
+          "The first trap is believing that real friendship needs no effort. It may feel effortless in a hostel or a first job, where daily life does the arranging. Later, someone has to make the call. The second is keeping a strict account of who called last. Over many years, people take turns being the stronger one. If a friendship is always one-sided, that deserves an honest look, but a quiet season is not a verdict.",
+          "The third trap is expecting one person to be everything. The crow did not ask the tortoise to fly. One friend may be wonderful in a crisis, another on a long walk, another when you need a blunt opinion. The fourth is confusing loyalty with approval. Cicero and Aelred would both say that standing by a friend can include saying no to them.",
+          "The fifth trap is thinking every friendship must last for ever. Some belong to a chapter, and they were real while they lasted. Cicero advises that where a tie must loosen, it is usually better to let it loosen gently than to rip it apart. Where someone repeatedly harms or belittles you, stepping back is not a failure of friendship. It is respect for what the word means."
+        ],
+        [
+          "A seven-day friendship practice",
+          "Day one: draw your circles. Write the names of the few people nearest your heart, then the next ring. Simply notice who is there, and who has drifted further out than you would like. Day two: send one message with no purpose. Mention a specific memory and ask for nothing. Day three: thank a friend for something they may not know they gave you, such as a sentence, an example or an hour of patience.",
+          "Day four: do something side by side. Walk, cook, repair a shelf, watch a match. Day five: when a friend shares good news, stay with it. Ask two curious questions before you say anything about yourself. Day six: attend to one small crack. Offer a short apology, or gently say the thing you have been avoiding. Day seven: make it regular. A monthly breakfast or a Sunday phone call removes the need to decide each time.",
+          "If your circles look rather empty today, please don't read that as a judgement on you. Moves, caregiving, shyness and long working hours thin out many lives. Begin where Lewis would: choose one thing you enjoy, find where others do it, and keep turning up.",
+          "And carry one question through the week: to whom am I the friend I would like to have? It turns our attention from what we are missing to what we can offer. Someone, somewhere, may be looking at their phone this evening and wondering whom they could call without a reason. It would be a fine thing to be the answer."
+        ]
+      ]
+    }
+  ]
+}
