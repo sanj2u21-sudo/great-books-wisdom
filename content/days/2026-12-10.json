@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-10",
+  "cards": [
+    {
+      "title": "Siddhartha",
+      "author": "Hermann Hesse",
+      "origin": "Germany/Switzerland",
+      "era": "1922",
+      "cat": "mind",
+      "learnings": [
+        "Wisdom cannot simply be handed from teacher to student; each person has to live their own way into it.",
+        "The detour you regret most may become the path that teaches you what no lesson ever could.",
+        "Learn to listen like a river: patiently, without judging, letting every voice be fully heard."
+      ],
+      "try": "Spend ten minutes beside water, a tree or an open window today, simply listening without reaching for your phone."
+    },
+    {
+      "title": "Quiet: The Power of Introverts in a World That Can't Stop Talking",
+      "author": "Susan Cain",
+      "origin": "USA",
+      "era": "2012",
+      "cat": "dev",
+      "learnings": [
+        "Quiet people are not lesser leaders; they often listen better and let good ideas from others rise.",
+        "Your best thinking may need solitude, so protect time alone instead of apologising for wanting it.",
+        "You can stretch beyond your temperament for work you love, then step back to rest and recharge."
+      ],
+      "try": "Before your next meeting or gathering, write down one idea in advance so you can share it calmly."
+    },
+    {
+      "title": "The Pillow Book",
+      "author": "Sei Shōnagon",
+      "origin": "Japan",
+      "era": "Around 1000",
+      "cat": "arts",
+      "learnings": [
+        "Making lists of small delights trains your eye to notice the beauty that busy days hide.",
+        "Every season has its own finest hour; the art is to be awake when it arrives.",
+        "Honest notes about ordinary days can outlast grand monuments and speak warmly across a thousand years."
+      ],
+      "try": "Write a short list called 'Things that pleased me today' with at least five small, specific items."
+    }
+  ],
+  "reads": [
+    {
+      "id": "courage-2026-12-10",
+      "cat": "dev",
+      "scene": "mind",
+      "title": "The quiet nerve",
+      "sub": "Courage through Plato, Mencius, Gandhi, Tillich, Pema Chödrön and Brené Brown",
+      "books": [
+        "Laches — Plato",
+        "Mencius — Mencius (trad.)",
+        "Hind Swaraj — Mahatma Gandhi",
+        "The Courage to Be — Paul Tillich",
+        "When Things Fall Apart — Pema Chödrön",
+        "Daring Greatly — Brené Brown"
+      ],
+      "sections": [
+        [
+          "The ordinary face of courage",
+          "When we hear the word courage, we tend to picture something dramatic: a soldier under fire, a climber on a cliff, a stranger running into a burning house. Those pictures are true, but they hide something. Most of the courage a life asks for is quiet. It is the courage to make a difficult phone call, to admit a mistake at work, to say no to a family expectation, to begin again after a failure, or simply to get up on a morning when the day feels heavy.",
+          "This read gathers six books from very different places and centuries. A Greek dialogue, a Chinese classic, a pamphlet written on a ship by a young Indian lawyer, a German-American theologian, an American Buddhist nun and a contemporary researcher all ask the same question in their own way: what does it really mean to be brave? Their answers do not always agree, and that is useful. Together they sketch a courage that is less about fearlessness and more about how we carry fear, and what we choose to do while we are still afraid."
+        ],
+        [
+          "Plato: the question that would not close",
+          "In the Laches, Plato sets up a scene that feels surprisingly modern. Two fathers want advice about their sons' education and ask two respected generals, Laches and Nicias, whether the boys should train in fighting while wearing armour. Socrates is present, and soon the conversation turns to a deeper matter: before we train young people in courage, should we not know what courage is?",
+          "Laches, a plain-spoken soldier, first suggests that courage means holding your position and not running away. Socrates points out that clever retreats can also be brave, and that courage shows itself far beyond the battlefield, in illness, poverty and politics. Laches then tries a broader idea: courage is a kind of endurance of the soul. But endurance can be foolish, Socrates replies. Is someone brave who keeps stubbornly pressing on with a foolish plan? Nicias proposes that courage is a kind of knowledge, an understanding of what is truly worth fearing and what is not. This too runs into trouble, and the dialogue ends without a neat definition.",
+          "That ending is the lesson. Plato shows that courage is tangled up with wisdom. Persistence without judgement becomes recklessness, and judgement without persistence becomes clever excuse-making. The brave person needs both: a clear sense of what matters and the steadiness to stand by it."
+        ],
+        [
+          "Mencius: courage that grows like grain",
+          "The Chinese philosopher Mencius, a follower of Confucius, offers a gentler and deeper picture. In one famous passage he is asked whether his mind can be shaken by high office or great responsibility. He says that since the age of forty it has not been moved, and then he explains how. He contrasts kinds of bravery. One man never flinches and treats every insult as a challenge. Another trains himself simply not to fear. But the greatest courage, Mencius says, belongs to the person who first looks honestly inward. If he finds he is in the wrong, he will feel uneasy even before the humblest person. If he finds he is in the right, he can go forward even against a crowd.",
+          "Mencius describes a vast, steady energy that comes from living rightly, and he says it must be nourished slowly, through many ordinary acts of integrity. He tells a story of a farmer who worried that his grain was growing too slowly, so he went out and tugged at every sprout to help it along. By morning the whole field had withered.",
+          "The point is lovely and practical. Courage cannot be forced in a single dramatic moment. It grows from a conscience kept clean day after day, until one day you find you can stand firm without strain."
+        ],
+        [
+          "Gandhi: the bravery of refusing to strike back",
+          "In 1909, on a voyage from London back to South Africa, Mohandas Gandhi wrote Hind Swaraj, a short book in Gujarati shaped as a conversation between an impatient reader and a patient editor. The reader wants India to win freedom quickly, by force if needed. The editor gently questions what freedom means and how it can be won without turning into the very thing it opposes.",
+          "One of Gandhi's central claims is that the method he called passive resistance, and later satyagraha, demands more courage than violence, not less. Anyone can strike back when angry. It takes far greater nerve to stand still, refuse to cooperate with injustice, accept the consequences openly and still refuse to hate the person in front of you. For Gandhi, the person who resists without weapons must have mastered fear of pain, loss and even death, because that is the only ground on which such resistance can stand.",
+          "Whatever one thinks of every argument in Hind Swaraj, this idea has travelled far. It moves courage away from aggression and toward self-command. The brave person, in this view, is not the one who wins every fight but the one who cannot be pushed into becoming smaller than their principles."
+        ],
+        [
+          "Tillich: saying yes in spite of everything",
+          "Paul Tillich, a German theologian who left Germany in the 1930s and taught in the United States, gave a series of lectures at Yale that became The Courage to Be, published in 1952. He wrote in an age shaken by war, and he wanted to understand the anxiety beneath modern life.",
+          "Tillich names three great anxieties. The first is about fate and death: we know our lives are fragile and will end. The second is about emptiness and meaninglessness: the fear that nothing we do truly matters. The third is about guilt and condemnation: the sense that we have fallen short of who we ought to be. These anxieties cannot be removed, he argues, because they belong to being human. They can only be faced.",
+          "Courage, for Tillich, is the act of affirming your own life in spite of these threats. It has two sides. One is the courage to belong, to take part in a community and a shared world. The other is the courage to be yourself, to stand as a distinct person with your own conscience. Lean too far toward belonging and you dissolve into the crowd; lean too far toward individuality and you become isolated. He also suggests that the deepest courage includes accepting that you are accepted, even when you feel unacceptable. That idea has comforted many readers who carry quiet shame."
+        ],
+        [
+          "Pema Chödrön: staying when you want to run",
+          "Pema Chödrön, an American who became a Buddhist nun in the Tibetan tradition, wrote When Things Fall Apart in 1997. It begins from an honest place: life regularly removes the ground beneath our feet. Plans collapse, relationships end, health changes, and the familiar story of who we are stops working.",
+          "Her advice runs against instinct. When fear and discomfort arrive, she suggests, our habit is to escape: to distract ourselves, blame someone, harden our hearts or rush to a solution. Real courage, in her teaching, is the willingness to stay. To feel the rawness of the moment without running, and to discover that it does not destroy us. She treats fear not as a sign of failure but as a sign that we are close to the edge of what we know, which is exactly where growth happens.",
+          "Chödrön also teaches a practice of breathing in the pain of a situation, our own and others', and breathing out ease and kindness. Whatever one's beliefs, the core idea is widely useful. Courage can be soft. It can look like sitting with a grieving friend without trying to fix them, or allowing yourself to feel disappointment fully before deciding what to do next."
+        ],
+        [
+          "Brené Brown: the courage to be seen",
+          "Brené Brown, an American researcher who has spent years studying shame and vulnerability, published Daring Greatly in 2012. The title comes from a well-known 1910 speech by Theodore Roosevelt about the person who actually steps into the arena and risks failing, rather than the critic who comments from the safety of the stands.",
+          "Brown defines vulnerability as uncertainty, risk and emotional exposure, and her central claim is that it sits at the heart of courage. Asking someone out, sharing an unfinished idea, apologising first, saying you need help, starting a business or creating art all require us to be seen without guarantees. Many people believe vulnerability is weakness. Brown argues the opposite: there is no courage without it.",
+          "She describes the armour people wear to avoid exposure: perfectionism, numbing, cynicism, and the habit of imagining disaster in advance so that joy never takes us by surprise. The armour feels protective, but it also keeps out connection, creativity and love. Her practical suggestion is not to throw open every door to everyone. Trust is earned slowly. But with the right people and in the right moments, letting yourself be seen is one of the bravest and most rewarding things a person can do."
+        ],
+        [
+          "Where the books meet",
+          "Read side by side, these six books build a layered picture. Plato insists that courage needs wisdom, or it becomes mere stubbornness. Mencius shows that it grows slowly from integrity rather than being summoned on demand. Gandhi shifts it from fighting to self-mastery. Tillich deepens it into the act of affirming life itself in the face of death, meaninglessness and guilt. Chödrön makes it tender: the willingness to stay with discomfort. Brown brings it into kitchens and offices: the risk of being seen.",
+          "A common thread runs through all of them. Courage is not the absence of fear. Every one of these writers assumes that fear will be present. The question is whether fear gets to make the decision. A brave life is one in which we notice fear, respect what it is trying to protect, and then act from our values anyway."
+        ],
+        [
+          "Common misunderstandings and traps",
+          "The first trap is confusing courage with loudness. Boldness, aggression and constant confidence can be signs of fear in disguise. Mencius would remind us that the bravest person may be quiet and steady.",
+          "The second trap is waiting to feel brave before acting. Courage usually arrives after the first step, not before it. If you wait for fear to vanish, you may wait for years.",
+          "The third trap is recklessness. As Plato's dialogue shows, enduring something foolish is not a virtue. Taking unnecessary risks with health, safety or relationships, or ignoring sensible advice, is not courage. Wise courage weighs what is truly at stake.",
+          "The fourth trap is believing that only grand acts count. Gandhi's resistance was made of countless small refusals and choices. Most of us build courage in conversations, emails and honest moments that no one will ever applaud.",
+          "The fifth trap is oversharing in the name of vulnerability. Brown is clear that being open is not the same as telling everything to everyone. Vulnerability works within relationships of trust, and boundaries are part of courage too."
+        ],
+        [
+          "A seven-day practice of courage",
+          "Day one: write down one situation you have been avoiding. Beside it, note what you fear will happen and what value would be served by facing it.",
+          "Day two: follow Plato. Ask yourself whether this risk is wise. Talk it over with someone you trust, and adjust the plan if needed.",
+          "Day three: follow Mencius. Do one small act of integrity, such as keeping a minor promise or correcting a small untruth. Notice how it steadies you.",
+          "Day four: follow Chödrön. When discomfort rises today, pause for three slow breaths before reacting, and simply let yourself feel it.",
+          "Day five: follow Gandhi. In one moment of irritation, choose a calm, firm response instead of striking back with words.",
+          "Day six: follow Brown. Share something real with one trusted person: a hope, a worry or a request for help.",
+          "Day seven: follow Tillich. Reflect on what made this week meaningful, and name one way you can affirm your own life and values going forward. Then take the step you wrote down on day one, however small. Courage, these books agree, is not a feeling you wait for. It is a practice you return to, one ordinary day at a time."
+        ]
+      ]
+    }
+  ]
+}
