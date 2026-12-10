@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-11",
+  "cards": [
+    {
+      "title": "Panchatantra",
+      "author": "Vishnu Sharma (trad.)",
+      "origin": "India",
+      "era": "Ancient; date debated",
+      "cat": "learn",
+      "learnings": [
+        "A good story can teach practical wisdom to people who would never sit through a lecture.",
+        "Cleverness and calm thinking can defeat strength, as the small rabbit outwits the mighty lion.",
+        "Acting in haste, before checking the facts, can destroy the very thing you love most."
+      ],
+      "try": "Explain one lesson you want someone to learn today through a short story instead of advice."
+    },
+    {
+      "title": "Grit: The Power of Passion and Perseverance",
+      "author": "Angela Duckworth",
+      "origin": "USA",
+      "era": "2016",
+      "cat": "work",
+      "learnings": [
+        "Over the long run, steady effort toward one goal often matters more than raw talent.",
+        "Effort counts twice: it builds skill, and then it turns that skill into real achievement.",
+        "Lasting passion usually grows slowly, from interest, practice and a sense of serving something larger."
+      ],
+      "try": "Choose one hard skill you care about and practise its weakest part for twenty focused minutes."
+    },
+    {
+      "title": "Kokoro",
+      "author": "Natsume Sōseki",
+      "origin": "Japan",
+      "era": "1914",
+      "cat": "dev",
+      "learnings": [
+        "A secret kept from the people we love can slowly wall us off from all of them.",
+        "A moment of selfishness toward a friend can echo through decades if it is never faced honestly.",
+        "Sometimes the kindest gift an older person can give a younger one is the truth of their mistakes."
+      ],
+      "try": "Write down one thing you have left unsaid to someone close, and decide how you could gently say it."
+    }
+  ],
+  "reads": [
+    {
+      "id": "grief-2026-12-11",
+      "cat": "mind",
+      "scene": "arts",
+      "title": "Carrying the lamp",
+      "sub": "Grief and loss through Boethius, C. S. Lewis, Kübler-Ross, Thich Nhat Hanh, Didion and Adichie",
+      "books": [
+        "The Consolation of Philosophy — Boethius",
+        "A Grief Observed — C. S. Lewis",
+        "On Death and Dying — Elisabeth Kübler-Ross",
+        "No Death, No Fear — Thich Nhat Hanh",
+        "The Year of Magical Thinking — Joan Didion",
+        "Notes on Grief — Chimamanda Ngozi Adichie"
+      ],
+      "sections": [
+        [
+          "The oldest conversation",
+          "Every human life eventually meets loss. A parent dies, a friend moves beyond reach, a marriage ends, a child grows up and away, a body that once ran easily begins to slow. Grief is the name we give to the work the heart must do when something it loved is no longer there in the old way. It is not a malfunction. It is love continuing after its object has gone.",
+          "Because grief is so universal, it is strange how unprepared most of us feel when it arrives. We have rituals, prayers and casseroles, but very little shared language for what actually happens inside. People say the wrong thing, or nothing at all. The grieving person often wonders whether they are doing it correctly, whether they are taking too long, or whether something in them is broken.",
+          "Writers across many centuries and cultures have tried to put this experience into words. Not to fix it, because grief cannot be fixed, but to keep company with those who are in it. In this read we walk with six of them: a Roman statesman in prison, an Oxford scholar who lost his wife, a Swiss-American doctor who sat beside the dying, a Vietnamese monk, an American essayist, and a Nigerian novelist. Each one holds up a lamp to a different corner of the same dark room."
+        ],
+        [
+          "Boethius: what fortune cannot take",
+          "Around the year 524, the Roman philosopher and official Boethius sat in a cell awaiting execution. He had been one of the most respected men in Italy, a senior adviser at the court of the Ostrogothic king Theodoric. Then came accusations of treason, and in a short time he lost his position, his reputation, his freedom and finally his life. In prison he wrote The Consolation of Philosophy, one of the most widely read books of the Middle Ages.",
+          "The book opens with Boethius weeping and writing sad verses. Then a remarkable figure appears beside him: Lady Philosophy, ancient and yet ageless. She gently sends away the muses of lament who have been feeding his sorrow, and begins a long conversation about what has really happened to him.",
+          "Her central image is the wheel of Fortune. Fortune, she says, has always turned; it was turning when it lifted him up, and he did not complain then. Wealth, status and even health are on loan. What cannot be taken is the inner life: the capacity to understand, to choose the good and to love wisely. Boethius does not pretend his loss is small. But he discovers that, even in a cell, his mind can still travel toward something steady.",
+          "Boethius offers one kind of comfort: perspective. It is not the whole answer, and many later writers would find it too cool for a fresh wound. Yet his book reminds us that thinking clearly about what we can and cannot lose is itself a form of care."
+        ],
+        [
+          "C. S. Lewis: the honest notebook",
+          "Fourteen centuries later, C. S. Lewis found that perspective did not come so easily. Lewis was already famous as a Christian writer, author of calm and confident books about faith and suffering. In 1960 his wife, Joy Davidman, died of cancer after a few short years of marriage. In the months that followed, he filled several notebooks with raw observations, later published in 1961 as A Grief Observed, at first under a pen name.",
+          "What makes the book so valuable is its honesty. Lewis records that grief felt surprisingly like fear, with the same restlessness and fluttering in the stomach. He notices how tiring it is, how even shaving felt like too much effort. He admits that his faith, which had seemed so solid when he wrote about other people's pain, suddenly felt like knocking at a door that stayed shut.",
+          "He also notices something subtle: that his memory of Joy was already beginning to smooth her into a simpler picture, and he feared losing the real, sharp, surprising woman she had been. Over the pages, his thinking slowly shifts. He comes to see grief less as a fixed state and more as a long, winding road where the view keeps changing, and where the same places return from new angles.",
+          "Lewis gives us permission to be messy. A believer can doubt; a wise person can be confused; a strong person can find small tasks impossible. None of this means grief is going wrong. It means it is real."
+        ],
+        [
+          "Elisabeth Kübler-Ross: listening to the dying",
+          "In the 1960s, the Swiss-born psychiatrist Elisabeth Kübler-Ross, working in the United States, noticed that hospitals were often uncomfortable places to die. Patients were shielded from the truth, conversations were avoided, and the dying were left lonely at the moment they most needed company. She began interviewing terminally ill patients, with their consent, in front of students, asking them what they were going through. The result was On Death and Dying, published in 1969.",
+          "The book is best known for describing five reactions she often saw in people facing their own death: denial, anger, bargaining, depression and acceptance. Her deeper message, though, was simpler and more radical. Dying people are still living people. They want to be spoken to honestly, they want to be heard, and they often have wisdom to share if only someone will sit down and listen.",
+          "Kübler-Ross helped change the culture of hospitals and encouraged the growth of hospice care in many countries. Her work invites all of us, not only doctors, to stop looking away from death and to stay present with those we love when it comes near."
+        ],
+        [
+          "Thich Nhat Hanh: the cloud and the rain",
+          "The Vietnamese Zen teacher Thich Nhat Hanh approaches loss from another angle entirely. In No Death, No Fear, published in English in 2002, he invites us to look closely at what we mean by death at all.",
+          "His favourite image is a cloud. When a cloud seems to vanish from the sky, it has not become nothing. It has become rain, which becomes river, which feeds rice and tea and people. Nothing is truly lost; it simply continues in another form. In the same way, he suggests, the people we love continue in us: in our gestures, our values, the way we laugh, the dishes we cook, the kindness they taught us.",
+          "He describes how, after his own mother died, he felt her presence returning to him, not as a ghost but as a living continuation in his own body and mind. For him, mourning includes noticing these continuations and caring for them, so that what was best in the person keeps flowing into the world.",
+          "This view does not ask us to stop missing anyone. It asks us to widen the frame, so that loss is held inside a larger sense of belonging. Many readers, whatever their faith or lack of it, find this a gentle and practical comfort: we can honour someone by living what they gave us."
+        ],
+        [
+          "Joan Didion: the year the mind played tricks",
+          "On the last days of December 2003, the American writer Joan Didion was sitting down to dinner with her husband, the writer John Gregory Dunne, when he suffered a sudden heart attack and died. At the same time their only daughter, Quintana, was seriously ill in hospital. The Year of Magical Thinking, published in 2005, is Didion's account of the year that followed.",
+          "Didion was famous for her cool, precise prose, and she brings the same precision to her own mind under pressure. The magical thinking of the title is the quiet, irrational belief that she might somehow undo what happened. She could not bring herself to give away her husband's shoes, because some part of her felt he might return and need them. She replayed the evening again and again, searching for the moment where it could have gone differently.",
+          "What is striking is that she does not judge herself harshly for this. She studies it, almost like a reporter, and in doing so shows readers that such thoughts are a normal part of grief, not a sign of losing one's mind. The brain, faced with a fact too large to absorb, takes time to update. Part of mourning is the slow, repeated work of learning, again and again, that the person is really gone."
+        ],
+        [
+          "Chimamanda Ngozi Adichie: grief in a time of distance",
+          "In 2020, during the first year of the pandemic, the Nigerian novelist Chimamanda Ngozi Adichie lost her father. She was in the United States; her family was spread across countries and joined each other by video call. Travel was difficult and gatherings were restricted. Notes on Grief, a short book published in 2021, gathers her reflections on those months.",
+          "Adichie writes with tenderness about her father: his gentleness, his humour, his love of learning. She also writes frankly about the parts of grief people rarely mention: the anger, the physical shock, the irritation at well-meant clichés, the strange feeling that the world should stop and yet it carries on. She explores the mourning customs of her Igbo heritage, with their gatherings and rituals, and how painful it was to be unable to take part in them fully.",
+          "Her book is a reminder that grief is shaped by culture and circumstance. The way a community mourns together can hold people up, and its absence can make loss lonelier. It also shows that there is no single dignified way to grieve. Love can come out as tears, as laughter at a remembered joke, or as fury."
+        ],
+        [
+          "Common misunderstandings and traps",
+          "The first trap is treating grief as a schedule. Kübler-Ross herself did not intend her five reactions to be a fixed sequence that everyone must pass through in order. Many people move back and forth, skip some reactions or feel several at once. Using the stages as a checklist can make a grieving person feel they are failing.",
+          "The second trap is the idea of closure, as if one day a door shuts and the loss no longer matters. Most people find instead that grief changes shape. It becomes less constant and less sharp, but it can return on an anniversary or at the sound of a familiar song. This is not a relapse. It is love remembering.",
+          "The third trap is comparing losses. A friend's grief over a pet, a job or a broken engagement is not a competition with someone who has lost a spouse. Each loss is real to the person carrying it.",
+          "The fourth trap is believing that strong people do not grieve, or that faith should make it painless. Lewis, a man of deep faith, and Boethius, a philosopher, both wept. Wisdom does not cancel sorrow; it gives sorrow somewhere to go.",
+          "A final trap is isolation. Grief can make us withdraw just when company would help. If sadness becomes overwhelming or long-lasting, or daily life becomes very hard, reaching out to trusted people or a qualified professional is an act of courage, not weakness."
+        ],
+        [
+          "How to be with someone who grieves",
+          "Many of us feel clumsy around a grieving friend. These books suggest a few simple guidelines. Presence matters more than perfect words. Saying the name of the person who died, and sharing a specific memory, is often more comforting than general phrases. Practical help, such as a meal, a lift or an hour of childcare, can mean more than advice.",
+          "It also helps to remember that grief lasts long after the funeral. The weeks and months later, when everyone else has returned to normal life, are often the loneliest. A message on an ordinary day, simply saying you are thinking of them, can be a quiet gift."
+        ],
+        [
+          "A practice for carrying the lamp",
+          "Here is a gentle daily practice, drawing on all six writers, for anyone living with a loss, recent or old.",
+          "Each morning, take a few slow breaths and name what you are feeling without judging it, as Lewis did in his notebooks. Tiredness, anger, numbness and even relief are all allowed.",
+          "Once a day, notice one continuation of the person or thing you have lost, as Thich Nhat Hanh suggests: a habit, a phrase, a value you carry. Let yourself feel grateful that it lives on through you.",
+          "When magical thinking appears, as Didion describes, simply observe it kindly. You do not have to argue with it or obey it.",
+          "Once a week, ask yourself the question Boethius learned to ask: what remains that cannot be taken away? Your capacity to love, to learn and to choose the good is still here.",
+          "And finally, as Kübler-Ross and Adichie both remind us, do not grieve entirely alone. Share a memory with someone, join a gathering, or simply let a friend sit with you. Grief is love that has nowhere to go; part of healing is finding it new places to land."
+        ]
+      ]
+    }
+  ]
+}
