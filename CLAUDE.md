@@ -8,7 +8,7 @@ Run once per day. Use the date in India Standard Time (Asia/Kolkata) as `DATE`.
 
 1. If `content/days/DATE.json` already exists, stop: today's content is done.
 2. Run `python3 scripts/validate.py --catalog` to print every book and read theme already used. Never repeat a book title, and don't repeat a read theme used in the last 30 days.
-3. Write `content/days/DATE.json` with exactly **3 cards** and **1 read** in the format below.
+3. Write `content/days/DATE.json` with exactly **3 cards** and **1 read** in the format below. **If `drafts/DATE-read.json` exists, use that file, unchanged, as the day's read instead of writing a new one** (the owner approved it), then delete the draft file in the same commit. Still write the 3 new cards.
 4. Add `{"date": "DATE", "cards": 3, "reads": ["<read id>"]}` to the end of `days` in `content/index.json`.
 5. Run `python3 scripts/validate.py`. Fix every error it reports and run it again until it passes.
 6. Commit with the message `Daily content DATE` and push to `main`.
