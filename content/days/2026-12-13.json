@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-13",
+ "cards": [
+  {
+   "title": "Hayy ibn Yaqzan",
+   "author": "Ibn Tufail",
+   "origin": "Al-Andalus (Spain)",
+   "era": "12th century",
+   "cat": "learn",
+   "learnings": [
+    "Careful observation and patient reasoning can carry a curious mind remarkably far, even without teachers.",
+    "Every question you answer honestly opens a deeper question waiting just behind it.",
+    "Truth reached by your own effort feels different from truth you were simply handed."
+   ],
+   "try": "Pick one everyday object near you and spend five minutes asking how it works and why it is shaped that way."
+  },
+  {
+   "title": "The God of Small Things",
+   "author": "Arundhati Roy",
+   "origin": "India",
+   "era": "1997",
+   "cat": "arts",
+   "learnings": [
+    "Small, ordinary moments often shape a life more deeply than the big events we remember.",
+    "Unspoken rules about who may love whom can quietly break families apart.",
+    "Children see the cruelty of the adult world clearly, even when they cannot name it."
+   ],
+   "try": "Write down three small moments from today that you would normally forget, and notice what they reveal."
+  },
+  {
+   "title": "Educated",
+   "author": "Tara Westover",
+   "origin": "USA",
+   "era": "2018",
+   "cat": "dev",
+   "learnings": [
+    "Education is not only gaining facts; it is gaining the freedom to see your life differently.",
+    "You can love your family deeply and still choose a different path for yourself.",
+    "Memory is unreliable, so hold your version of the past with honesty and some humility."
+   ],
+   "try": "Spend twenty minutes learning something you were once told was not for people like you."
+  }
+ ],
+ "reads": [
+  {
+   "id": "curiosity-2026-12-13",
+   "cat": "learn",
+   "scene": "learn",
+   "title": "Keeping the question alive",
+   "sub": "Curiosity through the Katha Upanishad, Plato, the Great Learning, Feynman, Leslie, Gilbert and Jahren",
+   "books": [
+    "Katha Upanishad — Traditional (Vedic)",
+    "Theaetetus — Plato",
+    "The Great Learning — Confucian classic (trad. Zengzi)",
+    "The Pleasure of Finding Things Out — Richard Feynman",
+    "Curious: The Desire to Know and Why Your Future Depends on It — Ian Leslie",
+    "Big Magic: Creative Living Beyond Fear — Elizabeth Gilbert",
+    "Lab Girl — Hope Jahren"
+   ],
+   "sections": [
+    [
+     "The question behind the question",
+     "Watch a four-year-old for an afternoon and you will hear the word why dozens of times. Why is the sky that colour? Why do ants walk in a line? Why did grandfather go away? Each answer only produces another question, and adults often run out of patience long before the child runs out of wonder. Somewhere between childhood and adulthood, most of us learn to stop asking. We become busy, efficient and certain. We collect answers and quietly lose the habit of questions.",
+     "Yet curiosity is not a childish luxury. It is one of the deepest engines of a good life. It keeps the mind supple as we age, softens our judgements of other people, and turns ordinary days into small adventures. It is also the quiet root of learning, science, art and friendship. This read follows curiosity through seven books from very different worlds: an ancient Indian dialogue with Death, a Greek conversation about knowledge, a Chinese classic on learning, a physicist who never stopped asking, a writer who studies curiosity itself, a novelist who treats it as a creative compass, and a scientist who spends her life listening to plants."
+    ],
+    [
+     "The boy who would not be distracted",
+     "The Katha Upanishad opens with a small family drama. A father named Vajashravas is performing a sacrifice in which he is meant to give away his wealth, but he is handing over old, worn-out cows. His young son, Nachiketa, notices the hollowness of the gesture and keeps asking his father to whom he himself will be given. Irritated, the father finally snaps that he will give the boy to Death.",
+     "Nachiketa takes him at his word. He goes to the house of Yama, the lord of death, and waits there three days without food because Yama is away. To make amends, Yama offers him three wishes. The boy asks first for his father's peace of mind, then for knowledge of a sacred fire ritual. For his third wish he asks the question nobody wants to face: what happens to a person after death?",
+     "Yama tries to wriggle out of it. He offers long life, sons and grandsons, gold, horses, music and beautiful companions, anything but this answer. Nachiketa calmly refuses them all, saying that such pleasures fade and wear out the senses. Impressed, Yama teaches him the difference between what is pleasant and what is truly good, and explains that the wise choose the good even when the pleasant pulls hard.",
+     "Here is the first lesson about curiosity. Real curiosity has a direction. It is not merely wanting more input; it is a steady wish to understand what matters most. Nachiketa is curious the way a lamp is bright: quietly, persistently, and without being bought off by easier rewards."
+    ],
+    [
+     "Wonder as a beginning",
+     "In Plato's dialogue Theaetetus, Socrates talks with a gifted young mathematician about a simple-sounding question: what is knowledge? The young man offers answers, and Socrates gently tests each one until it gives way. When Theaetetus admits that he feels dizzy with puzzlement, Socrates is delighted. That feeling of wonder, he says, is exactly where philosophy begins.",
+     "Socrates also describes himself as a kind of midwife. He claims to have no wisdom of his own to hand out. Instead, he helps others bring their own ideas to birth, and then checks carefully whether each newborn idea is healthy or only a wind-egg, something that looks real but holds nothing inside.",
+     "Strikingly, the dialogue ends without a final definition. Some readers find that frustrating. But the point is that Theaetetus leaves wiser than he came, because he now knows what he does not know, and he will be gentler with others for having discovered his own confusion. Curiosity, in Plato's picture, is not a race to the answer. It is a willingness to stay inside a good question long enough for it to change you."
+    ],
+    [
+     "Investigating things, one by one",
+     "The Great Learning is a short Confucian text, traditionally linked to the disciple Zengzi, which later became one of the Four Books studied across China for centuries. It sets out a famous chain. If you wish to bring peace to the world, first order your state; to order your state, first order your family; to order your family, first cultivate yourself; to cultivate yourself, first set your heart right and make your intentions sincere. And to do that, you must first extend your knowledge, which begins with the investigation of things.",
+     "It is a remarkable idea: that the public good rests, finally, on a person's patient attention to the world. Later scholars argued for centuries about what investigating things really meant. Some said it meant studying the principle within every object, from a bamboo stalk to a human relationship. Others said it meant looking honestly into one's own mind.",
+     "Either way, the text treats curiosity not as idle entertainment but as a moral practice. To look closely, to ask why, and to keep learning is part of becoming trustworthy. A curious person who refuses to fool themselves becomes, over time, a better friend, parent, colleague and citizen."
+    ],
+    [
+     "The name of the bird",
+     "The physicist Richard Feynman loved to tell stories about his father, and several appear in The Pleasure of Finding Things Out, a collection of his talks and interviews. One is about birds. His father pointed out that you could learn the name of a bird in many languages and still know nothing at all about the bird itself. The real knowledge lay in watching what it did: how it pecked at its feathers, why, and what that told you about its life.",
+     "Feynman spent his life separating names from understanding. He was suspicious of people who could recite terms without being able to explain them simply. He also made peace with not knowing. He said he would rather live with doubt and uncertainty than hold answers that might be wrong, and that the open, unanswered questions were what made the world interesting rather than frightening.",
+     "His curiosity was also playful. He tinkered with radios as a boy, picked locks, played drums, and treated puzzles as games rather than tests. That playfulness was not a distraction from serious work; it was the fuel for it. When we are anxious to look clever, curiosity shrinks. When we let ourselves enjoy a problem, it grows."
+    ],
+    [
+     "Two kinds of hunger",
+     "In Curious, the writer Ian Leslie draws a helpful distinction. Diversive curiosity is the restless pull toward anything new: the next headline, the next video, the next notification. It is natural and sometimes useful, but on its own it skims. Epistemic curiosity is the deeper desire to understand, the kind that makes you stay with a subject, read the second book, and ask a better question than the one you started with.",
+     "Leslie adds a third kind he calls empathic curiosity: genuine interest in the thoughts and feelings of other people, especially those unlike ourselves. This is the curiosity that turns arguments into conversations and strangers into neighbours.",
+     "One of his most surprising points is that curiosity depends on knowledge. We are most curious when we know a little, enough to sense a gap, but not so much that the subject feels closed. A person with no background in a field often finds it dull; a person with some background finds it full of intriguing holes. So the more you learn, the more you can wonder. Curiosity is not the opposite of expertise. It is what expertise feels like from the inside when it stays humble.",
+     "Leslie also warns that instant answers can weaken our appetite. When every small question is settled in seconds, we rarely experience the useful discomfort of not knowing, which is exactly the feeling that drives deep learning."
+    ],
+    [
+     "Following the faint signal",
+     "In Big Magic, Elizabeth Gilbert offers advice that many people find a relief. We are often told to follow our passion. But passion can be intimidating, she says; it can feel like a blazing fire we are supposed to have and somehow lack. Curiosity is gentler and more available. It asks only that you notice what interests you, even slightly, and turn your head toward it.",
+     "Gilbert describes curiosity as a trail of small clues. You may not know where it leads. You simply follow one mild interest, then the next, the way you might follow a scavenger hunt. Sometimes the trail ends in a book, a garden, a new friendship or a change of career. Sometimes it simply makes an ordinary month more alive.",
+     "This is wise counsel for anyone who feels stuck or uninspired. You do not need a grand calling to begin. You need only be honest about what catches your attention and willing to spend a little time with it."
+    ],
+    [
+     "A life spent asking leaves",
+     "Hope Jahren's memoir Lab Girl braids two stories together: her own path as a scientist who studies plants and soil, and the quiet lives of trees, seeds and leaves. She grew up in Minnesota, spending evenings in the college laboratory where her father taught, and she describes that space as a place where she felt she belonged.",
+     "Her chapters on plants are full of patient wonder. She writes about seeds that can wait for years, even far longer, for the right conditions before they begin to grow, and about the hidden work a tree does simply to stay alive in one place. Through her eyes, a leaf becomes an achievement and a forest becomes a long conversation.",
+     "Lab Girl also shows the unglamorous side of curiosity: years of difficult funding, broken equipment, long nights and experiments that fail. Jahren's curiosity survives because it is shared. Her long working friendship with her lab partner, Bill, is one of the warmest threads in the book. Curiosity, she suggests, is sustained not by genius alone but by stubbornness, good company and a sense of humour."
+    ],
+    [
+     "Traps along the way",
+     "Curiosity can be misunderstood. The first trap is mistaking stimulation for curiosity. Scrolling feels like exploring, but it often leaves us scattered and oddly empty. Leslie's diversive curiosity is useful as a spark, but without the slower, deeper kind it never catches fire.",
+     "The second trap is nosiness. Curiosity about other people becomes unkind when it seeks gossip, power or entertainment at their expense. Empathic curiosity asks what life is like for someone; nosiness asks for material. The difference often shows in whether the other person feels larger or smaller after the conversation.",
+     "The third trap is collecting names instead of understanding, the lesson of Feynman's bird. It is easy to sound informed and remain unchanged. The fourth trap is believing curiosity is a fixed trait that some people simply have. Every book here suggests the opposite: curiosity is a practice that grows with knowledge, attention and play, and shrinks with fear, hurry and certainty.",
+     "The final trap is impatience with mystery. Nachiketa had to wait at Death's door before receiving his answer, and Theaetetus went home without one. Some questions are meant to be lived with, not settled, and a curious life learns to treat them as companions rather than failures."
+    ],
+    [
+     "Practices for a curious week",
+     "Day one: choose one ordinary thing, like a kettle, a leaf or a coin, and write five questions about it before looking anything up. Day two: in one conversation, ask a follow-up question and then another, and listen without planning your reply. Day three: pick a subject you think is boring and read for twenty minutes about it, noticing when the first flicker of interest appears.",
+     "Day four: delay one search. When a question comes up, sit with it for an hour and guess the answer first. Day five: explain something you know to a child or a friend in plain words, the way Feynman would, and notice where your understanding is thin. Day six: follow one small interest the way Gilbert suggests, without needing it to become anything. Day seven: spend time outdoors with one living thing, as Jahren does, and simply watch it.",
+     "Some questions to carry: what did I wonder about as a child, and what happened to that wonder? Where do I pretend to know more than I do? Whose life am I genuinely curious about, and whose do I merely judge? Which question in my life am I avoiding, the way Yama tried to dodge Nachiketa?",
+     "Curiosity does not demand that you become a scholar or a scientist. It only asks that you stay a little open, a little playful and a little brave, ready to be surprised by a world that is far stranger and richer than any of us has yet noticed."
+    ]
+   ]
+  }
+ ]
+}
