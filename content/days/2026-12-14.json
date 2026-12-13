@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-14",
+ "cards": [
+  {
+   "title": "The Dhammapada",
+   "author": "The Buddha (trad.)",
+   "origin": "India",
+   "era": "c. 3rd century BCE (trad.)",
+   "cat": "mind",
+   "learnings": [
+    "Your thoughts quietly shape your days, so tending your mind matters more than controlling the world.",
+    "Answering hostility with more hostility only feeds the fire; calm goodwill is what finally lets it die down.",
+    "The hardest and most worthwhile victory is the one you win over your own restless habits."
+   ],
+   "try": "Before reacting to one irritation today, take three slow breaths and then choose your response deliberately."
+  },
+  {
+   "title": "Their Eyes Were Watching God",
+   "author": "Zora Neale Hurston",
+   "origin": "USA",
+   "era": "1937",
+   "cat": "arts",
+   "learnings": [
+    "A person can spend years living by other people's expectations before finding the courage to choose their own life.",
+    "Real love makes room for your voice instead of asking you to stay quiet.",
+    "Telling your story in your own words is a powerful way of claiming your life as yours."
+   ],
+   "try": "Share one honest story from your life with a friend, told fully and in your own words."
+  },
+  {
+   "title": "Drive: The Surprising Truth About What Motivates Us",
+   "author": "Daniel H. Pink",
+   "origin": "USA",
+   "era": "2009",
+   "cat": "work",
+   "learnings": [
+    "Once pay feels fair, extra rewards and threats often weaken the motivation behind creative, complex work.",
+    "People do their best work when they have autonomy, a path to mastery and a sense of purpose.",
+    "Mastery is a slow climb you never fully finish, and that endless horizon is what keeps work interesting."
+   ],
+   "try": "Choose one task today, decide for yourself how and when to do it, and notice how your energy changes."
+  }
+ ],
+ "reads": [
+  {
+   "id": "forgiveness-2026-12-14",
+   "cat": "mind",
+   "scene": "dev",
+   "title": "Setting down the stone",
+   "sub": "Forgiveness through Thiruvalluvar, Hugo, Arendt, Wiesenthal, the Tutus and Luskin",
+   "books": [
+    "Thirukkural — Thiruvalluvar",
+    "Les Misérables — Victor Hugo",
+    "The Human Condition — Hannah Arendt",
+    "The Sunflower — Simon Wiesenthal",
+    "The Book of Forgiving — Desmond Tutu and Mpho Tutu",
+    "Forgive for Good — Fred Luskin"
+   ],
+   "sections": [
+    [
+     "The weight we keep carrying",
+     "Most of us carry at least one old wound that still aches when we touch it. A parent who never apologised. A friend who betrayed a confidence. A colleague who took credit for our work. Years can pass, and yet the memory returns with surprising force, as if the event happened last week. We replay the conversation, rehearse what we should have said, and feel the same tightness in the chest.",
+     "Forgiveness is one of the oldest answers humanity has offered to this ache, and also one of the most misunderstood. Some hear the word and think of weakness, of letting people off the hook. Others feel pressured to forgive before they are ready, as though their pain were an inconvenience to everyone else. This read walks through six very different books, from an ancient Tamil classic to a modern psychology programme, to understand what forgiveness really asks of us, what it does not ask, and how it can slowly loosen the knot."
+    ],
+    [
+     "The patience of the earth: the Thirukkural",
+     "Around two thousand years ago, the Tamil poet-sage Thiruvalluvar composed the Thirukkural, a collection of short couplets on virtue, wealth and love. Among its chapters is one on forbearance, the capacity to bear wrongs without being consumed by them. Its central image is the earth itself, which quietly supports even the people who dig into it. The suggestion is not that we should be doormats, but that there is a kind of strength in being steady ground rather than a reflex of retaliation.",
+     "The Kural also makes a striking psychological observation. The pleasure of revenge, it notes, lasts only a day, while the dignity of restraint lasts a lifetime. Elsewhere it goes further, suggesting that the most fitting response to someone who has harmed us is to do them good, so that they are left to feel the weight of their own action. This is not naive. Valluvar wrote extensively about statecraft and justice, so he knew that wrongs must sometimes be checked. His point is about the inner posture: you can oppose harm without letting hatred take up residence in you.",
+     "What makes this ancient text useful today is its framing. Forbearance is presented as a mark of greatness, not of defeat. The person who can absorb an insult without collapsing into bitterness is described as admirable, like someone who carries a heavy load with an easy gait."
+    ],
+    [
+     "Mercy that changes a life: Les Misérables",
+     "Victor Hugo's novel, published in France in 1862, opens with one of literature's most famous acts of mercy. Jean Valjean, released after nineteen years of hard labour for stealing bread and trying to escape, is hardened and suspicious. A kindly bishop, Monseigneur Myriel, gives him shelter. Valjean repays him by stealing his silver. When the police drag him back, the bishop calmly tells them the silver was a gift, and then hands Valjean the candlesticks too, as if he had forgotten them.",
+     "That single gesture breaks something open in Valjean. He has been treated as a criminal for so long that he has become one inside. Mercy confronts him with a different picture of himself, and the rest of the novel follows his long, imperfect effort to live up to it. Hugo shows forgiveness not as a feeling but as an act that can reshape another person's sense of who they are.",
+     "Yet Hugo also gives us Inspector Javert, the man who cannot bear mercy. When Valjean spares his life, Javert's rigid world of fixed categories, where people are either good or bad forever, simply cannot hold. The contrast is instructive. Forgiveness requires us to believe that people are more than their worst moment, and that belief can feel threatening if our sense of order depends on keeping others in boxes."
+    ],
+    [
+     "Undoing the irreversible: Hannah Arendt",
+     "In The Human Condition, published in 1958, the political philosopher Hannah Arendt offered a remarkably clear account of why forgiveness matters for any shared life. Human actions, she observed, have two troubling features. They are unpredictable, because we never know how others will respond, and they are irreversible, because what has been done cannot be undone. Without some remedy, every mistake would bind us forever to its consequences.",
+     "Arendt saw two human capacities as the answers. Promising helps with unpredictability by giving us islands of reliability in an uncertain future. Forgiving helps with irreversibility by releasing people from the endless chain of what they did. Without forgiveness, she suggested, we would be like a person trapped by a single deed, unable to begin again.",
+     "This is a profound idea. Forgiveness is not just a private emotional matter; it is what makes new beginnings possible between people, in families, workplaces and even nations. It does not pretend the deed never happened. It decides that the deed will not be the final word. Arendt also noted that forgiveness is personal: we forgive a someone, not merely a something, which is why it can feel so intimate and so difficult."
+    ],
+    [
+     "The question with no easy answer: The Sunflower",
+     "Simon Wiesenthal's The Sunflower, first published in German in 1969, begins with an experience from his time as a prisoner in a Nazi concentration camp. He is taken to the bedside of a dying young SS soldier, who confesses to taking part in an atrocity against Jewish families and asks Wiesenthal, as a Jew, for forgiveness. Wiesenthal listens, then leaves the room without saying a word. For the rest of his life he wondered whether he had done the right thing.",
+     "The second part of the book gathers responses from theologians, writers, survivors and thinkers across many traditions. They disagree sharply. Some say only the victims themselves could forgive, and they were dead. Others argue that compassion for a dying man was still possible. Some point to traditions that emphasise repentance and repair; others to traditions that emphasise boundless mercy.",
+     "The value of The Sunflower lies precisely in its refusal to tidy things up. It reminds us that forgiveness cannot be demanded, that there may be wrongs no individual has the standing to forgive on behalf of others, and that silence can be an honest response. Anyone who tells you forgiveness is always simple has not sat with this book."
+    ],
+    [
+     "Forgiveness as a path: Desmond and Mpho Tutu",
+     "Archbishop Desmond Tutu chaired South Africa's Truth and Reconciliation Commission after apartheid, listening to testimony of terrible cruelty. With his daughter Mpho Tutu, an Anglican priest, he later wrote The Book of Forgiving, published in 2014, which distils that experience into a practical approach for ordinary lives.",
+     "They describe a fourfold path. First, telling the story: saying plainly what happened, without minimising it. Second, naming the hurt: acknowledging how it affected you, emotionally and practically. Third, granting forgiveness: choosing to release your claim to revenge. Fourth, renewing or releasing the relationship: deciding whether to rebuild trust or to let the relationship go with peace.",
+     "That fourth step is important. The Tutus are clear that forgiving does not oblige you to return to a harmful situation. Reconciliation is sometimes possible and beautiful, but sometimes the wise and loving choice is distance. They also insist that forgiveness does not erase accountability. A person can be forgiven and still face consequences. In their framing, forgiveness is less a single moment than a path you may walk many times, especially with deep wounds."
+    ],
+    [
+     "Forgiveness for your own peace: Fred Luskin",
+     "The psychologist Fred Luskin, who led the Stanford Forgiveness Project, brought these ideas into the language of everyday wellbeing in Forgive for Good, published in 2002. His research involved people carrying hurts of every size, from workplace slights to profound personal betrayals. His central claim is that forgiveness is something you do mainly for your own peace, not as a favour to the other person.",
+     "Luskin describes how a grievance forms. We take a painful event personally, blame the offender for how we feel, and then repeat a grievance story, a fixed narrative we tell ourselves and others in which we are mainly the injured party. Often underneath lies what he calls an unenforceable rule: a firm expectation that others must behave in a particular way, which we cannot actually make them follow. When they break it, we suffer again each time we remember.",
+     "His practical suggestions are modest and humane. Notice when the grievance story is running. Bring your attention back to things in your life that are good. Shift from demanding what you cannot control to hoping for it while looking for other ways to meet your real needs. Over time, he argues, the story can shift from one about a victim to one about a person who found the strength to move on."
+    ],
+    [
+     "Common misunderstandings and traps",
+     "Put these books side by side and several confusions fall away. The first is believing that forgiveness means approval. None of these authors suggest that what happened was acceptable. Valluvar, the Tutus and Arendt all take wrongdoing seriously. Forgiveness answers the question of what you will carry, not whether the act was wrong.",
+     "The second trap is rushing. Pressuring yourself, or someone else, to forgive quickly can bury pain rather than heal it. The Tutus place telling the story and naming the hurt before granting forgiveness for good reason. Skipping those steps often produces a brittle, performed forgiveness that cracks under the next reminder.",
+     "The third confusion is equating forgiveness with reconciliation. You can forgive someone and still choose not to trust them, not to see them, or not to share your life with them. Boundaries and forgiveness are companions, not opposites.",
+     "The fourth trap is turning forgiveness into a moral test. The Sunflower shows that thoughtful people disagree about where its limits lie. If you are not ready, that does not make you a bad person. It may simply mean the wound needs more care first.",
+     "Finally, there is the trap of forgetting ourselves. Many of us are far harsher with our own mistakes than with anyone else's. Arendt's insight applies inward too: without some release from what we have done, we cannot begin again."
+    ],
+    [
+     "A 7-day practice",
+     "Choose one hurt to work with this week, ideally a moderate one rather than the deepest wound of your life. Begin small, the way you would train a muscle.",
+     "Day one: write the story of what happened in plain language, as the Tutus suggest, without exaggerating or minimising. Day two: name the hurt. Write how it affected your feelings, your choices and your sense of yourself. Day three: look for the unenforceable rule, in Luskin's sense. What did you expect that you could not actually control? Rewrite it as a hope rather than a demand.",
+     "Day four: like Valluvar's steady earth, practise forbearance in one small moment. When someone irritates you, pause before reacting and notice that you can choose. Day five: reflect on Arendt's idea of new beginnings. What would you do differently if this hurt no longer defined the relationship or your mood? Day six: decide, without pressure, whether you want to renew the relationship or release it, and what boundaries would protect you either way.",
+     "Day seven: turn the practice inward. Recall one thing you regret doing and write yourself a short, kind note acknowledging the mistake and what you have learned. If you notice that a hurt involves ongoing harm, or feels too heavy to carry alone, it is wise to talk with a trusted friend, elder or counsellor."
+    ],
+    [
+     "Questions to carry",
+     "What story about this hurt have I been repeating, and is it the whole story? What rule did I expect others to follow that I could never actually enforce? Am I being asked to forgive, or to reconcile, and do I want both, one or neither? What would a new beginning look like here, even a small one?",
+     "Forgiveness, these books suggest, is not a single grand gesture but a quiet strengthening over time. Like the bishop's candlesticks, it can open a door for another person. Like the steady earth, it can give us ground to stand on. And like Arendt's new beginning, it can return to us the future that an old hurt has been holding. You do not have to get there today. You only have to take the next honest step."
+    ]
+   ]
+  }
+ ]
+}
