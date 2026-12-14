@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-15",
+  "cards": [
+    {
+      "title": "The Little Prince",
+      "author": "Antoine de Saint-Exupéry",
+      "origin": "France",
+      "era": "1943",
+      "cat": "dev",
+      "learnings": [
+        "The things that matter most are usually invisible at first glance; you see them clearly only with the heart.",
+        "Something becomes precious to you because of the time and care you have poured into it.",
+        "Grown-ups often chase numbers and titles, while children remember to ask what someone actually loves."
+      ],
+      "try": "Spend fifteen unhurried minutes with someone you love today, giving them your full attention and asking about what delights them."
+    },
+    {
+      "title": "Toyota Production System: Beyond Large-Scale Production",
+      "author": "Taiichi Ohno",
+      "origin": "Japan",
+      "era": "1978",
+      "cat": "work",
+      "learnings": [
+        "When something goes wrong, ask why several times in a row until you reach the real cause.",
+        "Doing more than is needed, before it is needed, is a hidden form of waste.",
+        "Go and see the actual work with your own eyes instead of judging it from reports and assumptions."
+      ],
+      "try": "Pick one recurring problem at work or home, ask why five times, and write down the root cause you find."
+    },
+    {
+      "title": "How We Think",
+      "author": "John Dewey",
+      "origin": "USA",
+      "era": "1910",
+      "cat": "learn",
+      "learnings": [
+        "Real thinking begins with a felt difficulty, a moment of genuine puzzlement, not with memorising answers.",
+        "Holding back your first conclusion long enough to test it is the heart of careful thought.",
+        "Curiosity, open-mindedness and wholeheartedness are habits we can grow, not gifts some people simply have."
+      ],
+      "try": "When you meet a puzzling problem today, write two possible explanations before choosing one, then check which fits the facts."
+    }
+  ],
+  "reads": [
+    {
+      "id": "time-2026-12-15",
+      "cat": "mind",
+      "scene": "work",
+      "title": "The hours we are given",
+      "sub": "Time through Ecclesiastes, Seneca, Ende, Rovelli, Burkeman and Odell",
+      "books": [
+        "Ecclesiastes — Qohelet (trad.)",
+        "On the Shortness of Life — Seneca",
+        "Momo — Michael Ende",
+        "The Order of Time — Carlo Rovelli",
+        "Four Thousand Weeks — Oliver Burkeman",
+        "Saving Time — Jenny Odell"
+      ],
+      "sections": [
+        [
+          "The feeling of never enough",
+          "Ask almost anyone how they are, and a familiar answer comes back: busy. We say it with a sigh, sometimes with a little pride. Calendars are full, messages keep arriving, and the list of things we mean to do grows faster than the list of things we finish. We buy apps to organise our hours, wake earlier, answer emails on the train, and still the day ends with the uneasy sense that time slipped through our fingers.",
+          "This feeling is not new, and it is not only a modern problem of smartphones and office jobs. Thinkers in ancient Rome, in the Hebrew scriptures, in post-war Germany and in our own century have all wrestled with the same question: how should a mortal being relate to time? Their answers are surprisingly consistent, and surprisingly gentle. None of them promise more hours. Instead, they invite us to change the way we hold the hours we have.",
+          "In this read we walk through six books that look at time from very different angles: a wise old book of scripture, a Roman philosopher's letter, a children's novel about stolen hours, a physicist's meditation, and two recent books on living within limits. Together they suggest that the problem is rarely a shortage of time. It is more often a confusion about what time is for."
+        ],
+        [
+          "A season for everything: Ecclesiastes",
+          "Ecclesiastes is one of the strangest and most honest books in the Hebrew Bible. Its speaker, traditionally called Qohelet, the Teacher, has tried everything a person can try: building, collecting, studying, pleasure and hard work. Again and again he arrives at the same unsettling conclusion. All of it passes, like breath on a cold morning. Generations come and go, the sun rises and sets, and the rivers keep running into a sea that never fills.",
+          "This could sound bleak, and at first it is. But the book is famous for a different idea as well: that life moves in seasons. There is a time for planting and a time for pulling up, a time for grief and a time for dancing, a time to speak and a time to stay silent. The Teacher is not giving a timetable. He is reminding us that no single mood or task is meant to fill our whole life, and that trying to force every season into one is a source of much frustration.",
+          "His practical conclusion is quietly radical. Since we cannot control the larger sweep of events, he suggests we receive the simple gifts of each day with gladness: food shared with people we love, satisfying work, the light of morning. The transience that first looked like a curse becomes a reason to stop postponing joy. If everything passes, then this ordinary afternoon matters precisely because it will not return."
+        ],
+        [
+          "Life is long if you use it: Seneca",
+          "Around the middle of the first century, the Roman philosopher Seneca wrote a short essay to a friend named Paulinus, now known in English as On the Shortness of Life. Its opening argument turns a common complaint upside down. People everywhere lament that life is too brief, he says, but the truth is that we are given plenty of time. We simply waste a great deal of it.",
+          "Seneca notices something odd about human behaviour. We guard our money and property fiercely, and would never let a stranger walk off with our land. Yet we hand our hours to anyone who asks for them, without a second thought, as though time cost nothing. He describes people so absorbed in ambition, social obligations and endless errands that they reach old age having been busy for decades without ever really living.",
+          "His remedy is not idleness but deliberate attention. Seneca prizes the hours spent in reflection, in learning from the wise people of the past and in understanding oneself. He also points out that the past is the one portion of time that can never be taken from us, while the busy person rushes past it, unable to look back calmly. To live well, in his view, is to treat each day as something we own and choose to spend, rather than something that is spent on our behalf."
+        ],
+        [
+          "The men in grey: Michael Ende's Momo",
+          "In 1973, the German writer Michael Ende published Momo, a novel that is often shelved with children's books but speaks just as clearly to adults. Momo is a small, ragged girl who lives in the ruins of an old amphitheatre at the edge of a city. She owns almost nothing, but she has one remarkable gift: she listens. When people sit with her, they find their own thoughts becoming clearer, and quarrels that seemed hopeless begin to soften.",
+          "Then the grey gentlemen arrive. Smartly dressed and endlessly polite, they work for a so-called time-savings bank. They persuade the townspeople to cut out anything that seems inefficient: chatting with customers, caring for an elderly mother, visiting a friend, daydreaming. The saved time, they promise, will be stored and returned with interest. In fact, the grey gentlemen are feeding on it. The city grows faster, richer and colder, and the people grow more hurried and less happy the more time they save.",
+          "One of the most loved passages in the book belongs to Beppo, an old road sweeper who is Momo's friend. He explains that when he faces a very long street, he never thinks about the whole length of it, because that makes him anxious and he ends up rushing. He thinks only of the next step and the next sweep of the broom. That way the work becomes almost pleasant, and before he knows it, the whole street is clean. Ende's fable suggests that the way we hold our time shapes the quality of our lives far more than the amount of it we save."
+        ],
+        [
+          "Time is not what we think: Carlo Rovelli",
+          "The Italian physicist Carlo Rovelli brings a very different kind of wisdom in The Order of Time, published in Italian in 2017 and in English the following year. He takes the ordinary picture of time, a single clock ticking evenly for the whole universe, and gently dismantles it. Time passes slightly faster in the mountains than at sea level. There is no single present moment shared by everything in the cosmos. Much of what we feel as the flow of time is bound up with how heat and disorder spread, and with the way our own minds remember the past and anticipate the future.",
+          "This is not just a lesson in physics. Rovelli suggests that the world is better understood as a web of events and happenings than as a collection of fixed things. A stone, a person, a friendship: each is more like a long, slow process than an object frozen in place. Our sense of time, he argues, is deeply connected to memory. We are, in a sense, the stories we carry forward from one moment to the next.",
+          "Near the end of the book, Rovelli turns tender. He reflects on the sadness that comes from knowing that everything we love will pass, and he treats that sadness not as a defect but as part of what gives life its depth. Understanding time scientifically does not remove the ache of impermanence. It can, however, soften our grip and make us a little more curious and a little less afraid."
+        ],
+        [
+          "Four thousand weeks: Oliver Burkeman",
+          "The British journalist Oliver Burkeman spent years writing about productivity before deciding that most of it was missing the point. His book Four Thousand Weeks, published in 2021, takes its title from a sobering calculation: if you live to around eighty, you get roughly four thousand weeks. That number is shockingly small, and Burkeman uses it not to frighten us but to free us.",
+          "His central insight is that becoming more efficient rarely makes us less busy. The faster we answer messages, the more messages arrive. The more tasks we complete, the more tasks we take on. He calls this a kind of efficiency trap. Since we can never do everything, the real skill is not squeezing more in but choosing, consciously and sometimes painfully, what we will neglect.",
+          "Burkeman offers practical suggestions that follow from this. Give your most important project the first and best part of the day, before the world claims it. Keep only a few tasks in progress at any one time. Accept that you will underperform in some areas so that you can do well in the ones that matter most. And make room for activities that have no goal at all, like a walk or playing music badly, simply because they are worth doing in themselves. He also offers a gentle consolation: in the vast span of the cosmos, our lives are brief and small, which takes some of the pressure off needing to do something enormous with them."
+        ],
+        [
+          "Beyond the clock: Jenny Odell",
+          "The American artist and writer Jenny Odell, in Saving Time, published in 2023, asks where our modern experience of time came from. She traces how clock time became bound up with wages, factories and the idea that an hour is a unit of money to be bought and sold. Once time is treated purely as a resource to be maximised, she argues, it becomes very hard to experience it as anything else, and we begin to measure our own worth by our output.",
+          "Odell does not reject clocks or work. Instead, she invites readers to notice the many other kinds of time that are always running alongside the calendar: the slow time of rocks and coastlines, the seasonal time of birds and trees, the shared time of a community, the long time of history. Paying attention to these rhythms, she suggests, loosens the grip of the feeling that we are always behind.",
+          "Her book is also hopeful. If our sense of time was shaped by history and habit, then it can be reshaped. We are not only units of productivity racing a deadline. We are living beings embedded in many overlapping cycles, and remembering this can restore a sense of agency, of being someone who acts in time rather than someone who is chased by it."
+        ],
+        [
+          "Common traps along the way",
+          "The first trap is turning these ideas into yet another productivity system. It is tempting to read Burkeman or Seneca and immediately build a new, stricter schedule designed to make every minute meaningful. But the grey gentlemen in Momo would approve of that. The point is not to optimise more cleverly but to stop treating time as something to be optimised at all.",
+          "The second trap is confusing presence with passivity. Ecclesiastes and Beppo the road sweeper both talk about attending to what is in front of us, but neither recommends giving up on effort. The Teacher praises good work; Beppo sweeps an entire street. Being present means doing things wholeheartedly, one step at a time, not drifting.",
+          "A third trap is using our finitude as a reason for despair or guilt. Remembering that life is short can motivate, but dwelling on it anxiously can paralyse. Rovelli and Burkeman both treat limits as a relief rather than a threat. You cannot do everything, and you were never supposed to. A fourth, quieter trap is assuming that time well used must look impressive. A conversation, a nap in the afternoon or an hour of listening like Momo may be among the best uses of a day, even though nothing visible is produced."
+        ],
+        [
+          "What the six voices share",
+          "Across three thousand years and very different cultures, these books keep returning to a handful of ideas. Time is not truly scarce, but our attention is easily scattered. Trying to save or hoard time tends to make us poorer in it. Accepting limits, rather than fighting them, brings an unexpected sense of freedom. And the moments that matter most are often the ordinary ones we rush past on our way to something supposedly more important.",
+          "Each book adds its own colour. Ecclesiastes teaches us to welcome seasons. Seneca asks us to guard our hours as carefully as our possessions. Ende shows how efficiency can quietly drain the warmth from a life. Rovelli widens the frame until our worries look smaller. Burkeman makes the case for choosing what to neglect. Odell reminds us that there are many rhythms of time besides the clock on the wall."
+        ],
+        [
+          "A seven-day practice for living in time",
+          "Day one: notice where your time goes. Without judging yourself, jot down roughly how you spent your waking hours. Simply seeing the pattern is the beginning of choosing it. Day two: like Seneca, guard one hour as carefully as you would guard your wallet. Decide in advance what it is for, and protect it from interruptions.",
+          "Day three: practise Beppo's way. Choose a task that feels overwhelming and focus only on the next small step, then the next. Notice how your breathing changes when you stop holding the whole thing in your head. Day four: give the first good hour of your day to what matters most to you, before checking messages or news.",
+          "Day five: choose one thing to deliberately leave undone this week, and accept it calmly. Day six: spend at least twenty minutes outdoors noticing a slower time than your own: clouds moving, a tree in the wind, the light changing. Day seven: do something purely for its own sake, with no goal at all, and spend some unhurried time listening to someone you care about, the way Momo would.",
+          "Questions to carry with you: What season of life am I in right now, and what is it asking of me? Whose hours am I giving my time to, and would I choose that freely? What would I do differently if I truly accepted that I cannot do everything? Time will keep moving whatever we do. These books suggest we can move with it more gently, more attentively and with a good deal more joy."
+        ]
+      ]
+    }
+  ]
+}
