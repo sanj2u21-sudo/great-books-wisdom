@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-16",
+ "cards": [
+  {
+   "title": "Autobiography of a Yogi",
+   "author": "Paramahansa Yogananda",
+   "origin": "India/USA",
+   "era": "1946",
+   "cat": "mind",
+   "learnings": [
+    "Stillness is not an escape from life; it is the place from which you meet life more clearly.",
+    "A teacher who truly cares will correct you firmly, because they want your growth more than your approval.",
+    "Inner practice works best when it is daily and quiet, not occasional and dramatic."
+   ],
+   "try": "Sit in silence for ten minutes before you pick up your phone tomorrow morning, simply noticing your breath."
+  },
+  {
+   "title": "Silent Spring",
+   "author": "Rachel Carson",
+   "origin": "USA",
+   "era": "1962",
+   "cat": "learn",
+   "learnings": [
+    "Everything in nature is connected, so a harm done in one place quietly travels much further than we expect.",
+    "Careful evidence, patiently gathered and clearly explained, can change what a whole society believes.",
+    "The public has a right to ask hard questions about what powerful experts call safe."
+   ],
+   "try": "Choose one everyday product you use and spend ten minutes learning where it comes from and where it goes after you throw it away."
+  },
+  {
+   "title": "Nervous Conditions",
+   "author": "Tsitsi Dangarembga",
+   "origin": "Zimbabwe",
+   "era": "1988",
+   "cat": "dev",
+   "learnings": [
+    "Education can open a door for you, yet you must still decide who you want to become on the other side.",
+    "Determination grows strongest when someone tells you what you are not allowed to dream of.",
+    "Growing up means seeing your family's strengths and wounds honestly, and loving them without copying them."
+   ],
+   "try": "Write down one expectation you inherited about who you should be, and one sentence on whether you still choose it."
+  }
+ ],
+ "reads": [
+  {
+   "id": "gratitude-2026-12-16",
+   "cat": "mind",
+   "scene": "dev",
+   "title": "The grateful eye",
+   "sub": "Gratitude through Seneca, Steindl-Rast, Naikan, Emmons, the Dalai Lama and Tutu, and Sacks",
+   "books": [
+    "On Benefits — Seneca",
+    "Gratefulness, the Heart of Prayer — David Steindl-Rast",
+    "Naikan: Gratitude, Grace, and the Japanese Art of Self-Reflection — Gregg Krech",
+    "Thanks! How the New Science of Gratitude Can Make You Happier — Robert A. Emmons",
+    "The Book of Joy — Dalai Lama and Desmond Tutu with Douglas Abrams",
+    "Gratitude — Oliver Sacks"
+   ],
+   "sections": [
+    [
+     "The quiet habit that changes everything",
+     "Gratitude has a reputation problem. For many people it sounds like a polite word for being content with too little, or a cheerful sticker placed over real difficulty. Children are told to say thank you before they can feel it, and adults sometimes hear the word as a hint that they should stop complaining. No wonder it can feel thin.",
+     "Yet across very different centuries and traditions, thoughtful people have treated gratitude as something much deeper: a way of seeing, a discipline of attention, even a foundation for moral life. A Roman philosopher, a Benedictine monk, a Japanese practice of self-reflection, an American psychologist, two spiritual leaders in their eighties and a dying neurologist all arrive, by different roads, at a similar place. Gratitude is not about pretending things are fine. It is about noticing, accurately, how much we have been given.",
+     "In this read we walk through six books that explore that idea. Each one adds a different layer, and together they offer a picture of gratitude that is honest, practical and surprisingly strong."
+    ],
+    [
+     "The art of giving and receiving: Seneca's On Benefits",
+     "Seneca, the Roman Stoic who advised an emperor and wrote letters still read today, devoted a long work to a subject most philosophers ignored: favours. On Benefits, written in seven books for his friend Aebutius Liberalis, asks what it really means to give, to receive and to be grateful.",
+     "His first insight is that a benefit is not the object handed over. A gift of money, a meal or a job is only the outer shell. The real benefit lies in the goodwill behind it, the intention to do someone good. This is why a small favour given warmly can mean more than a large one tossed out carelessly, and why we can feel grateful even when the gift itself is modest.",
+     "Seneca also noticed how often people fail at gratitude. He considered ingratitude one of the most common of human faults, partly because we quickly take kindness for granted and partly because we compare what we received with what others received. His remedy was not guilt but understanding. Receive a kindness gladly and openly, he suggests, because a cheerful, honest reception is itself a first repayment. And when you give, do it without keeping score, so that the other person is not burdened by your expectations."
+    ],
+    [
+     "Gratefulness as a way of being: David Steindl-Rast",
+     "David Steindl-Rast was born in Vienna, lived through the Second World War as a young man, and later became a Benedictine monk in the United States. In Gratefulness, the Heart of Prayer, first published in 1984, he makes a distinction that many readers find freeing.",
+     "Thankfulness, in his sense, is a response to a particular gift: a kind word, a good meal, recovery after illness. Gratefulness is something wider, a basic attitude of meeting life itself as a gift. We cannot be thankful for everything that happens, because some things are genuinely painful. But we can stay grateful within every moment, because each moment still holds some opportunity to respond, to learn, to love or simply to be present.",
+     "For Steindl-Rast, gratitude begins with surprise. When we stop assuming that the world owes us light, breath and other people, ordinary things become remarkable again. He links this to prayer in the broadest sense: not reciting words, but living in a state of alert, open attention. You do not have to share his faith to find the idea useful. It invites anyone to slow down long enough to be surprised."
+    ],
+    [
+     "Three honest questions: Naikan and Gregg Krech",
+     "Naikan is a method of self-reflection developed in Japan by Ishin Yoshimoto, a businessman and devout Buddhist, in the middle of the twentieth century. Gregg Krech, an American teacher, introduced it to many English-speaking readers in his 2002 book Naikan: Gratitude, Grace, and the Japanese Art of Self-Reflection.",
+     "The practice rests on three simple questions, asked about a particular person or a particular day. What have I received from this person? What have I given to them? What troubles and difficulties have I caused them? Notice what is missing: the question we usually ask first, which is what trouble they have caused us. Our minds already rehearse that one constantly, so Naikan deliberately leaves it out.",
+     "The results can be humbling. When people reflect on a parent, a colleague or even a single ordinary Tuesday, they often discover a long list of things received, from a cooked meal to a bus driver who waited. The list of things given is usually shorter, and the third question can be uncomfortable. Krech insists that the goal is not shame but accuracy. Seeing clearly how much we depend on others softens resentment and makes gratitude feel less like an effort and more like a fact."
+    ],
+    [
+     "What the research shows: Robert Emmons",
+     "Robert Emmons, a psychologist at the University of California, Davis, spent years studying gratitude scientifically. His 2007 book Thanks! How the New Science of Gratitude Can Make You Happier brings that work to a general audience.",
+     "In one well-known study with his colleague Michael McCullough, volunteers were asked to write briefly each week about things they were grateful for, things that irritated them, or simply events that had happened. After several weeks, the gratitude group tended to feel better about their lives and more hopeful about the week ahead than the others. Later studies have looked at sleep, relationships and helpful behaviour, with generally encouraging but sometimes modest results.",
+     "Emmons describes gratitude as having two parts. First, we affirm that there is goodness in our lives. Second, we recognise that at least some of that goodness comes from outside ourselves, from other people, from nature or, for believers, from God. That second step matters. It draws us out of the private story of our own effort and reminds us that we are held within a web of other lives. Gratitude, in his view, is less a feeling we wait for than a choice we can practise."
+    ],
+    [
+     "Joy that has known sorrow: The Book of Joy",
+     "In 2015 the Dalai Lama and Archbishop Desmond Tutu spent a week together in Dharamsala, India, to mark the Dalai Lama's eightieth birthday. The writer Douglas Abrams recorded their conversations, and the result, published in 2016, was The Book of Joy.",
+     "Both men had lived through great hardship: exile in one case, the long struggle against apartheid in the other. That is what makes their teasing, laughing friendship so striking. They describe eight pillars of joy, four of the mind and four of the heart: perspective, humility, humour, acceptance, forgiveness, gratitude, compassion and generosity. Gratitude sits among them not as a stand-alone trick but as one strand in a larger fabric.",
+     "Their key point is that gratitude does not depend on circumstances being easy. The Dalai Lama speaks of finding opportunity even in losing his homeland, because exile brought him into contact with the wider world. Tutu reflects on how gratitude for each day keeps bitterness from taking root. Neither man denies suffering. They simply refuse to let it be the only thing they see."
+    ],
+    [
+     "Thank you at the end: Oliver Sacks",
+     "Oliver Sacks was a British neurologist who lived most of his life in New York and wrote much-loved books about the brain and the people he treated. In early 2015 he learned that a cancer had spread and that his time was short. He responded by writing a handful of short essays, gathered after his death into a slim book titled simply Gratitude.",
+     "What stands out in these pages is the absence of self-pity. Sacks writes about his love of the periodic table, about the friends and patients who shaped him, about returning late in life to the Sabbath rest of his Jewish childhood. He admits fear, but the feeling he names most strongly is thankfulness: for having loved and been loved, for having been given so much, for having had the chance to think, to write and to take part in the adventure of being alive on this planet.",
+     "His essays show gratitude at its most mature. It is not a denial of loss. It is a way of holding loss inside a larger frame, so that the end of a life does not cancel the goodness of the life itself. For readers at any age, they are a reminder not to wait until the end to say thank you."
+    ],
+    [
+     "Common traps along the way",
+     "Gratitude can be misused, and it helps to name the traps. The first is forced gratitude, the idea that you must feel thankful for everything, including injustice or harm. None of these authors asks for that. Steindl-Rast's distinction is useful here: you can be grateful in a hard moment without being grateful for it.",
+     "The second trap is comparison. Telling yourself to be grateful because others have it worse may bring a brief jolt of perspective, but it can slide into guilt or a quiet feeling of superiority. Real gratitude looks at what is good in your own life, not at what is missing from someone else's.",
+     "The third trap is using gratitude to silence legitimate complaints. A person treated unfairly at work, at home or in society is not being ungrateful when they ask for change. Seneca and Tutu would both agree that thankfulness and a desire for justice can live in the same heart.",
+     "The fourth trap is turning gratitude into a mechanical routine. Writing the same three items in a journal every night, half asleep, quickly loses its power. Emmons himself notes that variety and genuine attention matter more than frequency. Fewer, fresher reflections usually work better than many tired ones.",
+     "Finally, there is the trap of keeping gratitude private. Feeling thankful is good; telling the person who helped you is better. Many kindnesses go unacknowledged simply because we assume the other person already knows."
+    ],
+    [
+     "What the six voices share",
+     "Put side by side, these books reveal a common thread. Gratitude is an act of accurate seeing. Seneca sees the goodwill behind a gift. Steindl-Rast sees each moment as an opportunity. Naikan sees the long chain of people who support an ordinary day. Emmons sees goodness and its sources outside ourselves. The Dalai Lama and Tutu see joy and suffering together. Sacks sees a whole life, with its ending included, as something worth thanking.",
+     "They also share a sense that gratitude is something we do, not only something we feel. We can practise noticing, practise receiving well, practise saying thank you aloud. Over time, the practice shapes the feeling. And in every case, gratitude turns outward. It connects us to others and loosens the grip of the lonely belief that we made ourselves alone."
+    ],
+    [
+     "A seven-day practice for a grateful eye",
+     "Day one: Before sleep, write down three specific things you received today, and who or what made each one possible. Be concrete: not my family, but the tea my sister made when I came home tired.",
+     "Day two: Try a short Naikan reflection on one person close to you. Spend ten quiet minutes on the three questions: what I received from them, what I gave, and what trouble I caused.",
+     "Day three: Practise Seneca's art of receiving. Whenever someone does something for you, however small, pause and thank them warmly and specifically, as if their goodwill were the real gift. It is.",
+     "Day four: Look for one moment of surprise, in Steindl-Rast's sense. A patch of sunlight, a stranger's kindness, the simple fact of being able to breathe. Stop for a few seconds and let it register.",
+     "Day five: Write a short letter or message to someone who helped you in the past and was never properly thanked. You may send it or keep it, but writing it will change how you remember them.",
+     "Day six: On a difficult moment today, ask the question the Dalai Lama and Tutu model: is there anything here, even small, that I can still be grateful within? Do not force an answer; simply ask.",
+     "Day seven: Read back over the week. Notice which practice felt most alive and choose that one to continue. As Sacks reminds us, there is no need to wait for a special occasion to say thank you for being alive."
+    ]
+   ]
+  }
+ ]
+}
