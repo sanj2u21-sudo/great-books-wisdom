@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-17",
+ "cards": [
+  {
+   "title": "Essays in Idleness",
+   "author": "Yoshida Kenkō",
+   "origin": "Japan",
+   "era": "c. 1330",
+   "cat": "mind",
+   "learnings": [
+    "Beauty deepens because things pass; if nothing ever faded, nothing would move us.",
+    "Do not wait until you are skilled to begin in front of others; practise among them and grow.",
+    "A simple, uncluttered life leaves more room for thought, friendship and quiet delight."
+   ],
+   "try": "Notice one thing today that is fading or unfinished, and spend a full minute appreciating it as it is."
+  },
+  {
+   "title": "One Hundred Years of Solitude",
+   "author": "Gabriel García Márquez",
+   "origin": "Colombia",
+   "era": "1967",
+   "cat": "arts",
+   "learnings": [
+    "Families repeat the same mistakes across generations until someone chooses to remember and change.",
+    "Solitude that refuses love slowly turns a full house into a lonely one.",
+    "A community that forgets its past loses more than memories; it loses its way."
+   ],
+   "try": "Ask an older relative about one story from their youth, and write it down before the day ends."
+  },
+  {
+   "title": "Radical Candor",
+   "author": "Kim Scott",
+   "origin": "USA",
+   "era": "2017",
+   "cat": "work",
+   "learnings": [
+    "Good leaders care personally and challenge directly; kindness without honesty quietly lets people down.",
+    "Holding back hard feedback to spare feelings often harms people more than the truth would.",
+    "Ask for criticism before you give it, so others see you can take what you offer."
+   ],
+   "try": "Ask one colleague or friend what single thing you could do better, then simply listen and thank them."
+  }
+ ],
+ "reads": [
+  {
+   "id": "hope-2026-12-17",
+   "cat": "mind",
+   "scene": "mind",
+   "title": "Keeping the door open",
+   "sub": "Hope through Havel, Freire, Snyder, Lear, Goodall and Solnit",
+   "books": [
+    "Disturbing the Peace — Václav Havel",
+    "Pedagogy of Hope — Paulo Freire",
+    "The Psychology of Hope — C. R. Snyder",
+    "Radical Hope: Ethics in the Face of Cultural Devastation — Jonathan Lear",
+    "The Book of Hope — Jane Goodall and Douglas Abrams",
+    "Hope in the Dark — Rebecca Solnit"
+   ],
+   "sections": [
+    [
+     "Why hope deserves a closer look",
+     "Hope is one of those words we use every day without examining. We hope the train is on time, hope the results are good, hope a friend recovers. Used this way, it sounds like a wish with better manners. Yet in the hardest moments of a life, hope turns out to be something much sturdier. It is what lets a person get out of bed after a loss, keep teaching in a failing school, or plant trees they will never sit under.",
+     "The six books in this read come from very different places: a Czech playwright who spent years in prison, a Brazilian educator in exile, an American psychologist with a stopwatch and questionnaires, a philosopher studying the last great chief of the Crow nation, a British scientist who lived among chimpanzees, and an American essayist writing about activism. None of them treats hope as a pleasant mood. Each, in its own way, describes hope as a practice, something we do and keep doing, rather than something that simply happens to us.",
+     "Reading them side by side helps us separate real hope from its look-alikes, and it offers a quiet answer to a question many people carry: how do you keep going when you cannot see how things will turn out?"
+    ],
+    [
+     "A direction of the heart: Václav Havel",
+     "Václav Havel was a playwright whose work was banned in communist Czechoslovakia and who was jailed several times for his dissent. In 1985, before anyone imagined he would become his country's president, he gave a long series of interviews to the journalist Karel Hvížďala. They became the book Disturbing the Peace, published the following year.",
+     "In one of its best-known passages, Havel separates hope from optimism. Optimism, he suggests, is a forecast: the belief that things will go well. Hope is something different. It is an orientation of the spirit, a settled sense that what you are doing is worth doing, whatever the result. A person can hold hope while expecting to fail, because hope rests on meaning, not on odds.",
+     "This matters because forecasts can be disproved. If your hope depends on winning, every defeat drains it. If your hope depends on the value of the work itself, a setback is painful but not fatal. Havel and his friends wrote, organised and spoke for years with no sign of success. Their hope was not a prediction about the regime collapsing. It was a choice about how to live honestly in the meantime.",
+     "For everyday life, Havel's distinction is a relief. You do not need to believe everything will be fine to act well today. You only need to believe that acting well is worth it."
+    ],
+    [
+     "Hope that rolls up its sleeves: Paulo Freire",
+     "Paulo Freire was a Brazilian educator best known for Pedagogy of the Oppressed. Decades later, in 1992, he published Pedagogy of Hope, a book that revisits his earlier work and reflects on years of exile and teaching around the world.",
+     "Freire insists that hope is a basic human need, as necessary to us as water is to a plant. Without it, people stop imagining that their circumstances could change, and that resignation becomes a trap of its own. Despair does not just feel bad; it freezes action, and frozen action keeps unjust situations in place.",
+     "But Freire is equally firm that hope alone changes nothing. Hope that never becomes practice slowly turns into disappointment, and then into cynicism. Real hope, for him, needs to be anchored in action: learning, organising, teaching, building. He describes hope and struggle as partners. Hope gives the struggle its reason; the struggle gives hope its body.",
+     "There is something deeply practical here. When you notice yourself feeling hopeless about a problem, Freire would ask a simple question: what small piece of this can you actually work on? Hope returns not when the problem disappears, but when your hands are busy with part of it."
+    ],
+    [
+     "Goals, paths and will: C. R. Snyder",
+     "Where Havel and Freire write as thinkers and activists, the American psychologist C. R. Snyder approached hope as something that could be measured. In The Psychology of Hope, published in 1994, he set out what became known as hope theory.",
+     "Snyder described hope as having three working parts. First, a goal: something you genuinely want. Second, pathways: the ability to imagine routes toward that goal, including second and third routes when the first is blocked. Third, agency: the belief that you can actually start down a path and keep moving. He sometimes summed up the last two as waypower and willpower.",
+     "This simple model explains a great deal. Some people have strong will but only one plan, so a single obstacle breaks them. Others can sketch many plans but do not believe they can carry any of them out. High-hope people, in Snyder's research, tended to set clear goals, generate alternatives easily and talk to themselves in encouraging ways when things went wrong.",
+     "The most hopeful part of Snyder's work is that these are skills, not fixed traits. You can practise breaking a large goal into smaller steps, writing down more than one route, and noticing the inner voice that says it is pointless. Hope, in this view, is less a gift of temperament and more a muscle that grows with use."
+    ],
+    [
+     "Hope when a world ends: Jonathan Lear",
+     "Some losses are larger than personal setbacks. Jonathan Lear's Radical Hope, published in 2006, asks what hope can mean when an entire way of life collapses. His subject is Plenty Coups, the last great chief of the Crow nation, who led his people as their traditional life on the plains, built around hunting and intertribal warfare, came to an end.",
+     "Lear points out that the Crow faced something worse than defeat. The very concepts that gave life meaning, such as what counted as courage or honour, no longer had anywhere to apply. How do you hope when you cannot even picture the good future you are hoping for?",
+     "Lear's answer is what he calls radical hope: a commitment to a future goodness that you cannot yet describe. Plenty Coups, guided in part by a boyhood vision in which the small, attentive chickadee was held up as a model of listening and learning from others, chose neither despair nor blind resistance. He led his people toward adapting, preserving what they could, and trusting that new forms of a good life might emerge.",
+     "Most of us will not face the end of a civilisation, but many of us face smaller versions: a career that vanishes, a diagnosis that changes everything, a move to a country where nothing is familiar. Lear's book suggests that hope at such times means staying open, learning like the chickadee, and not insisting that the good life look exactly as it did before."
+    ],
+    [
+     "Reasons to keep going: Jane Goodall",
+     "Jane Goodall spent decades studying chimpanzees in Gombe, Tanzania, and later travelled the world speaking about conservation. In The Book of Hope, written with Douglas Abrams and published in 2021, she explains in a series of conversations why she has not given up, despite seeing forests cleared and species vanish.",
+     "Goodall offers four reasons for hope. The first is the remarkable human intellect, which has created many problems but can also solve them. The second is the resilience of nature, which, given a chance, can recover in places that seemed ruined. The third is the energy of young people, who, once they understand a problem, often throw themselves into fixing it. The fourth is what she calls the indomitable human spirit: people who keep going against impossible odds.",
+     "What makes her account persuasive is that it is grounded in specifics. She describes degraded land that turned green again, animals brought back from the edge, and communities that found ways to protect forests while earning a living. Hope, for Goodall, is not ignoring the bad news. It is refusing to let the bad news be the only news you see.",
+     "She also makes a point that echoes Freire: hope requires action. Each of us, she suggests, makes some difference every day, and we get to choose what kind of difference it will be."
+    ],
+    [
+     "The darkness that leaves room: Rebecca Solnit",
+     "Rebecca Solnit first wrote Hope in the Dark in 2004, during a gloomy time for many activists, and expanded it in 2016. It is a short book about why people who work for change so often underestimate what they have achieved.",
+     "Solnit's central image is that the future is dark in the sense of being unknown, not in the sense of being doomed. Because we cannot see what is coming, we cannot be certain of failure either. That uncertainty is exactly where hope lives. If the future were already fixed, there would be nothing to hope for and no reason to act.",
+     "She also shows how slowly and indirectly change can work. An idea spoken by a few people can travel for years before it reaches the place where it matters. A protest that seemed to fail may quietly inspire someone who goes on to succeed. Because these effects are delayed and scattered, people often conclude that their efforts did nothing, when in fact they simply cannot see the whole chain.",
+     "Solnit is careful to separate hope from both optimism and pessimism. Both, she notes, can be excuses for not acting: one says everything will be fine anyway, the other says nothing can be done. Hope sits in between, saying that the outcome is open and that what we do still counts."
+    ],
+    [
+     "Common traps and misunderstandings",
+     "The first trap is confusing hope with optimism. Optimism expects a good result; hope commits to a good effort. When we mix them up, every disappointment feels like proof that hope was foolish, and we stop trying. Havel and Solnit both help us untangle the two.",
+     "The second trap is passive hope: waiting for rescue, luck or someone else to fix things. Freire and Goodall would gently point out that hope without action tends to sour. Hope grows strongest when it is attached to something you can actually do, however small.",
+     "The third trap is forced cheerfulness. Real hope does not require pretending things are fine. It can sit alongside grief, fear and anger. Lear's account of the Crow shows that the deepest hope can coexist with honest acknowledgement of enormous loss.",
+     "The fourth trap is thinking hope must be grand. People sometimes feel they cannot hope unless they can see a solution to the whole problem. Snyder's research suggests the opposite: hope often begins with one clear goal and one possible path. A small, specific hope is still hope, and it is often the one that gets you through the week.",
+     "The fifth trap is measuring hope only by visible results. Solnit reminds us that many good effects are delayed or hidden. Judging your efforts only by what you can see today is a reliable way to talk yourself out of hope that is, in fact, well founded."
+    ],
+    [
+     "What the six voices share",
+     "Despite their differences, these writers agree on several points. Hope is not a prediction. It is a stance toward the future that keeps us engaged with it. It is connected to meaning, as Havel shows, and to action, as Freire and Goodall insist. It can be learned and strengthened, as Snyder's research suggests. It can survive even the loss of a whole way of life, if we stay open to forms of goodness we cannot yet picture, as Lear describes. And it is supported by the simple fact that the future is not written, as Solnit reminds us.",
+     "There is also a shared humility in these books. None of the authors claims to know how things will turn out. Their hope is not certainty dressed up as confidence. It is the willingness to keep acting well without guarantees, which may be one of the most mature things a human being can do."
+    ],
+    [
+     "A seven-day practice for hope",
+     "Day one: name one thing you care about where you currently feel discouraged. Write a sentence about why it matters to you, regardless of how it turns out. This is Havel's kind of hope: anchored in meaning.",
+     "Day two: choose one small action connected to that concern that you can take today, and do it. Notice how your feeling shifts once your hands are busy, as Freire suggests.",
+     "Day three: using Snyder's model, write down one clear goal and at least three different paths toward it. When you finish, write one encouraging sentence you would say to a friend in your position.",
+     "Day four: think of a change in your life that you did not choose. Ask yourself, in Lear's spirit, what new form of a good life might be possible that you cannot fully see yet. Write down one quality, like curiosity or patience, that would help you find it.",
+     "Day five: look for one piece of real good news, following Goodall's example: a place that recovered, a person who persisted, a young person solving a problem. Share it with someone.",
+     "Day six: recall something you did in the past that seemed to have no effect at the time but turned out to matter. Let it remind you, as Solnit does, that many results are delayed and invisible.",
+     "Day seven: write a short note to yourself about what hope means to you now. Keep it somewhere you will see it on a difficult day. Hope is not a feeling you wait for; it is a direction you can choose again each morning."
+    ]
+   ]
+  }
+ ]
+}
