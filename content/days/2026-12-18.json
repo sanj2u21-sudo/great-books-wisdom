@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-18",
+  "cards": [
+    {
+      "title": "Kindred",
+      "author": "Octavia E. Butler",
+      "origin": "USA",
+      "era": "1979",
+      "cat": "arts",
+      "learnings": [
+        "History is not a distant story; its wounds and debts still shape the people living today.",
+        "Surviving a cruel system can demand compromises, so judge the past with honesty and humility.",
+        "Comfort can make us forget how quickly freedom and dignity are lost when no one defends them."
+      ],
+      "try": "Ask an older relative about one hard thing their generation lived through, and simply listen to the whole story."
+    },
+    {
+      "title": "Zhuangzi",
+      "author": "Zhuang Zhou (trad.)",
+      "origin": "China",
+      "era": "c. 4th century BCE",
+      "cat": "mind",
+      "learnings": [
+        "What looks useless to others may be exactly what keeps you free, whole and alive.",
+        "Skill at its best feels effortless, because you follow the natural grain instead of forcing your way.",
+        "Loosen your certainty: the way you see the world is only one of many possible views."
+      ],
+      "try": "Pick one routine task today and do it slowly, noticing its natural rhythm instead of rushing to finish."
+    },
+    {
+      "title": "Range: Why Generalists Triumph in a Specialized World",
+      "author": "David Epstein",
+      "origin": "USA",
+      "era": "2019",
+      "cat": "learn",
+      "learnings": [
+        "A winding path is not wasted time; varied experiences often become your greatest creative advantage.",
+        "Sampling many interests before committing helps you find the work that truly fits you.",
+        "Ideas borrowed from distant fields often solve problems that experts inside one field cannot crack."
+      ],
+      "try": "Spend twenty minutes learning the basics of a subject completely unrelated to your work, and note one idea you could borrow."
+    }
+  ],
+  "reads": [
+    {
+      "id": "solitude-2026-12-18",
+      "cat": "mind",
+      "scene": "learn",
+      "title": "A hut of one's own",
+      "sub": "Solitude through Chōmei, Merton, Sarton, Storr, Maitland and Turkle",
+      "books": [
+        "Hōjōki (An Account of My Ten-Foot-Square Hut) — Kamo no Chōmei",
+        "Thoughts in Solitude — Thomas Merton",
+        "Journal of a Solitude — May Sarton",
+        "Solitude: A Return to the Self — Anthony Storr",
+        "A Book of Silence — Sara Maitland",
+        "Reclaiming Conversation — Sherry Turkle"
+      ],
+      "sections": [
+        [
+          "The room with no one in it",
+          "Many of us have a strange relationship with being alone. We say we long for a quiet hour, and then, when the house finally empties, we reach for the phone within minutes. Silence can feel like a test we are failing. A free evening with no plans can quietly suggest that something is wrong with us, that we should be wanted somewhere else.",
+          "Yet across centuries and cultures, thoughtful people have described solitude not as a lack but as a source. In India, the practice of mauna, a chosen period of silence, has long been honoured as a way to gather the scattered mind. Gandhi kept a weekly day of silence even during the busiest years of the freedom struggle. Monks, poets, scientists and ordinary grandparents sitting on a veranda at dusk have all known something that our busy age tends to forget.",
+          "This read walks through six books that take solitude seriously: a Japanese hermit's account of his tiny hut, an American monk's reflections, a poet's honest journal, a psychiatrist's defence of being alone, a writer's experiment with deep silence, and a psychologist's warning about what our devices are doing to us. Together they suggest that learning to be alone well is not the opposite of loving others. It may be one of its foundations."
+        ],
+        [
+          "A hut on Mount Hino",
+          "In 1212, a Japanese poet named Kamo no Chōmei finished a short work called Hōjōki, usually translated as An Account of My Ten-Foot-Square Hut. Chōmei had lived through a series of disasters in Kyoto: a great fire, a violent whirlwind, a hasty move of the capital, a famine and a terrible earthquake. He had watched grand houses burn and proud families fall. He had also been passed over for a hereditary post at a shrine he hoped to serve.",
+          "Out of these experiences came a quiet decision. In his later years he built a small hut in the hills outside the city, a dwelling so light it could be taken apart and carried away. There he played music, read, walked, watched the seasons and wrote. His little book opens with the image of a flowing river, always the same and never the same water, and it treats human homes and ambitions in the same way: real, but passing.",
+          "What makes Chōmei so valuable is his honesty at the end. Having praised his simple life, he turns the question on himself. Has he simply swapped one attachment for another? Is his love of the hut and its peace also a kind of clinging? He leaves the question open. Solitude, for Chōmei, is not a trophy or a superior lifestyle. It is a place to look clearly, including at oneself."
+        ],
+        [
+          "Alone, and closer to everyone",
+          "Thomas Merton was a Trappist monk at the Abbey of Gethsemani in Kentucky, and one of the most widely read spiritual writers of the twentieth century. His small book Thoughts in Solitude, published in 1958, gathers short meditations on silence, prayer, poverty of spirit and the desert as an image of the inner life.",
+          "Merton insists that true solitude is not a way of escaping people. If we go into silence because we dislike others or want to feel above them, we carry our restlessness with us. Real solitude, as he describes it, strips away the roles and masks we wear in company, and in that bareness we discover how much we share with every other human being. The deeper we go into ourselves honestly, the less separate we feel.",
+          "He is also gentle about uncertainty. Some of his most loved passages admit that he does not know where he is going or whether he is doing the right thing, and he offers that admission as a kind of trust rather than despair. For readers of any faith or none, the lesson is the same: solitude is a place where you can stop performing certainty, and still find steady ground."
+        ],
+        [
+          "An honest year in a quiet house",
+          "The poet and novelist May Sarton published Journal of a Solitude in 1973. It records a year she spent living alone in an old house in the village of Nelson, New Hampshire, writing, gardening, receiving occasional visitors and watching the light change across the fields.",
+          "Sarton had already written warmly about her solitary life, and readers had begun to picture her as serene. The journal was partly her attempt to correct that picture. She writes openly about her dark moods, her flashes of anger, her loneliness after a difficult visit and her struggle to work on days when nothing comes. Alongside these, she records small, saving pleasures: arranging flowers, feeding birds, a good letter, the first snow.",
+          "Her great insight is that solitude is not one feeling but a whole weather system. Some days it nourishes; some days it hurts. She makes a useful distinction between loneliness, which feels like poverty of the self, and solitude, which can feel like richness of the self. The difference often lies not in the circumstances but in how we meet them. Sarton shows that being alone well does not mean being calm all the time. It means staying present, keeping small routines, and telling yourself the truth about how you are."
+        ],
+        [
+          "The capacity to be alone",
+          "In 1988 the British psychiatrist Anthony Storr published Solitude: A Return to the Self. At the time, much of his profession assumed that close personal relationships were the main, perhaps the only, path to a healthy and happy life. Storr did not deny the importance of love and friendship. He simply argued that this picture was incomplete.",
+          "Drawing on the work of the paediatrician and psychoanalyst Donald Winnicott, Storr described the capacity to be alone as a sign of emotional maturity. A child who feels secure can play quietly by itself while a trusted adult is nearby, absorbed rather than anxious. Adults who keep this capacity can think, imagine and recover in their own company without feeling abandoned.",
+          "Storr then looked at the lives of many creative people, including writers, philosophers and composers, and observed how much of their most important work grew from long periods alone. He was careful not to romanticise isolation; some of these lives were painful. But he suggested that interests, work and inner reflection can give meaning that relationships alone do not provide. For anyone who has felt guilty about needing time apart, his book offers quiet permission: needing solitude is not a flaw in your ability to love."
+        ],
+        [
+          "Many kinds of silence",
+          "Sara Maitland, a British writer who grew up in a large, noisy family, became curious in midlife about silence. A Book of Silence, published in 2008, describes how she went looking for it: a stay in a remote cottage on the Isle of Skye, time in the deserts of Sinai, and eventually a home she built in a lonely stretch of Scotland.",
+          "She brings a researcher's curiosity to the experience. In long periods without speech she notices her senses sharpening: food tastes stronger, small sounds become vivid, the weather feels like company. She also notes moments that were unsettling, when the mind seemed to slip its usual boundaries. She does not hide these, and she uses them to explore why silence has been both sought and feared throughout history.",
+          "One of her most helpful ideas is that silence is not a single thing. There is the silence of the hermit and the silence of the prisoner, the silence of awe on a mountain and the silence of being ignored. The same outward quiet can heal or harm, depending on whether it is chosen, how long it lasts and what we bring into it. Maitland invites readers to experiment carefully, to taste silence in small doses and discover what kind they need."
+        ],
+        [
+          "Solitude makes conversation possible",
+          "The American psychologist and sociologist Sherry Turkle, who has studied our relationship with technology for decades, published Reclaiming Conversation in 2015. Her concern is that constant connection through phones is quietly eroding two things we need: the ability to be alone with our thoughts, and the ability to talk deeply with one another.",
+          "Turkle argues that these two capacities belong together. When we can sit with ourselves, we develop a steadier sense of who we are. That steadiness allows us to listen to other people as they really are, rather than using them to soothe our own anxiety. Good conversation, in turn, gives us new material to think about when we are alone. When we fill every empty moment with a screen, we weaken both sides of this cycle.",
+          "She describes families at dinner tables with phones in hand, students who prefer texting to speaking because it feels safer, and adults who feel uneasy after a few minutes without stimulation. Her response is not to reject technology but to protect certain spaces: device-free meals, walks without earphones, moments of boredom allowed to unfold. Boredom, she suggests, is often the doorway through which reflection walks in."
+        ],
+        [
+          "Common traps on the way to solitude",
+          "The first trap is confusing solitude with withdrawal. Merton and Storr both warn that going away from people out of fear, resentment or pride is different from going inward with openness. If time alone leaves you colder towards others, it may be avoidance wearing the clothes of peace.",
+          "The second trap is expecting serenity. Sarton's journal shows that solitude brings up whatever we have been too busy to feel. Restlessness, sadness or irritation in the first quiet hours is not proof that you are doing it wrong. It is often the first layer that needs to settle.",
+          "The third trap is turning solitude into a performance. Chōmei's closing doubt is a useful mirror: we can grow attached to our simple lifestyle, our meditation streak or our image as a deep person. Quiet time is not a badge.",
+          "The fourth trap is ignoring real loneliness. Maitland and Storr both acknowledge that isolation which is not chosen can be painful and even harmful. If you feel cut off rather than restored, the wise response may be to reach out, not to retreat further. Healthy solitude is something you can enter and leave freely.",
+          "The fifth trap is filling silence with input. Listening to podcasts while walking alone is pleasant, but Turkle reminds us that it is not the same as letting your own mind speak."
+        ],
+        [
+          "A seven-day practice for solitude",
+          "Day one: find ten minutes with no phone, book or music. Sit near a window and simply notice what arises. Do not judge it. This is your baseline, as honest as Sarton's journal.",
+          "Day two: take a short walk alone without earphones. Let your attention rest on the sounds, colours and air around you, as Maitland did in her silent places.",
+          "Day three: write a page about what you would keep if your home had to fit into Chōmei's small hut. Ask which of your possessions and commitments truly serve your peace.",
+          "Day four: spend twenty minutes on an absorbing activity by yourself, such as drawing, cooking, gardening or mending something. Notice Storr's capacity to be alone at work: quiet, interested, unhurried.",
+          "Day five: keep one meal free of all screens. If you eat with others, invite them to join you and see how the conversation changes, as Turkle suggests.",
+          "Day six: try a short period of chosen silence, perhaps an hour or a morning, in the spirit of mauna. Tell the people around you first, so it feels like a gift rather than a withdrawal.",
+          "Day seven: reflect, in Merton's spirit, on whether your quiet time has made you feel more connected to others or less. Then do one kind thing for someone, carrying the steadiness of solitude back into shared life.",
+          "Questions to carry: When do I feel lonely, and when do I feel rich in my own company? What am I avoiding when I reach for my phone? What small daily space could become my own ten-foot-square hut?"
+        ]
+      ]
+    }
+  ]
+}
