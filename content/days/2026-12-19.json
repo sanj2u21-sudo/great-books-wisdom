@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-19",
+  "cards": [
+    {
+      "title": "The Way of the Bodhisattva",
+      "author": "Shantideva",
+      "origin": "India",
+      "era": "c. 8th century",
+      "cat": "mind",
+      "learnings": [
+        "You cannot make the whole world gentle, but you can soften the way you meet it.",
+        "A person who tests your patience is quietly giving you the chance to practise it.",
+        "Imagining yourself in another person's place loosens the grip of selfishness faster than any argument."
+      ],
+      "try": "When someone irritates you today, pause and silently name one thing they might be struggling with."
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "origin": "England",
+      "era": "1813",
+      "cat": "dev",
+      "learnings": [
+        "First impressions feel certain, yet they are often built on very little real knowledge of a person.",
+        "Pride and prejudice usually live in both people in a quarrel, not just the other one.",
+        "Changing your mind when new evidence arrives is a mark of strength, not a defeat."
+      ],
+      "try": "Pick one person you judged quickly, and look for a single fact about them that complicates your view."
+    },
+    {
+      "title": "Shoe Dog",
+      "author": "Phil Knight",
+      "origin": "USA",
+      "era": "2016",
+      "cat": "work",
+      "learnings": [
+        "A strange idea you keep believing in can carry you further than a safe plan you never love.",
+        "Most success stories were built through years of near collapse, doubt and patient, unglamorous effort.",
+        "Choose partners and teammates who share your hunger, even if they look nothing like you."
+      ],
+      "try": "Spend twenty focused minutes today on the one idea you keep postponing because it feels too big."
+    }
+  ],
+  "reads": [
+    {
+      "id": "kindness-2026-12-19",
+      "cat": "dev",
+      "scene": "dev",
+      "title": "The gentle strength",
+      "sub": "Kindness through Mencius, Salzberg, Phillips and Taylor, Bregman, Hare and Woods, and George Eliot",
+      "books": [
+        "Mencius — Mencius (trad.)",
+        "Lovingkindness: The Revolutionary Art of Happiness — Sharon Salzberg",
+        "On Kindness — Adam Phillips & Barbara Taylor",
+        "Humankind: A Hopeful History — Rutger Bregman",
+        "Survival of the Friendliest — Brian Hare & Vanessa Woods",
+        "Middlemarch — George Eliot"
+      ],
+      "sections": [
+        [
+          "The quiet thing we overlook",
+          "Ask people what they admire, and many will name brilliance, success or courage. Ask them what they remember, years later, about the people who shaped them, and the answer is often smaller and warmer: a teacher who noticed they were struggling, a stranger who helped carry a bag, a relative who listened without hurrying. Kindness is the virtue we underrate in theory and treasure in practice.",
+          "It is also a virtue that many of us quietly distrust. We worry that kind people are naive, that they get used, that softness will not survive a hard world. This read walks through six books, from ancient China to modern biology, that take kindness seriously as a strength rather than a decoration. Together they suggest that kindness is natural to us, that it can be trained, that it is harder and braver than it looks, and that it may be one of the main reasons our species survived at all."
+        ],
+        [
+          "Mencius and the child at the well",
+          "More than two thousand years ago, the Chinese philosopher Mencius, a follower of Confucius, offered a simple thought experiment. Imagine you suddenly see a small child about to fall into a well. Before you think of reward, reputation or the child's parents, something in you lurches with alarm and concern. That instant reaction, he argued, shows that the seed of compassion is already present in every human being.",
+          "In the book that carries his name, Mencius calls these inborn impulses sprouts. Compassion is the sprout of humaneness, just as shame and respect are sprouts of other virtues. They are real but small, and like any young plant they need tending. He tells of a mountain whose trees were cut down and whose new shoots were grazed by cattle until it looked naturally bare. People, he says, are similar: their goodness is worn away by neglect and pressure, not missing from the start.",
+          "Mencius also told a king who had once spared an ox from sacrifice, moved by its frightened eyes, that this flicker of mercy was enough to rule well. The task was simply to extend the feeling outward, from the ox in front of him to the people far away. Kindness, in this view, is not something we must invent. It is something we must notice, protect and stretch."
+        ],
+        [
+          "Sharon Salzberg and kindness as a skill",
+          "If Mencius tells us the seed exists, Sharon Salzberg's Lovingkindness, published in 1995, explains how to water it. Salzberg, an American meditation teacher who studied Buddhist practice in Asia and co-founded the Insight Meditation Society, presents metta, the Pali word for loving-kindness, as a trainable quality of mind rather than a mood that comes and goes.",
+          "The classic practice she describes is gentle and methodical. You sit quietly and offer simple good wishes, that someone be safe, peaceful, healthy and at ease. You begin with yourself, then move to someone who has helped you, then a friend, then a person you hardly notice, then someone you find difficult, and finally all living beings. The wishes are not magic. Their power lies in repetition, which slowly shifts the default tone of the mind from guardedness to goodwill.",
+          "Salzberg places metta within a family of four qualities in Buddhist teaching: loving-kindness, compassion, joy in the good fortune of others, and equanimity. Each one balances the others. Loving-kindness without equanimity can burn out; equanimity without loving-kindness can turn cold. Her central point is hopeful: you do not need to feel kind before you practise kindness. Practice is what grows the feeling."
+        ],
+        [
+          "Phillips and Taylor on our fear of being kind",
+          "The British psychoanalyst Adam Phillips and the historian Barbara Taylor wrote a short, sharp book called On Kindness in 2009. Its question is unusual: if kindness feels so good, why are we so wary of it? They trace how kindness was once a central ideal in Western life, tied to religious ideas of shared humanity, and how modern culture came to see it as a weakness, a cover for self-interest, or something only for the naive.",
+          "Their answer is that real kindness is risky. It opens us to other people's needs, and needs are messy and endless. To be kind is to be drawn into lives we cannot control, to feel the pull of obligation, and to admit how much we ourselves depend on others. Much of the coldness of modern life, they suggest, is a defence against that vulnerability.",
+          "Phillips and Taylor also separate sentimental kindness, which is mostly about feeling good and looking good, from real kindness, which can include disagreement, frustration and mixed feelings. The kind parent, friend or colleague is not always pleasant; sometimes they say the difficult thing. Kindness, in their account, is less a sweet emotion than a willingness to stay involved with people as they actually are."
+        ],
+        [
+          "Rutger Bregman and the decent majority",
+          "The Dutch historian Rutger Bregman's Humankind, which appeared in English in 2020, takes on a pessimistic story many of us absorbed without noticing: that beneath a thin layer of civilisation, people are selfish and cruel, ready to turn on one another the moment order breaks down. Bregman borrows the name veneer theory for this idea and then sets out to test it.",
+          "He revisits famous claims of human nastiness and finds many of them shakier than their reputation. He re-examines well-known psychology experiments and questions how they were run and reported. Most memorably, he tells the true story of six Tongan schoolboys who were shipwrecked on a deserted island in 1965 and survived for more than a year. Unlike the boys in the famous novel about children turning savage, they shared work, settled quarrels, cared for an injured friend and kept up their spirits together.",
+          "Bregman's argument is not that people are saints. It is that most people, most of the time, are fairly decent, and that our institutions, news habits and expectations often assume the worst and then help create it. If we expect cruelty, we design systems that breed it. If we expect basic good faith, people tend to rise to meet it."
+        ],
+        [
+          "Hare and Woods: survival of the friendliest",
+          "Brian Hare, an evolutionary anthropologist, and Vanessa Woods, a research scientist and writer, offer a biological version of the same hope in Survival of the Friendliest, published in 2020. Their book challenges the common reading of evolution as a contest won by the strongest or most ruthless. Among humans, they argue, friendliness itself was a winning trait.",
+          "They draw on the idea of self-domestication. In a long-running Soviet experiment, the scientist Dmitry Belyaev bred foxes simply for tameness toward people. Within generations the foxes changed in body as well as temperament, with floppier ears and curlier tails. Hare and Woods suggest that early humans went through something similar, favouring partners and companions who were cooperative and easy to communicate with. Friendliness made us better at reading one another, sharing knowledge and working in large groups.",
+          "They also look at our close relatives. Bonobos, gentler and more cooperative than chimpanzees, show how friendliness can shape a whole society. The lesson is not that kindness is soft. It is that cooperation, trust and warmth were practical tools for survival, perhaps the tools that set our species apart."
+        ],
+        [
+          "George Eliot and the unseen good",
+          "Novels can teach kindness from the inside, and few do so as wisely as George Eliot's Middlemarch, published in 1871 and 1872. Set in an English market town, it follows people whose grand plans mostly fail. Its heroine, Dorothea Brooke, longs to do something great for the world and instead finds herself in a disappointing marriage and a small provincial life.",
+          "One of the novel's turning points is a quiet act of kindness. Dorothea, hurt and jealous after seeing a scene she misreads, nonetheless chooses to visit Rosamond, the young wife she believes has wronged her, because she knows Rosamond's husband needs support. Her generosity in that moment draws out an honesty from Rosamond that clears the misunderstanding and changes several lives. Nothing about it is heroic in the usual sense. It is a decision made in private, against her own wounded feelings.",
+          "Eliot closes the book by reflecting that much of the goodness in the world depends on ordinary people who live faithfully and are soon forgotten. It is one of literature's most comforting ideas: that small, unrecorded acts of decency add up, and that the people who perform them matter far more than history notices."
+        ],
+        [
+          "Common misunderstandings and traps",
+          "The first trap is confusing kindness with niceness. Niceness avoids friction and seeks approval; kindness seeks the other person's real good, which sometimes means saying no, naming a problem or setting a boundary. Phillips and Taylor would say that a kindness that never risks displeasure is mostly about protecting ourselves.",
+          "The second trap is believing kindness means having no limits. Salzberg's teaching begins with offering goodwill to yourself for a reason. Exhausted, resentful giving does not last, and it often turns quietly bitter. Caring for your own energy is part of caring for others, not a betrayal of it.",
+          "The third trap is a narrow circle. Hare and Woods warn that the same friendliness that binds a group can make outsiders seem less than human. Mencius saw this too, which is why he urged the king to extend his mercy beyond what was in front of him. Kindness that stops at the edge of our tribe can coexist with real cruelty.",
+          "The fourth trap is waiting to feel kind. Many people assume kindness must be spontaneous to be genuine. Every book here suggests the opposite: kindness can be chosen, rehearsed and practised until it becomes natural, just as a musician practises scales.",
+          "The final trap is cynicism, the belief that every kind act hides a selfish motive. Bregman shows how this belief can become self-fulfilling. Mixed motives are human, and a kindness done partly for your own satisfaction still helps the person who receives it."
+        ],
+        [
+          "What the books share",
+          "Read together, these authors form a surprisingly united picture. Mencius and Hare and Woods both say kindness is part of our nature, one from philosophy and the others from science. Salzberg shows that this nature can be strengthened through steady practice. Phillips and Taylor remind us that real kindness costs something and asks for courage. Bregman argues that expecting decency from others helps bring it out. Eliot shows that the most important kindnesses are often small, private and invisible.",
+          "The common thread is that kindness is not a weakness to be outgrown but a capacity to be developed. It asks us to see more accurately, to respond more generously, and to keep our hearts open even when it would be easier to close them."
+        ],
+        [
+          "A seven-day practice",
+          "Day one: each morning, quietly wish yourself well for a minute, as Salzberg suggests. Notice any resistance, and continue anyway.",
+          "Day two: extend that goodwill to someone who has helped you, and then send them a short message of thanks.",
+          "Day three: look for a Mencius moment, a small flicker of concern for someone, and act on it instead of letting it pass.",
+          "Day four: offer the same good wishes to a person you barely notice, such as a guard, cleaner or delivery worker, and greet them by name if you can.",
+          "Day five: practise kind honesty. Say one true and useful thing you have been avoiding, gently and with care for the other person.",
+          "Day six: test Bregman's idea. In one situation where you would normally expect the worst, assume good faith and see what happens.",
+          "Day seven: do one small kindness no one will ever know about, in the spirit of Eliot's unseen good. Then reflect on the week.",
+          "Questions to carry: Where is my kindness easy, and where does it stop? What am I protecting when I hold back? Who has been quietly kind to me, and how might I pass that on today?"
+        ]
+      ]
+    }
+  ]
+}
