@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-20",
+ "cards": [
+  {
+   "title": "The Tale of Genji",
+   "author": "Murasaki Shikibu",
+   "origin": "Japan",
+   "era": "c. 1008",
+   "cat": "arts",
+   "learnings": [
+    "Beauty touches us most deeply when we know it will not last.",
+    "Charm and status cannot protect anyone from the pain their carelessness causes others.",
+    "Paying close attention to small gestures reveals more about a person than any grand declaration."
+   ],
+   "try": "Notice one fleeting beautiful thing today, a light, a sound or a face, and stay with it for a full minute."
+  },
+  {
+   "title": "Peak: Secrets from the New Science of Expertise",
+   "author": "Anders Ericsson & Robert Pool",
+   "origin": "Sweden/USA",
+   "era": "2016",
+   "cat": "learn",
+   "learnings": [
+    "Talent is far less fixed than we think; skill grows from the right kind of practice.",
+    "Repeating what you already do well feels productive but rarely makes you better.",
+    "Real improvement comes from working just beyond your comfort zone with clear feedback."
+   ],
+   "try": "Pick one skill and spend fifteen minutes on its hardest part, noting one specific mistake to fix tomorrow."
+  },
+  {
+   "title": "The Alchemist",
+   "author": "Paulo Coelho",
+   "origin": "Brazil",
+   "era": "1988",
+   "cat": "dev",
+   "learnings": [
+    "The journey toward your dream changes you, and that change is part of the treasure.",
+    "Fear of failing often stops us long before any real obstacle does.",
+    "Setbacks on the road are not proof you chose wrongly; they are lessons in disguise."
+   ],
+   "try": "Write down one dream you have quietly shelved, then take a single small step toward it before bedtime."
+  }
+ ],
+ "reads": [
+  {
+   "id": "humility-2026-12-20",
+   "cat": "dev",
+   "scene": "mind",
+   "title": "The low place where rivers gather",
+   "sub": "Humility through the Gita, Laozi, C. S. Lewis, Iris Murdoch, Shunryu Suzuki and David Brooks",
+   "books": [
+    "Bhagavad Gita — Vyasa (trad.)",
+    "Tao Te Ching — Laozi",
+    "Mere Christianity — C. S. Lewis",
+    "The Sovereignty of Good — Iris Murdoch",
+    "Zen Mind, Beginner's Mind — Shunryu Suzuki",
+    "The Road to Character — David Brooks"
+   ],
+   "sections": [
+    [
+     "A virtue that hides from itself",
+     "Of all the qualities people admire, humility may be the strangest. We notice it instantly in others, and we feel at ease around people who have it, yet the moment we think we possess it ourselves, it seems to slip away. Announce that you are humble and you have already proved otherwise. It is a virtue that cannot look at itself in the mirror.",
+     "Perhaps that is why humility has had such a mixed reputation. Some hear the word and picture a doormat: someone who apologises for existing, shrinks from praise and never speaks up. Others see it as a quaint, old-fashioned value with little place in a world of personal brands and constant self-promotion. Both pictures miss what the great books actually describe.",
+     "Across very different traditions, from ancient India and China to mid-century Britain, Japan and modern America, thinkers keep arriving at a similar idea. Humility is not a low opinion of yourself. It is an accurate one, held lightly, so that your attention is free to rest on the world, on other people and on what is true. This read follows that idea through six books: the Bhagavad Gita, the Tao Te Ching, C. S. Lewis's Mere Christianity, Iris Murdoch's The Sovereignty of Good, Shunryu Suzuki's Zen Mind, Beginner's Mind and David Brooks's The Road to Character."
+    ],
+    [
+     "The Gita: humility as the first mark of knowing",
+     "In the thirteenth chapter of the Bhagavad Gita, Krishna describes the qualities that make up true knowledge. What is striking is where the list begins. Before steadiness, before self-control, before devotion, he places the absence of pride and the absence of pretence. In other words, the very first sign that someone truly understands life is not cleverness but freedom from the need to appear important.",
+     "This makes sense within the Gita's larger vision. The text repeatedly teaches that we are not the sole authors of our actions; countless forces, conditions and other beings are at work in everything we do. Arjuna is asked to act with full effort while letting go of the anxious claim that the results belong to him alone. Pride, in this light, is a kind of mistake in perception. It takes a shared, interdependent achievement and stamps one name on it.",
+     "The Gita also links humility to equanimity. A person who does not cling to praise is less shaken by blame. When your sense of worth is not riding on each compliment or criticism, you can listen to both calmly and learn from both. Humility here is not weakness. It is a kind of inner stability that lets a person act boldly without being swallowed by the outcome."
+    ],
+    [
+     "Laozi and the wisdom of water",
+     "The Tao Te Ching, the short classic attributed to Laozi, returns again and again to one image: water. Water nourishes every living thing and does not compete with anything. It flows naturally to the low places that others avoid, and for that very reason it ends up shaping valleys and wearing down stone. The great rivers and seas, Laozi observes, become the gathering place of all streams precisely because they lie lower than them.",
+     "For Laozi, this is a model for how a wise person lives and how a good leader leads. The sage does not put himself on display, and so his light is seen more clearly. He does not boast, and so his work endures. The leader who places himself behind the people and speaks of himself modestly is the one they are glad to follow, because they do not feel crushed or used.",
+     "It is easy to misread this as passivity, but water is not weak. It is patient, persistent and remarkably powerful over time. The humility Laozi describes is a kind of strategic softness: a refusal to waste energy on proving oneself, so that all of one's strength can go into what actually matters. Those who are always pushing to the front, he suggests, tire quickly and fall hard."
+    ],
+    [
+     "C. S. Lewis and the competitive heart of pride",
+     "In Mere Christianity, first given as wartime radio talks and published as a book in 1952, C. S. Lewis devotes a chapter to what he calls the great sin. He means pride, and he makes a sharp psychological observation about it. Pride, he argues, is essentially competitive. We are not proud of being clever or good-looking in itself; we are proud of being cleverer or better-looking than someone else. The pleasure lies in the comparison.",
+     "This explains why pride so often poisons relationships. If my sense of worth depends on being above you, then your success becomes my threat. Two proud people cannot easily be friends, Lewis notes, because each is quietly measuring the other. Pride also blinds us to anything greater than ourselves, since we can only look down on things, and a person who is always looking down cannot see what is above.",
+     "Lewis's most helpful insight is about what humility actually feels like. He suggests that if we met a truly humble person, we would not find someone constantly running themselves down. We would find someone cheerful and intelligent who seemed genuinely interested in us and in what we were saying. Their humility would show itself not as self-criticism but as a refreshing absence of self-preoccupation. They would simply not be thinking about themselves very much at all."
+    ],
+    [
+     "Iris Murdoch and the kestrel",
+     "The philosopher and novelist Iris Murdoch, in her slim and influential book The Sovereignty of Good, published in 1970, offers one of the most beautiful descriptions of humility in modern writing. She describes a moment when she is sitting by a window, anxious and resentful, brooding over some injury to her pride. Then she sees a kestrel hovering in the air. Suddenly her brooding self disappears. There is only the bird, and when she returns to her worries, they seem far less important.",
+     "Murdoch calls this process unselfing. Our ordinary minds, she suggests, are filled with a restless, self-protective ego that constantly spins flattering stories and fantasies. Goodness begins when we break through that fog and see what is really there. She treats humility as the virtue that makes this possible: a selfless respect for reality, the willingness to let things and people be what they are rather than what our vanity wants them to be.",
+     "She also gives a quieter example of a mother-in-law who privately looks down on her son's wife. Nothing in her outward behaviour changes, but she decides to look again, more justly and more lovingly, and slowly she begins to see the young woman as she really is. For Murdoch, this patient, honest attention is moral work. Humility is not a feeling about ourselves; it is a way of seeing others clearly."
+    ],
+    [
+     "Shunryu Suzuki and the beginner's mind",
+     "Shunryu Suzuki was a Japanese Zen teacher who settled in San Francisco, and his talks were gathered into Zen Mind, Beginner's Mind in 1970. Its central teaching has become famous far beyond Zen circles. A beginner, Suzuki observes, sees many possibilities, while the expert sees only a few. The more certain we become that we know how things work, the less we actually notice.",
+     "Suzuki is not praising ignorance. He means a mind that stays fresh and open no matter how much it has learned, a mind that approaches each day's practice, each conversation and each problem as if for the first time. Such a mind is naturally humble, because it does not cling to its own achievements or rank. He warns that even spiritual progress can become a new source of pride, and that the moment we think we have attained something special, we have lost the openness that mattered.",
+     "This makes humility intensely practical. A teacher with a beginner's mind keeps learning from students. A professional with a beginner's mind spots the problem the experts have stopped looking for. A parent with a beginner's mind sees the child in front of them rather than the child they expected. Humility, in Suzuki's sense, is simply the condition for continuing to grow."
+    ],
+    [
+     "David Brooks and the eulogy virtues",
+     "In The Road to Character, published in 2015, the American writer David Brooks draws a distinction that many readers find clarifying. There are résumé virtues, the skills and achievements we bring to the job market, and there are eulogy virtues, the qualities people will speak of at our funeral: whether we were kind, honest, brave and faithful. Most of us, he admits, spend far more energy on the first kind, even though we know the second matters more.",
+     "Brooks argues that modern culture has drifted toward what he calls the Big Me, a mindset that encourages us to see ourselves as special and to treat life as a project of self-display. Against this he sets an older moral tradition built on an awareness of our own weaknesses. In that tradition, character is formed precisely through struggling against our flaws, and humility is the starting point, because you cannot fight a weakness you refuse to admit.",
+     "The book tells the stories of people such as Frances Perkins, Dwight Eisenhower, Dorothy Day and George Marshall, each of whom built a strong inner life through restraint, service and self-examination. What unites them is not that they lacked ambition. It is that their ambition was harnessed to something larger than their own image. Humility, for Brooks, is what turns raw drive into a life worth admiring."
+    ],
+    [
+     "Common misunderstandings and traps",
+     "The first trap is confusing humility with low self-esteem. Constantly putting yourself down is not humble; it is still a way of keeping attention on yourself. As Lewis suggests, the humble person thinks of themselves less, not worse. You can know your strengths perfectly well and still hold them lightly.",
+     "The second trap is performed humility. False modesty, fishing for compliments by belittling your work, or making a show of how little you care about recognition are all forms of pride wearing a disguise. Murdoch would say the ego is endlessly clever at dressing itself up as virtue. The test is simple: are you trying to see clearly, or trying to be seen a certain way?",
+     "The third trap is silence where honesty is needed. Humility does not mean never disagreeing or never asserting your needs. Laozi's water is soft but it is not absent. A humble person can say no, can lead, can defend what is right; they simply do so without needing to dominate. Swallowing every opinion in the name of modesty can leave others without your honest contribution.",
+     "The fourth trap is spiritual pride: becoming proud of how humble, mindful or self-aware you have become. Suzuki warns about exactly this. The remedy is gentle humour about yourself, and a willingness to keep beginning again."
+    ],
+    [
+     "What the books share",
+     "Read side by side, these six books describe humility less as an attitude toward ourselves and more as a direction of attention. The Gita turns attention away from the anxious claim on results. Laozi turns it toward the quiet power of the low place. Lewis turns it away from comparison. Murdoch turns it outward to the kestrel and to the person we have misjudged. Suzuki turns it toward freshness and possibility. Brooks turns it toward the slow work of character.",
+     "In each case, the reward is freedom. A person who does not need to win every comparison can enjoy other people's success. A person who does not need to be right can learn. A person who does not need to be admired can act from conviction rather than from fear of how they will look. Humility turns out to be one of the most liberating qualities a human being can develop, because it removes a heavy and unnecessary burden: the constant task of defending one's own image."
+    ],
+    [
+     "Questions to carry and a seven-day practice",
+     "Here are a few questions to carry with you this week. Where in my life am I quietly comparing myself to others? Whose success do I find hardest to celebrate, and why? What do I think I already know so well that I have stopped looking at it? Who have I judged too quickly, and what might I see if I looked again?",
+     "Day one: notice comparison. Each time you catch yourself measuring your worth against someone else, simply name it, without judgment. Day two: practise the beginner's mind. Choose one familiar task and do it as if for the first time, noticing three details you usually miss. Day three: unself for a moment. Step outside or look through a window and give your full attention to something living for two minutes. Day four: ask for advice from someone younger or less experienced than you, and genuinely listen.",
+     "Day five: give credit. Name, out loud or in writing, the people and circumstances that made one of your recent achievements possible. Day six: look again at someone you have judged, as Murdoch's mother-in-law did, and write down two qualities you may have overlooked. Day seven: reflect on your eulogy virtues. Ask what you would like people to say about how you treated them, and choose one small action today that moves you toward it.",
+     "Humility grows quietly, like water finding its way downhill. You will not always notice it happening, and that is as it should be. What you may notice instead is that the world seems larger, other people more interesting and your own burdens a little lighter."
+    ]
+   ]
+  }
+ ]
+}
