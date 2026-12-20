@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-21",
+  "cards": [
+    {
+      "title": "The Gulistan",
+      "author": "Saadi",
+      "origin": "Persia (Iran)",
+      "era": "1258",
+      "cat": "dev",
+      "learnings": [
+        "Kind words open doors that force and cleverness cannot, so choose gentleness even when you feel strong.",
+        "Real learning shows in how you behave, not in how much you can recite.",
+        "Wait before speaking in anger, because a harsh word once spoken cannot be taken back."
+      ],
+      "try": "Before replying to one difficult message today, pause, soften one phrase, and only then send it."
+    },
+    {
+      "title": "Wild Swans",
+      "author": "Jung Chang",
+      "origin": "China/UK",
+      "era": "1991",
+      "cat": "arts",
+      "learnings": [
+        "Ordinary family stories hold the history of a nation, so ask your elders what they lived through.",
+        "When a society punishes independent thought, courage can look like quietly keeping your own mind.",
+        "Love between generations can survive even when politics tries to turn family members against each other."
+      ],
+      "try": "Ask an older relative or friend about one turning point in their life, and listen without interrupting."
+    },
+    {
+      "title": "The 7 Habits of Highly Effective People",
+      "author": "Stephen R. Covey",
+      "origin": "USA",
+      "era": "1989",
+      "cat": "work",
+      "learnings": [
+        "You cannot choose every event, but you can choose your response, and that choice shapes your character.",
+        "Decide what matters most first, then let your calendar reflect it instead of the loudest urgent demand.",
+        "Listen to understand the other person fully before you try to make them understand you."
+      ],
+      "try": "Write down the three most important things for your week and give one of them an hour today before checking messages."
+    }
+  ],
+  "reads": [
+    {
+      "id": "failure-2026-12-21",
+      "cat": "learn",
+      "scene": "learn",
+      "title": "Falling well",
+      "sub": "Failure through Epictetus, Kalam, Tavris and Aronson, Syed, Edmondson and Taleb",
+      "books": [
+        "Enchiridion — Epictetus",
+        "Wings of Fire — A. P. J. Abdul Kalam",
+        "Mistakes Were Made (but Not by Me) — Carol Tavris & Elliot Aronson",
+        "Black Box Thinking — Matthew Syed",
+        "Right Kind of Wrong — Amy Edmondson",
+        "Antifragile — Nassim Nicholas Taleb"
+      ],
+      "sections": [
+        [
+          "The moment after the fall",
+          "Everyone knows the feeling. The exam result arrives and it is lower than you hoped. The project you championed is cancelled. The shop you opened closes within a year, or the relationship you were sure of ends, or you simply let someone down in a way you did not expect of yourself. There is a hot rush of shame, a story that begins forming almost at once about what this says about you, and a strong urge either to hide or to explain.",
+          "Failure is one of the few experiences every human life is guaranteed to contain, and yet most of us are taught very little about how to meet it. Schools reward right answers. Workplaces often punish visible mistakes. Social media shows us other people's highlights and almost none of their wreckage. So we come to failure unprepared, and we tend to do one of two unhelpful things: we deny it, or we drown in it.",
+          "This read gathers six books, from an ancient Stoic teacher to a modern management scholar, that offer a third way. Together they suggest that failure is not a verdict on who we are but information about what we tried, and that the way we handle it shapes our character more than our successes ever will."
+        ],
+        [
+          "Epictetus and the line between what is ours",
+          "Epictetus was born into slavery in the first century, in what is now Turkey, and later became one of the most respected Stoic teachers of the Roman world, running a school at Nicopolis in Greece. He wrote nothing himself. His student Arrian recorded his teaching, and a short handbook drawn from it, the Enchiridion, has travelled through the centuries as a kind of pocket guide to staying steady.",
+          "The handbook opens with a simple division. Some things are up to us: our judgements, our intentions, our efforts, what we choose to pursue and avoid. Other things are not: our bodies, our reputations, the opinions of others, the outcomes of events. Much of our suffering, Epictetus argues, comes from treating the second group as if it belonged to the first.",
+          "Seen through this lens, failure changes shape. If you prepared honestly and acted well, but the result went against you, then the part that was truly yours was done. The outcome belonged to a wider world of luck, timing and other people's choices. That is not an excuse to stop caring about results. It is permission to stop measuring your worth by them. Epictetus also asks something harder: when the failure did come from your own judgement, he wants you to own that part completely and calmly, without either blaming others or punishing yourself. Both, in his view, are ways of avoiding the real work of correcting your thinking."
+        ],
+        [
+          "Kalam and the morning after the rocket fell",
+          "In his autobiography Wings of Fire, A. P. J. Abdul Kalam describes one of the defining moments of his career. In August 1979 he was project director for India's first satellite launch vehicle, SLV-3. The rocket lifted off, then a fault in the second stage sent it tumbling into the Bay of Bengal. Years of work by hundreds of people were gone in minutes, and the nation was watching.",
+          "What Kalam remembers most is not the failure itself but what his leader did next. Satish Dhawan, then chairman of the Indian Space Research Organisation, went before the press and took responsibility for the failure himself, shielding his young team. About a year later, in July 1980, SLV-3 successfully placed a satellite in orbit. This time Dhawan stepped aside and asked Kalam to face the press and receive the credit.",
+          "Kalam drew a lasting lesson from this. A failure handled with honesty and generosity can bind a team together rather than break it. People who know they will not be thrown to the wolves for an honest mistake are free to try again with full effort. His book also shows the inner side of the story: the exhaustion, the doubt, and the slow return of resolve that came from going back to the data and the work, one problem at a time."
+        ],
+        [
+          "Tavris and Aronson and the quiet machinery of excuses",
+          "If failure is so useful, why do we resist admitting it? The social psychologists Carol Tavris and Elliot Aronson tackle this in Mistakes Were Made (but Not by Me). Their answer is cognitive dissonance: the discomfort we feel when our actions clash with our picture of ourselves as competent and good. To ease that discomfort, the mind quietly rewrites the story. The mistake was not really a mistake, or it was someone else's fault, or it did not matter much anyway.",
+          "One of their most memorable images is a pyramid. Imagine two people who begin at the top, nearly identical in their views. Each makes one small choice, perhaps to cut a corner or not. Then each justifies that choice, and the justification nudges them a little further down opposite sides. After many small steps, they stand at the bottom, far apart, each convinced they were always right.",
+          "The authors show this pattern in families, courtrooms, hospitals and governments. Their point is not that some people are dishonest and others are not. It is that self-justification is a normal human reflex, and that the more intelligent and respected we are, the more skilled our excuses can become. The remedy they suggest is modest and brave: to separate the mistake from the self. I did something foolish is a sentence a secure person can say. I am a fool is a sentence that makes us defend the foolish act to the end."
+        ],
+        [
+          "Syed and the black box",
+          "The British journalist Matthew Syed, once a champion table tennis player, builds Black Box Thinking around a striking contrast. In aviation, every serious incident is studied in detail. The flight recorders are recovered, the findings are shared across the whole industry, and procedures change. As a result, flying has become remarkably safe. In many other fields, Syed argues, errors are often hidden, explained away or never examined, so the same mistakes repeat.",
+          "He calls these closed loops and open loops. In a closed loop, failure leads nowhere because no one looks at it honestly. In an open loop, failure feeds back into learning. Syed describes how a routine operation in England went badly wrong, and how the patient's husband, himself an airline pilot, pushed for the kind of open review he knew from aviation. His persistence helped change how many hospitals train teams to speak up in a crisis.",
+          "Syed also shows the creative side of failure. Engineers improving a product often make dozens or hundreds of small versions, test each one, and keep what works. Progress comes not from a flash of genius but from many small, cheap failures studied carefully. The inner lesson is clear: if you want to grow, build your own black box. Keep some honest record of what went wrong and what you learned, instead of trusting a memory that prefers to forget."
+        ],
+        [
+          "Edmondson and the right kind of wrong",
+          "Amy Edmondson, a professor at Harvard Business School, is best known for her research on psychological safety. Early in her career she studied hospital teams and found something puzzling: the better teams seemed to report more errors. On closer look, they were not making more mistakes. They were simply more willing to talk about them, which meant problems were caught and fixed.",
+          "In Right Kind of Wrong, she offers a useful map. Basic failures are simple slips in familiar territory, like forgetting a step you know well; they are best prevented with checklists and care. Complex failures arise when many small factors combine in an unpredictable situation; they call for vigilance and early warning. Intelligent failures are different. They happen in new territory, in pursuit of a meaningful goal, after doing your homework, and they are kept as small as possible. These, she argues, should be welcomed, because there is no other way to discover new things.",
+          "Her map frees us from a false choice between celebrating every failure and fearing every failure. Some mistakes deserve prevention, some deserve watchfulness, and some deserve applause. Asking which kind you are facing is already a step toward wisdom. She is also warm about the emotional side: failing well, she notes, requires self-compassion, because a person too busy defending themselves cannot learn."
+        ],
+        [
+          "Taleb and the things that grow from shocks",
+          "Nassim Nicholas Taleb, a former options trader and essayist born in Lebanon, coined a word in Antifragile for something we had no name for. Fragile things break under stress, like a glass. Robust things resist stress, like a stone. But some things actually get stronger when stressed, within limits. Muscles grow when worked. Bones thicken under load. Immune systems learn from exposure. He calls these antifragile.",
+          "Taleb applies this to whole systems. The restaurant trade as a whole stays vibrant precisely because individual restaurants are allowed to fail; each closure teaches the rest. Economies or institutions that protect every part from any failure, he argues, become brittle and prone to sudden collapse. The same can be true of a person. A life arranged to avoid every small discomfort may become less able to bear a large one.",
+          "Taleb is not romantic about disaster. He insists on avoiding ruin, the kind of failure from which there is no coming back. His advice is to take many small, survivable risks while protecting yourself from catastrophic ones. Applied to inner life, this means letting yourself be a beginner, trying the conversation, the class or the project that might not work, so that each modest setback becomes training rather than a threat."
+        ],
+        [
+          "Common misunderstandings and traps",
+          "The first trap is the cheerful slogan that failure is always good. It is not. Some failures cause real harm to real people, and those deserve grief, apology and repair, not a quick reframing. Edmondson's distinction matters here: an intelligent experiment and a careless slip are not the same thing, and treating them alike cheapens both.",
+          "The second trap is turning the lesson into self-punishment. Owning a mistake does not mean replaying it endlessly. Epictetus would say that harsh self-blame is just another way of being disturbed by something that is already past. Tavris and Aronson would add that harsh judgement makes us more likely to deny the next mistake, because admitting it feels too costly.",
+          "The third trap is performative failure: talking about our failures only once they have become success stories, or sharing them mainly to look humble. The real practice is quieter. It happens in private notebooks, in honest conversations with a colleague, and in the willingness to say I got that wrong while it still stings.",
+          "A fourth trap is assuming that resilience means facing everything alone. Kalam's story shows the opposite. Recovery from failure is often a gift other people give us, through protection, patience and a second chance. Part of failing well is learning to offer that gift in return."
+        ],
+        [
+          "What the books share",
+          "Read side by side, these six books agree on a few quiet truths. Failure is information, not identity. The mind will try to protect our self-image by hiding that information, so we need habits and relationships that bring it back into the light. Not every failure is the same, and the wise response depends on its kind. And people, like systems, can become stronger through setbacks when the setbacks are survivable and honestly examined.",
+          "Perhaps the deepest common thread is freedom. The person who no longer needs to be seen as flawless can attempt more, listen better and recover faster. Epictetus found that freedom in a sharp line between what is ours and what is not. Kalam saw it modelled by a leader who carried the blame. Syed, Edmondson and Taleb found it in systems that learn. In every case, the fear of failure loosens its grip once failure is allowed to teach."
+        ],
+        [
+          "A seven-day practice and questions to carry",
+          "Day one: recall one past failure that still stings. Write two short lists, what was in your control and what was not. Notice how the feeling changes.",
+          "Day two: start a small black box notebook. Each evening, note one thing that did not go as planned today and one thing you might try differently.",
+          "Day three: catch one excuse in action. When you hear yourself explaining away a mistake, pause and try the simpler sentence: I got that wrong, and here is what I will do next.",
+          "Day four: sort a recent setback using Edmondson's map. Was it a basic slip, a complex tangle or an intelligent experiment? Choose the response that fits.",
+          "Day five: take one small, survivable risk. Ask the question, share the draft, try the new skill in front of someone.",
+          "Day six: be someone else's Satish Dhawan. When a person near you makes an honest mistake, offer cover, patience or a second chance.",
+          "Day seven: look back over the week's notes. What did your failures teach you that your successes could not?",
+          "Questions to carry: What would I attempt if a setback could not shame me? Whose honest mistake can I make safer this week? And what is the smallest experiment I could run tomorrow to learn something new?"
+        ]
+      ]
+    }
+  ]
+}
