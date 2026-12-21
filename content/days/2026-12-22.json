@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-22",
+ "cards": [
+  {
+   "title": "Godaan",
+   "author": "Munshi Premchand",
+   "origin": "India",
+   "era": "1936",
+   "cat": "arts",
+   "learnings": [
+    "Dignity does not depend on wealth; a person with almost nothing can still carry themselves with honour.",
+    "A small, stubborn dream can keep a family going through years of hardship and loss.",
+    "Look closely at who profits from a system before you blame the people struggling inside it."
+   ],
+   "try": "Learn the name of one person whose work feeds or serves you, and thank them by name today."
+  },
+  {
+   "title": "Dare to Lead",
+   "author": "Brené Brown",
+   "origin": "USA",
+   "era": "2018",
+   "cat": "work",
+   "learnings": [
+    "Admitting what you do not know is a form of courage, and it gives others permission to be honest too.",
+    "Being clear about expectations is kinder than staying vague to avoid an uncomfortable talk.",
+    "Name the two values you care about most, then let them guide your hardest decisions."
+   ],
+   "try": "Write down your two core values and check one decision you make today against them."
+  },
+  {
+   "title": "Sophie's World",
+   "author": "Jostein Gaarder",
+   "origin": "Norway",
+   "era": "1991",
+   "cat": "learn",
+   "learnings": [
+    "The best thinkers never let the world become ordinary; they keep asking questions a child would ask.",
+    "Asking who you are and where the world came from is not idle; it is where wisdom starts.",
+    "Learning the history of ideas helps you see that your own opinions came from somewhere."
+   ],
+   "try": "Ask yourself one big question today, such as what makes a life good, and write three honest lines in reply."
+  }
+ ],
+ "reads": [
+  {
+   "id": "creativity-2026-12-22",
+   "cat": "arts",
+   "scene": "arts",
+   "title": "The well and the river",
+   "sub": "Creativity through Tagore, Ueland, Rollo May, Julia Cameron, Twyla Tharp and Lewis Hyde",
+   "books": [
+    "Personality — Rabindranath Tagore",
+    "If You Want to Write — Brenda Ueland",
+    "The Courage to Create — Rollo May",
+    "The Artist's Way — Julia Cameron",
+    "The Creative Habit — Twyla Tharp",
+    "The Gift — Lewis Hyde"
+   ],
+   "sections": [
+    [
+     "Why creativity belongs to everyone",
+     "Most of us quietly decide, somewhere around the age of twelve, that we are not creative. Someone else was the artist in the class, the one who could draw horses or sing in tune, and we became the sensible ones. Years later the word still makes us shift in our chairs. Creativity, we assume, is a rare talent handed out to a few, and the rest of us should get on with our spreadsheets.",
+     "The books gathered here disagree, gently but firmly. Written across a century, by a psychologist, a writing teacher, an Indian poet, a recovering artist, a scholar of gift economies and a choreographer, they share one conviction: making things is a basic human capacity, not a special gift, and tending it is part of growing up inwardly. Creativity is not only about paintings and novels. It is how we cook a new dish, solve a problem at work, raise a child, or turn a hard year into something we can learn from.",
+     "This read walks through Rabindranath Tagore, Brenda Ueland, Rollo May, Julia Cameron, Twyla Tharp and Lewis Hyde. Each opens a different door. Together they suggest that creativity is less a talent to possess than a relationship to look after."
+    ],
+    [
+     "Tagore: the surplus in us",
+     "In Personality, a set of lectures he gave in the United States in 1916 and published the following year, Rabindranath Tagore asked a simple question: what is art for? His answer begins with an observation about human beings. Animals mostly use their energy to survive. People, too, must eat and find shelter, but we have something left over, a surplus of feeling and imagination that is not needed for survival at all.",
+     "That surplus, Tagore suggested, is where art comes from. When we feel something deeply, we are not content merely to have the feeling; we want to give it shape, to share it, to make it real outside ourselves. A song, a decorated doorway, a carefully laid table, a story told to a child at night are all ways of expressing who we are rather than simply recording facts. Science tells us what the world is; art tells us what the world means to a person.",
+     "This is a quietly freeing idea. It means creativity is not a luxury added to a serious life. It is evidence of our fullness. The impulse to make and share is a sign that we are more than our usefulness, and honouring it is a way of honouring our own humanity."
+    ],
+    [
+     "Ueland: everyone has something to say",
+     "Brenda Ueland taught writing in Minneapolis, and in 1938 she published If You Want to Write, a warm and slightly rebellious book that has outlived many grander manuals. Her central claim is startling in its generosity: everybody is talented, original and has something important to say. The problem is not a lack of gift but a lifetime of being discouraged, corrected and made self-conscious.",
+     "Ueland believed that creative energy is drained by fear of judgment and by the habit of trying to impress. She asked her students to write honestly about what they truly saw and felt, not what they thought a writer ought to say. Truthfulness, in her view, was the source of all good work, because a real person's honest perception is always interesting.",
+     "She also defended something most busy people feel guilty about: idleness. Ueland had a lovely word for the slow, dreamy, unhurried state in which ideas come, which she called moodling. Long walks, unstructured time and simply letting the mind wander were not wasted, she argued, but the soil from which imagination grows. For an over-scheduled age, that permission alone is worth the book."
+    ],
+    [
+     "Rollo May: courage and limits",
+     "The American psychologist Rollo May wrote The Courage to Create in 1975, drawing on existential philosophy and his work as a therapist. For May, creating something is an encounter: an intense meeting between a person and their world, whether that world is a blank canvas, a scientific puzzle or a difficult relationship. Such encounters require courage, because to make something new is to step beyond what is safe and accepted.",
+     "May was careful to say that creativity is not simply wild freedom. One of his most useful ideas is that limits are necessary for form. A river without banks becomes a swamp; a poem needs its structure, a melody its scale, a building its gravity. The constraints we often resent, such as time, materials, our own abilities, are not only obstacles but the edges that give our work a shape.",
+     "He also noticed something many creative people report: insight often arrives not during frantic effort but in a moment of relaxation after long, absorbed work. The mind has been labouring underneath, and when we finally step away, the answer surfaces. Effort and rest are partners, not opposites."
+    ],
+    [
+     "Julia Cameron: recovering the blocked artist",
+     "Published in 1992, Julia Cameron's The Artist's Way began as a course for people who felt their creativity had dried up. It is structured as a twelve-week programme, and it treats creative recovery as something close to a spiritual practice. Cameron believed that many of us carry a wounded or blocked artist inside, silenced by criticism, practical fears or the belief that art is self-indulgent.",
+     "Her two famous tools are simple. The first is morning pages: three pages of longhand writing every morning, about anything at all, with no aim of producing good writing. They clear the mental clutter, give the inner critic somewhere to complain, and slowly reveal what we actually want. The second is the artist date: a weekly outing taken alone, purely to delight and fill the imagination, such as a visit to a market, a museum or a park.",
+     "Cameron's insight is that creativity needs both output and input. We drain the well when we only produce, and we refill it through play, attention and wonder. Her book is also tender about the fear and grief that often surface when people return to something they gave up long ago."
+    ],
+    [
+     "Twyla Tharp: creativity as habit",
+     "If Cameron speaks to the heart, the choreographer Twyla Tharp speaks to the working week. In The Creative Habit, published in 2003, she insists that creativity is not a lightning bolt but the result of preparation and routine. Inspiration, in her experience, tends to arrive for people who are already at work.",
+     "Tharp describes her own morning ritual: rising early and taking a taxi to the gym before dawn. The ritual is not really about exercise. Its power lies in removing the daily decision of whether to begin. Once the first small step is automatic, the rest of the day's work follows.",
+     "She also recommends keeping a box for each project, a literal container into which go notes, clippings, recordings and anything else that might feed the work. The box gives scattered ideas a home and makes beginning less frightening. Tharp calls the search for raw material scratching: the patient, sometimes humble act of looking everywhere for the seed of an idea. Her message is reassuring. You do not have to wait to feel inspired. You can build a life in which inspiration knows where to find you."
+    ],
+    [
+     "Lewis Hyde: the work as a gift",
+     "Lewis Hyde's The Gift, first published in 1983, looks at creativity from an unusual angle. Drawing on anthropology and folk tales, Hyde describes two ways in which things move between people. In a market economy, goods are exchanged for payment, and the relationship ends with the transaction. In a gift economy, things are passed along, and each passing strengthens a bond between giver and receiver.",
+     "Hyde argues that art, and creative work generally, belongs at heart to the gift economy. We often experience our own talents as something received rather than manufactured; ideas arrive from somewhere beyond our planning. And a gift, to stay alive, must keep moving. Hoarded, it loses its power. Given away, through teaching, sharing or simply finishing the work and letting others enjoy it, it grows.",
+     "This does not mean artists should not be paid. Hyde knows they must live. But it explains why making things purely for status or profit so often feels hollow, and why work offered in a spirit of generosity tends to nourish both maker and audience. It also suggests a question worth asking about any project: who is this for, and what do I hope to pass on?"
+    ],
+    [
+     "Common traps along the way",
+     "Several misunderstandings tend to block people who want to live more creatively. The first is waiting to feel ready. Tharp and Cameron both show that readiness usually follows action rather than preceding it. The second is confusing creativity with originality at all costs. Ueland reminds us that honesty, not novelty, makes work alive; trying too hard to be different is just another way of performing for an imagined judge.",
+     "A third trap is treating rest as laziness. Ueland's moodling and May's moment of relaxed insight suggest that unhurried time is part of the work, not a break from it. A fourth is the opposite error: treating creativity as only freedom and resenting every constraint. May's image of the riverbank is a corrective. Deadlines, small budgets and narrow forms can sharpen rather than smother.",
+     "A fifth trap is measuring the worth of what we make only by applause or income. Hyde helps us see that the deepest satisfactions of creative work often lie in giving it away. Finally, many people mistake the inner critic for the voice of good taste. Taste matters, but it is best invited in at the editing stage, not allowed to stand guard at the door while we are still finding out what we have to say."
+    ],
+    [
+     "Bringing the threads together",
+     "Seen side by side, these six writers form a kind of conversation. Tagore explains why we create at all: because there is more in us than mere survival requires. Ueland gives us permission to trust our own voice. May asks for courage and respect for limits. Cameron offers a way back for those who feel blocked. Tharp turns good intentions into dependable habits. Hyde reminds us that the finished work is meant to be passed on.",
+     "None of them promises fame or masterpieces. What they offer is something more modest and more lasting: a life in which making things is a normal, joyful part of being a person. Creativity, in this light, is closely tied to inner development. It asks us to notice what we really feel, to be brave enough to show it, to accept our limits with grace and to give generously. Those are the same qualities that make us wiser and kinder in every part of life."
+    ],
+    [
+     "A seven-day creative plan",
+     "Day one: begin your own version of morning pages. Write two or three pages by hand as soon as you wake, about anything at all. Do not reread them yet.",
+     "Day two: find your box. Choose a folder, notebook or real box and start collecting anything that catches your eye for one small project you would enjoy, perhaps a family recipe book, a garden plan or a short story.",
+     "Day three: moodle. Take a thirty-minute walk without your phone, or sit by a window with nothing to do, and notice where your thoughts drift.",
+     "Day four: set a limit. Make something in a tight frame, such as a description of your street in exactly one hundred words, a meal from only five ingredients or a sketch made in ten minutes.",
+     "Day five: take an artist date. Go somewhere alone purely for delight: a bookshop, a temple courtyard, a craft market or a museum. Bring nothing back but impressions.",
+     "Day six: build a ritual. Choose a small, repeatable cue that starts your creative time, like making tea, lighting a lamp or clearing one corner of a table, and use it today.",
+     "Day seven: give something away. Share one small thing you made this week with someone who might enjoy it, without apology or explanation. Then notice how it felt to let it go. The aim of the week is not a perfect result, but a new habit of treating your imagination as something worth looking after."
+    ]
+   ]
+  }
+ ]
+}
