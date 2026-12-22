@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-23",
+ "cards": [
+  {
+   "title": "Season of Migration to the North",
+   "author": "Tayeb Salih",
+   "origin": "Sudan",
+   "era": "1966",
+   "cat": "arts",
+   "learnings": [
+    "Coming home after years away, you may find that both you and home have quietly changed.",
+    "A charming story about yourself can hide wounds that you and others still have to face.",
+    "Living between two cultures is a gift only when you stop pretending to belong wholly to either."
+   ],
+   "try": "Ask an elder in your family to tell you one story about the place they grew up, and simply listen."
+  },
+  {
+   "title": "Braiding Sweetgrass",
+   "author": "Robin Wall Kimmerer",
+   "origin": "USA",
+   "era": "2013",
+   "cat": "mind",
+   "learnings": [
+    "When you see the earth as a giver of gifts, gratitude and responsibility naturally grow together.",
+    "Take only what you need, ask before you take, and give something back for what you receive.",
+    "Scientific knowledge and old traditional wisdom can work side by side, each seeing what the other misses."
+   ],
+   "try": "Before your next meal, pause and name where one ingredient came from and who helped bring it to you."
+  },
+  {
+   "title": "The Guide",
+   "author": "R. K. Narayan",
+   "origin": "India",
+   "era": "1958",
+   "cat": "dev",
+   "learnings": [
+    "People may honour the role you play long before you become the person that role requires.",
+    "Small, convenient lies tend to grow until they quietly decide the shape of your life.",
+    "Sometimes we grow up only when others' trust in us leaves no easy way to run."
+   ],
+   "try": "Notice one small exaggeration you tell about yourself, and say the plainer, truer version today."
+  }
+ ],
+ "reads": [
+  {
+   "id": "attention-2026-12-23",
+   "cat": "mind",
+   "scene": "learn",
+   "title": "The returning mind",
+   "sub": "Attention through Patanjali, William James, Simone Weil, Matthew Crawford, Gloria Mark and Johann Hari",
+   "books": [
+    "Yoga Sutras — Patanjali",
+    "The Principles of Psychology — William James",
+    "Waiting for God — Simone Weil",
+    "The World Beyond Your Head — Matthew B. Crawford",
+    "Attention Span — Gloria Mark",
+    "Stolen Focus — Johann Hari"
+   ],
+   "sections": [
+    [
+     "Where your life actually happens",
+     "Each of us lives one life, but we experience only the part of it we notice. Two people can sit through the same afternoon, one fully present to a conversation and the light on the wall, the other half-elsewhere, scrolling and replaying an old argument. On paper they had the same hours. In truth they had very different days.",
+     "This is why attention may be the quiet centre of inner development. Patience, kindness, learning, love and craft all depend on our ability to stay with something long enough for it to matter. Yet attention has rarely felt so contested. Phones, feeds, notifications and an endless supply of interesting things compete for the same small window of awareness.",
+     "This read gathers six very different books to look at attention from several angles: an ancient Indian manual of the mind, a founding work of modern psychology, a French philosopher's essay on study and love, a craftsman-philosopher's critique of our environment, and two recent books built on research and reporting. Together they suggest that attention is less a fixed talent and more a relationship we can tend, protect and slowly deepen."
+    ],
+    [
+     "Patanjali: the mind that settles",
+     "The Yoga Sutras of Patanjali, compiled in India somewhere between roughly two thousand and fifteen hundred years ago, open with a bold definition. Yoga, the text says, is the quieting of the restless movements of the mind. Before it speaks of postures or breath, it speaks of attention: the mind constantly ripples with thoughts, memories, judgements and fantasies, and inner freedom begins when those ripples are allowed to settle.",
+     "Patanjali names two supports for this work. The first is steady practice, returned to again and again over a long time, with sincerity. The second is non-attachment, a gentle loosening of our grip on cravings and aversions. Practice gives the mind somewhere to go; non-attachment stops it from being dragged away the moment something more exciting appears.",
+     "Later in the text come the inner limbs of yoga. There is the withdrawal of the senses from their usual outward chase, then concentration, which means binding the mind to one place or object, then a deepening absorption in which the flow of attention becomes unbroken. What is striking is how practical this is. Patanjali does not ask us to fight the mind, only to keep bringing it home to a chosen point until home becomes familiar."
+    ],
+    [
+     "William James: what we agree to notice",
+     "In 1890 the American thinker William James published The Principles of Psychology, a vast work with a celebrated chapter on attention. James pointed out that the world pours far more into our senses than we could ever register. What we call experience is largely shaped by what we choose to take in. In a real sense, our lives are built from the things we agree to notice.",
+     "James was also honest about how fragile voluntary attention is. He observed that nobody can hold attention on a dull object for more than a few seconds at a stretch. What we call sustained attention is really a series of returns: the mind drifts, and we bring it back, and it drifts again, and we bring it back again.",
+     "Then he made a claim that still feels fresh. This capacity to bring a wandering mind back, over and over, sits at the root of judgement, character and will. An education that strengthened it, he suggested, would be the finest education of all, though he admitted that it is easier to describe such training than to give practical directions for it. James and Patanjali, writing in different worlds, meet on the same insight: the returning is the practice."
+    ],
+    [
+     "Simone Weil: attention as a form of love",
+     "Simone Weil, a French philosopher who died in 1943, left behind letters and essays later gathered in Waiting for God. One of them, a reflection on the right use of school studies, makes a surprising argument. The real purpose of schoolwork, she says, is not mainly to learn geometry or Latin. It is to train attention. Even a student who struggles with a problem and never solves it has gained something real if the effort was one of genuine attention.",
+     "Weil also distinguished true attention from the tight, frowning strain we often mistake for it. Clenching the jaw and forcing the mind is a kind of muscular effort that tires us without bringing understanding. Real attention, for her, is closer to waiting: the mind stays open, unhurried and empty of premature conclusions, ready to receive what is actually there.",
+     "Her most moving point is that this same capacity is the heart of compassion. The ability to turn fully towards a suffering person and sincerely want to know what they are going through is, she thought, rare and precious, almost a miracle. Seen this way, every patient hour spent attending to a hard problem is also a rehearsal for attending to a human being."
+    ],
+    [
+     "Matthew Crawford: the attention commons",
+     "In The World Beyond Your Head, published in 2015, the American philosopher and motorcycle mechanic Matthew B. Crawford asks why concentration feels so hard in public life. His answer is that our attention is increasingly treated as a resource to be mined. Screens in waiting areas, advertisements on every surface and noise in shared spaces quietly claim a little of our awareness without asking.",
+     "Crawford suggests thinking of this as an attentional commons, like clean air or quiet. Just as we expect some protection from pollution, we might expect some protection from constant intrusions on the mind. Silence, he notes, has become something people pay for, in business lounges and premium subscriptions, rather than something shared by all.",
+     "His second idea is more hopeful. People find deep, satisfying concentration in skilled practices, from cooking in a busy kitchen to playing hockey to building organs. These activities hold attention because the real world pushes back: the dough, the ice, the wood respond to what we do. Engagement with real things, he argues, gives attention a structure that free-floating stimulation never can."
+    ],
+    [
+     "Gloria Mark: the science of shifting focus",
+     "Gloria Mark, a researcher at the University of California, Irvine, has spent years measuring how people actually use their attention at work. In Attention Span, published in 2023, she reports that the average time people spend on one screen before switching has shrunk dramatically over the past two decades, from a few minutes to well under one.",
+     "Her research brings two surprises. First, many interruptions come from within: we often switch tasks before anything external prompts us, nudged by boredom, habit or a vague itch to check something. Second, constant switching carries a real cost. Each shift asks the mind to reorient, and people who switch often tend to report higher stress.",
+     "Yet Mark does not insist that we should be deeply focused all day. She describes attention as a limited resource that rises and falls through the day, and she sees value in lighter, easier activities that let the mind recover. Her advice is about rhythm: notice your own patterns, plan your demanding work for your stronger hours, take real breaks, and pause before switching to ask whether the shift is truly a choice."
+    ],
+    [
+     "Johann Hari: not only a personal failing",
+     "In Stolen Focus, published in 2022, the British journalist Johann Hari describes his own struggle to concentrate and his months away from the internet. He then interviews researchers around the world and comes to a conclusion that many readers find a relief: our attention problems are not simply a matter of weak willpower.",
+     "Hari points to a range of causes, including poor sleep, constant speed and multitasking, technology designed to keep us engaged as long as possible, chronic stress, and the loss of time for mind-wandering, reading and play. When the environment is built to scatter focus, he argues, blaming individuals alone is both unfair and ineffective.",
+     "His message has two parts. Personally, we can create protected time, reclaim sleep and give ourselves stretches of undisturbed reading. Collectively, families, schools and workplaces can make choices that protect focus. The point is not to feel guilty but to understand that attention is shaped by conditions, and that conditions can change."
+    ],
+    [
+     "Common traps along the way",
+     "The first trap is treating attention as a contest of willpower. As Weil saw, gritted teeth produce fatigue rather than clarity. Patanjali and James both describe something softer and more persistent: noticing the drift, without drama, and returning. A mind that is scolded each time it wanders soon learns to dread the practice.",
+     "The second trap is believing all distraction is bad. Mark reminds us that the mind needs lighter moments, and Hari speaks for the value of daydreaming. The goal is not to be a machine that never drifts, but to choose more often where attention goes and to rest without guilt when rest is needed.",
+     "A third trap is the all-or-nothing fix: deleting every app for a week, then returning to old habits with a sense of failure. Crawford and Hari both suggest that environment matters more than heroic resolutions. Small, lasting changes to your surroundings usually outlast dramatic gestures.",
+     "Finally, there is the trap of turning attention into another tool for productivity alone. Weil would gently object. The deepest gift of attention is not efficiency but presence: to a task, to beauty, and above all to other people."
+    ],
+    [
+     "Bringing the threads together",
+     "Read side by side, these books form a surprisingly coherent picture. Patanjali and James show that attention is trained through patient returning. Weil shows that its finest form is receptive rather than forceful, and that it flows naturally into care for others. Crawford reminds us that attention lives in an environment and thrives on real, resistant things. Mark and Hari bring the evidence of today, showing how our tools and habits fragment focus, and how rhythm, rest and wiser surroundings can help repair it.",
+     "There is also a quiet freedom in this view. You do not need perfect conditions, a silent retreat or an empty schedule to begin. You need only the next moment of noticing that your mind has drifted, and the willingness to come back without blame. A single returned breath, a conversation heard to its end, or a page read slowly enough to be understood is already the practice itself. Over weeks, these small returns add up, and the mind that once felt scattered begins to feel more like a home you can live in.",
+     "Perhaps the simplest summary is this: what you attend to, you gradually become. Attention is not only how we get things done; it is how we form a life. Guarding it is a form of self-respect, and offering it is a form of love."
+    ],
+    [
+     "A seven-day attention practice",
+     "Day 1: Notice. Without changing anything, keep a small note of how often you reach for your phone or switch tasks in one morning. Be curious, not critical.",
+     "Day 2: One point of return. Sit for five quiet minutes and rest your attention on the breath. Each time it wanders, as it will, bring it back kindly. Count the returns as successes, not failures.",
+     "Day 3: Protect one block. Choose thirty minutes for a single meaningful task. Silence notifications, close extra tabs and place the phone in another room.",
+     "Day 4: Engage with something real. Cook, repair, garden, draw or play an instrument for twenty minutes, letting the material in your hands hold your focus.",
+     "Day 5: Attend to one person. In one conversation, set aside the urge to reply quickly or advise. Listen until you understand what they are really going through.",
+     "Day 6: Allow wandering. Take a walk without headphones or a screen, and let the mind drift freely. Notice what ideas arise when nothing is demanding them.",
+     "Day 7: Shape your surroundings. Make one lasting change, such as a phone-free meal, a charging spot outside the bedroom, or a regular reading hour, and share it with someone at home.",
+     "Questions to carry: What did I give my attention to today, and was it what I would have chosen? Where does my focus come most easily, and how can I make more room for it? Who in my life most needs my full presence this week?"
+    ]
+   ]
+  }
+ ]
+}
