@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-24",
+ "cards": [
+  {
+   "title": "Deliverance from Error",
+   "author": "Al-Ghazali",
+   "origin": "Persia (Iran)",
+   "era": "c. 1100",
+   "cat": "mind",
+   "learnings": [
+    "Beliefs you simply inherited only become truly yours once you have honestly examined them.",
+    "A season of deep doubt can be the doorway to a steadier, more living kind of certainty.",
+    "Knowing about a virtue is very different from tasting it in the way you actually live."
+   ],
+   "try": "Pick one belief you hold firmly and write down, in two lines, how you first came to hold it."
+  },
+  {
+   "title": "Teaching to Transgress",
+   "author": "bell hooks",
+   "origin": "USA",
+   "era": "1994",
+   "cat": "learn",
+   "learnings": [
+    "Real learning happens when everyone in the room is treated as someone whose voice matters.",
+    "A teacher who cares for their own wholeness teaches far better than one running on empty.",
+    "Excitement in a classroom is not a distraction from learning; it is often a sign learning is happening."
+   ],
+   "try": "In your next conversation or meeting, invite the quietest person to share their view, then listen fully."
+  },
+  {
+   "title": "Kaizen: The Key to Japan's Competitive Success",
+   "author": "Masaaki Imai",
+   "origin": "Japan",
+   "era": "1986",
+   "cat": "work",
+   "learnings": [
+    "Steady small improvements made by everyone, every day, can outrun rare dramatic breakthroughs.",
+    "Go and look at the place where the work actually happens before deciding how to fix it.",
+    "When something goes wrong, improve the process instead of searching for someone to blame."
+   ],
+   "try": "Choose one task you repeat daily and make one tiny change today that saves a minute or removes a frustration."
+  }
+ ],
+ "reads": [
+  {
+   "id": "service-2026-12-24",
+   "cat": "dev",
+   "scene": "dev",
+   "title": "The open hand",
+   "sub": "Service through Greenleaf, Schweitzer, Addams, Ram Dass and Gorman, Mother Teresa and Ela Bhatt",
+   "books": [
+    "Servant Leadership — Robert K. Greenleaf",
+    "Out of My Life and Thought — Albert Schweitzer",
+    "Twenty Years at Hull-House — Jane Addams",
+    "How Can I Help? — Ram Dass & Paul Gorman",
+    "A Simple Path — Mother Teresa",
+    "We Are Poor but So Many — Ela R. Bhatt"
+   ],
+   "sections": [
+    [
+     "A quiet question",
+     "Almost every tradition, sooner or later, arrives at the same quiet question: what is my life for, beyond myself? In India we speak of seva, selfless service. Christians speak of loving one's neighbour, Muslims of khidma, Buddhists of compassion in action. The words differ, but the instinct is shared. Something in us grows larger when we turn outward and help.",
+     "Yet service is also one of the most misunderstood ideas we carry. It can slide into pride, into exhaustion, into quietly controlling the people we claim to help. It can become a performance, or a way of avoiding our own lives. The six books in this read come from very different places: an American business manager, a European doctor in Africa, a woman who moved into a poor Chicago neighbourhood, two American seekers shaped by Indian spirituality, a nun in Kolkata and an organiser of working women in Ahmedabad. Together they offer a fuller, more honest picture of what it means to serve, and how to do it without losing yourself or diminishing the other person."
+    ],
+    [
+     "The leader who serves first",
+     "Robert K. Greenleaf spent nearly forty years inside one of America's largest companies, AT&T, working on management and leadership development. His essays, gathered in Servant Leadership in 1977, turned the usual idea of leadership upside down. Greenleaf said the idea came to him while reading Hermann Hesse's Journey to the East, a short novel in which a humble servant on a journey turns out to be the spiritual heart of the whole group.",
+     "Greenleaf's central claim is simple: the best leaders are servants first. The desire to help comes before the desire to lead, and leadership grows out of it. He offered a demanding test for anyone in charge of others. Do the people you serve grow as persons? Do they become healthier, wiser, freer and more capable of standing on their own? Are they more likely, in time, to serve others themselves? And what happens to the least powerful people affected by your decisions?",
+     "That test is worth carrying into any role, not only management. A parent, a teacher, an elder sibling or a team member can ask the same thing. Service, in Greenleaf's sense, is not measured by how much you do for people, but by how much more capable and free they become."
+    ],
+    [
+     "Reverence for every life",
+     "Albert Schweitzer had already built a remarkable life by his late twenties. He was a respected theologian, a celebrated organist and a scholar of Bach. In Out of My Life and Thought, published in 1931, he describes how he decided around the age of thirty that he would spend his early years on scholarship and art, and the rest of his life in direct service to others. He went back to university to study medicine, and in 1913 he and his wife, Helene, a trained nurse, travelled to Lambaréné, in what is now Gabon, to open a hospital.",
+     "His most famous idea came to him on a slow river journey, after days of searching for a foundation for ethics that felt both universal and alive. He named it reverence for life: the recognition that every living being wants to live, just as I do, and that goodness means protecting and furthering life wherever we can.",
+     "What makes Schweitzer worth reading today is not that he was perfect. Later writers have rightly criticised the paternalism in some of his attitudes towards the Africans he served. What remains valuable is his insistence that each person owes the world some piece of their life, given freely. He believed that everyone, whatever their job, could find some small field of service of their own, a way to be useful to another human being beyond what they are paid to do."
+    ],
+    [
+     "Living beside, not above",
+     "In 1889 Jane Addams and her friend Ellen Gates Starr moved into a run-down mansion in an immigrant neighbourhood of Chicago and called it Hull-House. Twenty Years at Hull-House, published in 1910, tells the story of what followed: a kindergarten, classes, clubs, a public kitchen, investigations into factory conditions and campaigns for better laws. Addams later became the first American woman to receive the Nobel Peace Prize.",
+     "The heart of her book is a change of position. Addams did not visit the poor from a distance and then return home. She lived among her neighbours, learned from them and let their lives reshape her thinking. She was frank that she and other educated young women needed this work too. They had been trained for lives of usefulness and then left with nothing meaningful to do. Service, for Addams, was never a one-way gift. It met a real hunger in the helper as well.",
+     "Her lesson is that the most respectful service begins with proximity and listening. Before you decide what people need, live close enough to understand their days. The neighbours of Hull-House shaped its programmes as much as its founders did."
+    ],
+    [
+     "Who is helping whom?",
+     "How Can I Help?, written by Ram Dass and Paul Gorman and published in 1985, is a gentle, searching book built from the stories of nurses, volunteers, hospice workers, family caregivers and activists. Its question is practical and spiritual at once: what actually happens inside us when we try to help?",
+     "The authors notice that many helpers carry a hidden script. I am the strong one, you are the needy one. I have answers, you have problems. This script feels generous, but it quietly builds a wall. The person being helped can feel smaller, and the helper becomes trapped in a role that has to be defended. Burnout, the book suggests, often grows not from the work itself but from the strain of maintaining this separation.",
+     "The alternative they describe is to meet the other person as a fellow human being. That means listening more than advising, admitting uncertainty, and allowing yourself to be moved and even helped in return. It also means caring for your own inner life, because a frightened, depleted mind cannot offer much peace to anyone. Service, in their view, becomes lighter when we stop trying to be heroes and simply try to be present."
+    ],
+    [
+     "Small acts, great care",
+     "A Simple Path, compiled by Lucinda Vardey and published in 1995, gathers the words of Mother Teresa alongside the reflections of her sisters, brothers and volunteers. It describes the daily life of the Missionaries of Charity, the order she founded in Kolkata in 1950, and their homes for the dying, the abandoned and the sick.",
+     "The book's spirit is disarmingly plain. Mother Teresa did not ask people to do grand things. She asked them to do ordinary things with great love: to wash a body gently, to sit with someone who is lonely, to smile at a person no one notices. She saw prayer and service as one movement, the inner life feeding the outer work and the outer work deepening the inner life. Loneliness and the feeling of being unwanted, she suggested, could be as painful as hunger, and they were present in wealthy homes as well as poor streets.",
+     "You do not need to share her faith to recognise the truth in this. Much of the service the world needs is not dramatic. It is the friend who calls, the neighbour who checks in, the colleague who notices someone struggling. Small acts done with care are not a lesser form of service. Often they are the most important kind."
+    ],
+    [
+     "Not charity, but strength",
+     "Ela Bhatt, a lawyer from Gujarat, founded the Self-Employed Women's Association, known as SEWA, in Ahmedabad in 1972. Her book We Are Poor but So Many, published in 2006, tells how vendors, home-based workers, head-loaders and craftswomen, people whose labour was invisible in official records, came together to build their own union, cooperatives and, in 1974, their own bank.",
+     "Bhatt offers a crucial correction to softer ideas of service. She was wary of approaches that treat poor women mainly as recipients of help. Her aim was organisation, ownership and voice. The women of SEWA were not to be served from above; they were to become strong enough to bargain, save, borrow, lead and speak for themselves. In her telling, the most valuable service often looks less like giving and more like building something that the people involved will control.",
+     "This echoes Greenleaf's test from a very different world. The question is not how grateful people are to you, but how much more power they have over their own lives because of what you did together."
+    ],
+    [
+     "Where service goes wrong",
+     "Read together, these books also reveal the common traps of serving. The first is the saviour story: helping becomes a way of feeling important, and the other person turns into a supporting character in our drama. Ram Dass and Gorman would gently ask whom the help is really for.",
+     "The second trap is deciding for people instead of with them. Addams and Bhatt both show that good intentions without listening can be another form of control. Even Schweitzer's admirable life carried this shadow. Service that leaves people dependent or silent has missed its point.",
+     "The third trap is endless self-sacrifice. It can look noble to ignore your own needs, but exhausted helpers become resentful, careless or ill. Caring for your own body and mind is not selfish; it is what keeps service sustainable over years rather than weeks.",
+     "The fourth trap is believing that only big service counts. If you think you must change the world or do nothing, you will usually do nothing. Mother Teresa's emphasis on small things is a remedy for that paralysis.",
+     "Finally, there is the trap of keeping score, of serving while silently waiting for thanks. Service offered with a hidden bill attached tends to sour. The freedom these books describe comes from giving without needing to be repaid."
+    ],
+    [
+     "The thread that joins them",
+     "A manager, a doctor, a social reformer, two spiritual writers, a nun and a labour organiser make an unlikely group. Yet a shared vision runs through their work. Service is not a performance of goodness but a way of relating: close, attentive, respectful and humble. It treats the other person as an equal whose growth and freedom matter more than our own image.",
+     "They also agree that service transforms the server. Addams found purpose, Schweitzer found a philosophy he could live by, the helpers in Ram Dass and Gorman's stories found that their own hearts opened, and Bhatt watched women discover strength they had not known they had. Service is not simply something we give away. It shapes who we become."
+    ],
+    [
+     "A seven-day practice of service",
+     "Day one: notice. Go through your day looking for one moment where someone could use a little help, and simply note it without acting yet. Day two: do one small, unseen kind act, something no one will thank you for. Day three: listen. In one conversation, set aside advice and give the other person your full attention for ten minutes.",
+     "Day four: ask, do not assume. Before helping someone, ask what would actually be useful to them, and follow their answer. Day five: apply Greenleaf's test to one relationship. Is this person growing freer and more capable because of you, or more dependent? Write down one way to strengthen them rather than rescue them.",
+     "Day six: look after the helper. Rest, eat well, take a walk, or ask someone for help yourself. Notice how receiving feels. Day seven: choose one steady commitment, however small, that you can keep for a month, perhaps a weekly call to an elderly relative, an hour of volunteering, or teaching a skill you know.",
+     "Questions to carry: Whom do I find it easy to serve, and whom do I avoid? Where am I helping in a way that keeps me in control? What small act of care is waiting for me today? Service rarely begins with a grand plan. It begins with an open hand, offered again and again."
+    ]
+   ]
+  }
+ ]
+}
