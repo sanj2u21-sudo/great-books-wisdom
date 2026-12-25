@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-26",
+ "cards": [
+  {
+   "title": "Totto-chan: The Little Girl at the Window",
+   "author": "Tetsuko Kuroyanagi",
+   "origin": "Japan",
+   "era": "1981",
+   "cat": "learn",
+   "learnings": [
+    "A child labelled a problem is often a curious mind waiting for one adult who believes in her.",
+    "Telling a child again and again that they are good can quietly become the truth they grow into.",
+    "Learning flows best when children follow their interest first, then return to the harder parts with energy."
+   ],
+   "try": "Tell one young person, specifically and sincerely, one good quality you have noticed in them."
+  },
+  {
+   "title": "The Book of the City of Ladies",
+   "author": "Christine de Pizan",
+   "origin": "France",
+   "era": "1405",
+   "cat": "arts",
+   "learnings": [
+    "When books tell you that people like you are lesser, you can answer with evidence and build your own record.",
+    "A history that leaves out half of humanity is not wisdom; it is simply an unfinished story.",
+    "Reason, fairness and justice are tools you can use to rebuild your self-respect, one stone at a time."
+   ],
+   "try": "Learn the story of one woman from history you had never heard of and share it with someone."
+  },
+  {
+   "title": "Good to Great",
+   "author": "Jim Collins",
+   "origin": "USA",
+   "era": "2001",
+   "cat": "work",
+   "learnings": [
+    "The strongest leaders mix deep personal humility with a fierce, stubborn will to make the work succeed.",
+    "Face the hardest facts honestly while keeping full faith that you will come through in the end.",
+    "Great results rarely come from one big leap; they come from many steady pushes in the same direction."
+   ],
+   "try": "Write down one uncomfortable fact about your work that you have been avoiding, and one next step."
+  }
+ ],
+ "reads": [
+  {
+   "id": "parenting-2026-12-26",
+   "cat": "dev",
+   "scene": "dev",
+   "title": "The bow and the garden",
+   "sub": "Parenting through Gibran, Rousseau, Montessori, Faber and Mazlish, Neufeld and Maté, and Gopnik",
+   "books": [
+    "The Prophet — Kahlil Gibran",
+    "Emile, or On Education — Jean-Jacques Rousseau",
+    "The Absorbent Mind — Maria Montessori",
+    "How to Talk So Kids Will Listen & Listen So Kids Will Talk — Adele Faber & Elaine Mazlish",
+    "Hold On to Your Kids — Gordon Neufeld & Gabor Maté",
+    "The Gardener and the Carpenter — Alison Gopnik"
+   ],
+   "sections": [
+    [
+     "A child is not a project",
+     "Almost every parent begins with a picture. Before a baby has said a word, we imagine the school, the career, the kind of adult this small person will become. The picture comes from love, and also from our own hopes, fears and unfinished business. Then the real child arrives, with a temperament of their own, and slowly the picture and the person start to disagree.",
+     "This read gathers six books that, across two and a half centuries and several continents, ask the same quiet question: what does it actually mean to raise a human being well? None of them offers a formula. Together they suggest that good parenting has less to do with shaping a child to a design and more to do with offering a steady relationship and a rich, safe world in which a person can grow. The ideas apply just as much to grandparents, teachers, aunts, uncles and anyone who cares for a young life."
+    ],
+    [
+     "Through you, not from you: Kahlil Gibran",
+     "In The Prophet, published in 1923, the Lebanese-American poet Kahlil Gibran gives his wandering sage a short teaching on children that has travelled around the world. Its central idea is simple and slightly startling. Children, he suggests, pass through their parents but do not belong to them. They carry life's own longing forward, and they will live in a future their parents can visit only in imagination.",
+     "Gibran uses the image of an archer and a bow. The parent is the bow, bending and holding steady, while the child is the arrow sent out toward a target the parent does not choose. The image does not ask parents to care less. It asks them to love without ownership: to give affection freely, but not to insist that a child think their thoughts or repeat their life. For many families, especially where duty and expectation run deep, this can feel both freeing and uncomfortable. It is a useful discomfort. It reminds us that the aim is a whole person, not a copy."
+    ],
+    [
+     "Let childhood be childhood: Rousseau's Emile",
+     "Jean-Jacques Rousseau's Emile, or On Education, published in France in 1762, was so radical that it was banned and burned soon after it appeared. Written as the story of a tutor raising an imaginary boy, it argued that children are not miniature adults and should not be hurried into adult reasoning, adult manners or heavy book learning. Each stage of childhood, he insisted, has its own ripeness and deserves to be lived fully.",
+     "Rousseau's most lasting idea is learning through experience and natural consequences. Rather than lecturing, the tutor arranges situations where the child discovers things for himself: what happens when you break a window, how to find your way home using the sun. He wanted the young Emile to read very little at first, with Robinson Crusoe as the one early book, because it shows a person solving real problems with their own hands and wits.",
+     "The book also carries real flaws, and honesty about them is part of reading it well. Its chapter on the girl Sophie assigns women a narrow, dependent role that few would accept today, and Rousseau himself famously placed his own children in a foundling hospital. Still, the core insight survives its author: a child learns most deeply from engaged, first-hand experience, and adults often get in the way by explaining too soon."
+    ],
+    [
+     "The mind that drinks in the world: Maria Montessori",
+     "Maria Montessori, the Italian physician who became one of the most influential educators of the twentieth century, gave the lectures behind The Absorbent Mind while living in India during the Second World War; the book first appeared in English in Madras in 1949. Its title names her central observation. In the first six years, she argued, a child does not learn the way an adult studies. The child soaks up language, movement, culture and attitudes from the surroundings almost effortlessly, the way a sponge takes in water.",
+     "Two ideas follow. The first is that the environment is a powerful teacher, so adults should prepare it with care: child-sized tools, real tasks, order, beauty and freedom to choose. The second is respect for concentration. When a small child is absorbed in pouring water or fitting shapes, Montessori saw something precious happening, and she urged adults not to interrupt it with praise, correction or help that was not asked for.",
+     "Behind both ideas lies a belief in the child's drive toward independence. Much of a young child's frustration, she suggested, comes from being done for when they long to do it themselves. A parent who slows down, demonstrates once and then steps back is offering the gift of competence. Because children absorb who we are as much as what we say, our own patience, courtesy and calm become part of the lesson."
+    ],
+    [
+     "Words that open doors: Faber and Mazlish",
+     "If Montessori is about the room, How to Talk So Kids Will Listen and Listen So Kids Will Talk, by Adele Faber and Elaine Mazlish, first published in the USA in 1980, is about the conversation. The two authors, both mothers who had attended workshops with the child psychologist Haim Ginott, turned what they learned into a practical, warm and often funny guide full of cartoons and real family exchanges.",
+     "Their starting point is that children cannot behave well when they feel badly, and feelings that are dismissed do not disappear; they go underground. So the first skill is acknowledging feelings, simply naming what the child seems to feel, rather than arguing them out of it or rushing to fix it. A child who hears that their disappointment makes sense often calms faster than one who is told it is no big deal.",
+     "From there the book offers alternatives to the habits most of us inherited: describing the problem instead of blaming, giving information instead of orders, offering a choice, writing a note, or using a single word as a reminder. It suggests replacing vague praise with specific description of what the child did, so that the child can draw their own conclusion about their effort. And it proposes problem-solving together in place of punishment, inviting children to help find solutions. The techniques are small, but they rest on a large idea: children deserve the same basic respect in speech that we would want for ourselves."
+    ],
+    [
+     "Who is the compass? Neufeld and Maté",
+     "In Hold On to Your Kids, published in 2004, the Canadian psychologist Gordon Neufeld and the physician Gabor Maté raise a concern many parents of older children will recognise. They argue that in modern life many young people have shifted their primary attachment away from parents and other caring adults toward their peers. They call this peer orientation, and they suggest it leaves children taking their sense of direction from other children who are just as immature and unsure as they are.",
+     "Their remedy is not more control but deeper connection. Children, they say, naturally follow those to whom they feel attached, so a parent's influence depends far more on the relationship than on rules or rewards. They describe the daily work of collecting a child: making warm eye contact, offering a smile or a moment of attention before asking for anything, so the child feels welcomed rather than managed.",
+     "They also caution against using separation as a weapon, such as withdrawing affection or sending a child away as punishment, because it threatens the very bond that gives adults their authority. Their image is of the parent as a compass point, a steady orientation a young person can return to when the world is confusing. Technology has changed since 2004, but the core idea feels more relevant than ever."
+    ],
+    [
+     "Gardener, not carpenter: Alison Gopnik",
+     "Alison Gopnik, an American developmental psychologist and philosopher, sums up her argument in the title of The Gardener and the Carpenter, published in 2016. She notices that parenting has become a verb, an activity with techniques meant to produce a particular kind of adult. That is the carpenter's approach: you have a plan, you measure and cut, and the result should match the design.",
+     "Gopnik suggests that the science of childhood points instead toward the gardener. A gardener cannot decide exactly how a plant will grow, but can create a protected, nourishing space where many kinds of growth are possible. Children, in her view, are built to explore, to play, to imitate, to experiment and to surprise us. Their long, protected childhood exists precisely so that they can try things out while someone else looks after their safety.",
+     "She makes a striking point about variety. The goal of caring for children, she argues, is not to make them more like us but to give them a stable base from which they can become different from us, capable of meeting a future we cannot foresee. This connects her, across almost a century, to Gibran's archer and his bow."
+    ],
+    [
+     "Common traps and misunderstandings",
+     "The first trap is reading any of these books as permission for anything goes. Respecting a child's freedom does not mean removing structure. Montessori's classrooms are carefully ordered, Faber and Mazlish still set firm limits, and Neufeld and Maté place adults clearly in charge. Freedom grows best inside reliable boundaries.",
+     "The second trap is turning gentle ideas into a new kind of perfectionism. Parents can read about acknowledging feelings and then feel like failures every time they snap. None of these authors expects flawless calm. What matters more is repair: returning after a hard moment, owning your part and reconnecting. A child who sees an adult apologise learns something no lecture can teach.",
+     "A third trap is thinking that letting go means stepping away. Gibran's bow holds steady; Gopnik's gardener tends daily. Releasing control over who a child becomes is different from withdrawing presence. Finally, it is easy to apply these ideas only to children, but a child absorbs the way the adults around them treat one another and themselves. A tired parent who also gives themselves some patience is not being selfish; they are modelling the very kindness they hope the child will learn."
+    ],
+    [
+     "What the books agree on",
+     "Set side by side, these six voices disagree on details, but they converge on a few steady ideas. Relationship comes before technique: a child who feels connected and understood is far more willing to listen and to learn. Experience teaches more than explanation: children grow by doing real things, making real mistakes and finding their own way through them. The environment matters: a calm, ordered, interesting world quietly shapes a child every day. And the destination is not ours to fix: we are raising someone who will live beyond us and be different from us.",
+     "There is also a gentler message for the adults themselves. Each book, in its own way, asks parents and carers to grow too, to become more patient, more curious and more honest. Raising a child well turns out to be one of the most demanding forms of inner development there is."
+    ],
+    [
+     "A seven-day practice",
+     "Day one: notice your picture. Write down, privately, the hopes you hold for a child in your life. Ask which come from the child and which come from you.",
+     "Day two: name a feeling. The next time a child is upset, simply describe what they seem to feel before offering any solution or correction.",
+     "Day three: step back once. Find one task the child could do with a little more time, such as pouring, packing or tying, show it slowly, then let them try without taking over.",
+     "Day four: describe instead of praise. Replace one general compliment with a specific description of what you saw them do.",
+     "Day five: collect before you direct. Before your next request, offer a warm moment of attention, a smile, a question about their day, then ask.",
+     "Day six: protect play. Give a stretch of unstructured time with no screens and no agenda, and resist the urge to organise it.",
+     "Day seven: repair and reflect. If there was a hard moment this week, return to it with an honest apology. Then ask yourself one question to carry forward: am I tending a garden, or building to a plan?"
+    ]
+   ]
+  }
+ ]
+}
