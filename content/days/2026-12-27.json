@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-27",
+ "cards": [
+  {
+   "title": "Yoga Sutras",
+   "author": "Patanjali",
+   "origin": "India",
+   "era": "c. 2nd century BCE – 4th century CE",
+   "cat": "mind",
+   "learnings": [
+    "Yoga, at its heart, is the gentle stilling of the restless waves of the mind.",
+    "Steady practice and loosening your grip on outcomes work together, like two wings carrying one bird.",
+    "Inner calm begins with how you treat others: non-harming and truthfulness come before any posture."
+   ],
+   "try": "Sit quietly for five minutes; each time your mind wanders, notice it kindly and return to your breath."
+  },
+  {
+   "title": "Kitchen",
+   "author": "Banana Yoshimoto",
+   "origin": "Japan",
+   "era": "1988",
+   "cat": "dev",
+   "learnings": [
+    "In seasons of loss, small ordinary rituals like cooking a meal can quietly hold a life together.",
+    "Family is not only the people we are born to, but also the people who take us in.",
+    "Grief grows a little lighter when it is shared at a kitchen table instead of carried alone."
+   ],
+   "try": "Make tea or a simple dish for someone today, and sit with them while they enjoy it."
+  },
+  {
+   "title": "The Art of Learning",
+   "author": "Josh Waitzkin",
+   "origin": "USA",
+   "era": "2007",
+   "cat": "learn",
+   "learnings": [
+    "Mastery comes from going deeper into a few fundamentals, not from collecting endless new tricks.",
+    "Choosing to lose in practice, against stronger partners, is an investment that pays off in growth.",
+    "Learn to stay calm amid noise and pressure, rather than waiting for perfect conditions to focus."
+   ],
+   "try": "Pick one skill and practise a single small part of it slowly and carefully for fifteen minutes."
+  }
+ ],
+ "reads": [
+  {
+   "id": "resilience-2026-12-27",
+   "cat": "mind",
+   "scene": "mind",
+   "title": "Bending without breaking",
+   "sub": "Resilience through Masten, Southwick and Charney, Chödrön, Eger, Sandberg and Grant, Holiday and Thich Nhat Hanh",
+   "books": [
+    "Ordinary Magic: Resilience in Development — Ann S. Masten",
+    "Resilience: The Science of Mastering Life's Greatest Challenges — Steven M. Southwick & Dennis S. Charney",
+    "When Things Fall Apart — Pema Chödrön",
+    "The Choice — Edith Eger",
+    "Option B — Sheryl Sandberg & Adam Grant",
+    "The Obstacle Is the Way — Ryan Holiday",
+    "No Mud, No Lotus — Thich Nhat Hanh"
+   ],
+   "sections": [
+    [
+     "The reed and the storm",
+     "There is an old image, found in many cultures, of the oak and the reed in a storm. The oak stands proud and rigid, and when the wind is strong enough, it cracks. The reed bends low, almost to the ground, and when the storm passes it rises again. We tend to admire the oak. Yet when life sends its real storms, a diagnosis, a death, a lost job, a betrayal, a long season of loneliness, most of us discover that what we need is something closer to the reed.",
+     "Resilience is the word we now use for this capacity to bend without breaking and to recover, sometimes even to grow, after hardship. It has become fashionable, and fashionable words get worn thin. So it is worth going back to the books that have thought about it carefully: a developmental psychologist who studied thousands of children, two psychiatrists who interviewed prisoners of war, a Buddhist nun, a survivor of Auschwitz who became a therapist, a grieving executive and her psychologist friend, a writer reviving the Stoics, and a Vietnamese Zen teacher who spent decades in exile. Together they offer a surprisingly consistent and hopeful picture."
+    ],
+    [
+     "Ordinary magic: resilience is not rare",
+     "Ann Masten spent much of her career at the University of Minnesota following children through adversity, poverty, war, homelessness and family breakdown, often for many years. The finding that shaped her book Ordinary Magic is in its title. Researchers once expected resilient children to be extraordinary, possessed of some rare inner armour. What they found instead was that resilience is common. It comes from ordinary human systems working reasonably well.",
+     "Masten points to a short list of these systems that appears again and again in the research: a close bond with at least one caring adult, the ability to think and solve problems, the capacity to manage emotions and impulses, a sense that one's efforts can make a difference, a source of meaning or hope, and the support of families, schools and communities. None of these is magical. All of them can be strengthened.",
+     "This matters for adults as much as for children. If you are struggling, it does not mean you lack some special gene for toughness. It may simply mean that some of your ordinary supports are depleted: you are sleeping badly, you are isolated, you have stopped doing things that give you a sense of competence. Resilience, seen this way, is less a heroic trait and more a garden of everyday conditions that can be tended."
+    ],
+    [
+     "What the survivors shared",
+     "Steven Southwick and Dennis Charney, two psychiatrists, set out to understand why some people who face terrible trauma do not develop lasting disorders while others do. Over many years they interviewed former prisoners of war from Vietnam, Special Forces instructors, survivors of violence and disaster, and people living with serious illness. Their book Resilience distils what they heard into a set of factors that kept appearing.",
+     "Among them are realistic optimism, a hopeful outlook that still looks squarely at facts; the willingness to face fear rather than avoid it; a firm moral compass; spiritual or religious practice for those who have it; strong social support; role models to learn from; physical fitness; keeping the mind active and learning; flexibility in how one thinks and feels; and a sense of meaning and purpose.",
+     "Two details stand out. First, the factors are learnable. People described practising them, sometimes deliberately, sometimes by necessity. Second, almost no one did it alone. Prisoners held in isolation found ways to communicate by tapping on walls, and that thin thread of connection kept many of them going. The lesson is plain and humbling: resilience is relational. We borrow strength from one another, and we lend it back."
+    ],
+    [
+     "Staying with the falling",
+     "Pema Chödrön, an American woman who became a Tibetan Buddhist nun, wrote When Things Fall Apart after her own life came undone through a painful divorce. Her teaching runs against our instincts. When the ground gives way, we rush to find new ground, any ground, as fast as possible. We distract ourselves, blame others, make frantic plans, or numb out.",
+     "Chödrön suggests something braver: to pause in the groundlessness and get curious about it. The moment when things fall apart, she says, is also a moment when we can see clearly how much we were clinging, and how much of our suffering comes from fighting what is already happening. Staying does not mean wallowing. It means not running away from our own experience.",
+     "She offers practical tools. One is unconditional friendliness towards oneself, sometimes called maitri, which means meeting our fear and mess with warmth instead of contempt. Another is tonglen, a practice of breathing in the pain we feel, and the pain others like us feel, and breathing out ease and relief. It sounds strange at first, but it turns private suffering into a doorway to compassion. The storm stops being proof that something is wrong with us and becomes something that connects us with everyone else who has ever stood in the rain."
+    ],
+    [
+     "The prison and the key",
+     "Edith Eger was a sixteen-year-old ballet student in Hungary when she was deported to Auschwitz in 1944. Her parents were killed there. She survived, was found barely alive at the end of the war, and eventually made her way to the United States, where, decades later, she became a clinical psychologist. Her memoir The Choice tells this story, but it is just as much about the long work that came after.",
+     "For years Eger tried to escape her past by hiding it. Healing began only when she turned towards it. She describes an important distinction between being victimised, which is something done to us, often terribly, and remaining a victim, which is a stance we can slowly loosen. She never minimises what was done to her. Instead she insists that, even after the worst, there remains some small space in which we decide how to carry it.",
+     "Many of her patients, she observes, were imprisoned less by events than by questions that kept them looking backwards, such as why did this happen to me. She invites them to ask a different question: what now? What do I want to do with the life I still have? That shift, repeated many times, is a quiet form of resilience. It does not erase the past. It refuses to let the past write the whole future."
+    ],
+    [
+     "Option B and the three Ps",
+     "In 2015 Sheryl Sandberg's husband died suddenly while they were on holiday. Her friend, the organisational psychologist Adam Grant, helped her through the months that followed, and together they wrote Option B. The title comes from a simple idea: Option A, the life we wanted, is sometimes no longer available, so we have to learn to make the most of Option B.",
+     "The book draws on the work of psychologist Martin Seligman, who found that people recover more slowly from setbacks when they fall into three patterns of thought. Personalisation is the belief that everything is our fault. Pervasiveness is the belief that one event will spoil every area of life. Permanence is the belief that the pain will last forever. Noticing these three Ps does not make grief vanish, but it loosens their grip. It is not all my fault. Not everything is ruined. This feeling will not stay at this intensity forever.",
+     "Sandberg and Grant also describe small, concrete practices. Grant suggested that each night she write down a few things she had done well that day, however small, which slowly rebuilt her sense of competence. They write about post-traumatic growth, the finding that many people, after hardship, report deeper relationships, a new appreciation for life or a clearer sense of what matters. And they gently remind those around the grieving that silence often hurts more than an awkward attempt to help."
+    ],
+    [
+     "Turning the obstacle around",
+     "Ryan Holiday's The Obstacle Is the Way takes its title from an idea in Marcus Aurelius: that what stands in the path can become the path itself. Holiday brings this Stoic thought into modern life through stories of athletes, inventors, soldiers and leaders, and organises it into three disciplines.",
+     "The first is perception: seeing a situation as it is, without adding layers of panic or self-pity. The second is action: doing what can be done, step by step, with patience and persistence, instead of waiting for the problem to disappear. The third is will: the inner resolve to accept what cannot be changed and to keep going with dignity.",
+     "Holiday's book is brisk and practical, and its strength is its insistence on agency. Even in a bad situation, there is usually a next right step. A setback at work may reveal a skill to learn. A rejection may push us to improve our craft. This is not a promise that every obstacle is secretly a gift. Some losses remain simply losses. But in many ordinary difficulties, the question how can I use this? opens doors that the question why me? keeps closed."
+    ],
+    [
+     "No mud, no lotus",
+     "Thich Nhat Hanh, the Vietnamese Zen teacher who lived much of his life in exile, used a simple image from the ponds of his homeland. The lotus, one of the most beautiful flowers, grows out of thick mud. Without the mud there would be no lotus. In No Mud, No Lotus he applies this to the human heart: suffering and happiness are not enemies living in separate worlds. They are made of each other.",
+     "This does not mean we should seek suffering, or pretend that pain is pleasant. It means we can stop treating every difficulty as a sign that life has gone wrong. With mindfulness, he teaches, we can hold our pain the way a mother holds a crying baby, tenderly, without pushing it away and without being swept away by it. Simply being held in attention, the pain begins to soften and change.",
+     "He also stresses nourishment. A resilient mind needs good food in a broad sense: what we read, watch and talk about, the company we keep, the moments of beauty we let in. If we feed ourselves only on worry and outrage, it is no surprise that we break more easily. Tending what we consume is part of tending our capacity to recover."
+    ],
+    [
+     "Common misunderstandings",
+     "Because resilience is now so widely praised, it is easy to misuse the idea. The first trap is thinking that resilience means not feeling pain. Every one of these authors felt deep pain. Resilience is not a lack of tears; it is the ability to keep living a meaningful life with them.",
+     "The second trap is turning resilience into a private test of character, as if those who struggle are simply weak. Masten and Southwick and Charney show that resilience depends heavily on relationships and circumstances. Asking a person to bounce back while they lack support, safety or rest is unfair. Sometimes the most resilient act is to ask for help, and the kindest response from others is to give it.",
+     "The third trap is forced positivity. Saying everything happens for a reason, or rushing someone towards silver linings, can make them feel unseen. Chödrön and Eger both show that healing begins with honestly acknowledging what has happened. Growth, when it comes, is discovered, not demanded.",
+     "The fourth trap is mistaking endurance for resilience. Grimly pushing on without rest, without grieving, without changing anything, can look strong while slowly wearing a person down. The reed survives because it bends. Real resilience includes knowing when to pause, when to let go of a plan, and when serious or lasting distress calls for a trained professional rather than more willpower."
+    ],
+    [
+     "A seven-day practice",
+     "Here is a gentle plan to build these ideas into an ordinary week. Day one: list your supports. Following Masten, write down the people, routines and sources of meaning that hold you up, and notice any that have grown thin. Choose one to tend this week.",
+     "Day two: reach out. In the spirit of the prisoners who tapped on walls, contact one person you trust and tell them honestly how you are. Or offer that same space to someone else. Day three: check the three Ps. Think of a current difficulty and ask yourself: am I blaming myself for all of it, letting it spread to everything, or assuming it will last forever? Write a more balanced sentence for each.",
+     "Day four: stay for three breaths. When an unpleasant feeling arises, try Chödrön's approach. Do not rush to fix or escape it. Breathe with it for three slow breaths and treat yourself with the friendliness you would offer a frightened child. Day five: ask what now. Take one situation where you have been stuck on why, and write down one small step you could take this week.",
+     "Day six: find the next right action. Following Holiday, pick an obstacle and identify one piece of it you can actually act on today. Do only that piece, well. Day seven: notice the lotus. Look back over a past hardship and ask, without forcing an answer, whether anything grew from it: a friendship, a strength, a new understanding. Then, as Sandberg did, end the day by writing down three things you did well.",
+     "None of this will make you unbreakable, and it is not meant to. The aim is quieter and more human: to bend when the wind comes, to lean on others and let them lean on you, and to rise again, a little wiser, when the storm has passed."
+    ]
+   ]
+  }
+ ]
+}
