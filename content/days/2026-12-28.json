@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-28",
+ "cards": [
+  {
+   "title": "The Importance of Living",
+   "author": "Lin Yutang",
+   "origin": "China/USA",
+   "era": "1937",
+   "cat": "mind",
+   "learnings": [
+    "Leisure is not laziness; an unhurried afternoon may be the wisest hour of your whole week.",
+    "A sense of humour keeps ideas honest and keeps the people who hold them kind.",
+    "Tea with a friend, a slow walk, a good book: these small pleasures are not extras, they are life itself."
+   ],
+   "try": "Give yourself twenty unscheduled minutes today for something you enjoy purely for itself, with no phone and no goal."
+  },
+  {
+   "title": "Middlemarch",
+   "author": "George Eliot",
+   "origin": "England",
+   "era": "1871–1872",
+   "cat": "dev",
+   "learnings": [
+    "Quiet lives of decency hold the world together, even when nobody ever writes their names down.",
+    "Loving your idea of a person instead of the real person can cost you years of disappointment.",
+    "Small choices made from vanity or fear slowly harden into the shape of an entire life."
+   ],
+   "try": "Notice one unseen act of goodness by someone near you today, and thank them for it in specific words."
+  },
+  {
+   "title": "The Lean Startup",
+   "author": "Eric Ries",
+   "origin": "USA",
+   "era": "2011",
+   "cat": "work",
+   "learnings": [
+    "Build the smallest version of your idea that can teach you something, then put it in front of real people.",
+    "Measure what people actually do, not the numbers that merely make your progress look impressive.",
+    "Changing direction after honest evidence is not failure; it is how a good idea finds its true shape."
+   ],
+   "try": "Write down the riskiest assumption behind one plan you are working on, and one cheap way to test it this week."
+  }
+ ],
+ "reads": [
+  {
+   "id": "discipline-2026-12-28",
+   "cat": "dev",
+   "scene": "dev",
+   "title": "The gentle rule",
+   "sub": "Discipline through Epictetus, Benedict, Vivekananda, Baumeister and Tierney, Mischel and McGonigal",
+   "books": [
+    "Enchiridion — Epictetus (recorded by Arrian)",
+    "The Rule of Saint Benedict — Benedict of Nursia",
+    "Raja Yoga — Swami Vivekananda",
+    "Willpower: Rediscovering the Greatest Human Strength — Roy F. Baumeister & John Tierney",
+    "The Marshmallow Test: Mastering Self-Control — Walter Mischel",
+    "The Willpower Instinct — Kelly McGonigal"
+   ],
+   "sections": [
+    [
+     "The word we flinch at",
+     "Say the word discipline and many people tense a little. It can sound like a raised voice in a schoolroom, a punishing gym routine, or a list of rules someone else wrote for us. Yet the word comes from the Latin for learning, and a disciple is simply a learner. Underneath the harsh associations is something gentler and more interesting: the slow training of attention, desire and habit so that we can live by what we actually value.",
+     "This read follows that quieter meaning through six books written across nearly two thousand years. A former slave teaching philosophy in Greece, a sixth-century monk in Italy, an Indian teacher explaining yoga to New Yorkers, and three modern psychologists who spent their careers studying self-control all arrive, by different roads, at a surprisingly similar picture. Discipline, they suggest, is less about forcing yourself and more about arranging your inner and outer life so that the good choice becomes the natural one."
+    ],
+    [
+     "Epictetus: train on small things first",
+     "Epictetus was born into slavery in the first century and later taught philosophy in Nicopolis, in western Greece. He wrote nothing himself; his student Arrian recorded his teaching, and a short handbook drawn from it, the Enchiridion, became one of the most practical guides to the inner life ever assembled.",
+     "Its starting point is a clean division. Some things are up to us: our judgements, our intentions, our desires and aversions. Most things are not: our body's fate, our reputation, other people's choices, the outcome of events. Much of our misery, Epictetus argues, comes from treating the second group as if it belonged to the first, and from neglecting the first group almost entirely.",
+     "Discipline, in his sense, is the daily work of moving attention back to what is ours. And he is wonderfully practical about it. Begin with small things, he advises. If a little oil is spilled or a little wine is stolen, practise meeting it calmly, telling yourself that this is the price of peace of mind. Train where the stakes are low so that the strength is there when the stakes are high. He also warns against advertising our progress. A person who is really learning does not lecture others about principles at dinner; they simply eat well and behave well, and let that speak."
+    ],
+    [
+     "Benedict: a rhythm, not a whip",
+     "Around the year 530, Benedict of Nursia wrote a rule for the monks living with him, traditionally associated with Monte Cassino in Italy. The Rule of Saint Benedict went on to shape Western monastic life for fifteen centuries, and it remains a striking document because of how moderate it is.",
+     "Benedict says in his prologue that he hopes to set down nothing harsh or burdensome. His rule divides the day into a steady pattern of communal prayer, manual work and reading, with set times for meals and for sleep. Allowances are made for the young, the old and the sick. Monks receive enough food and rest; the rule even adjusts sleep with the seasons. What it asks for is not heroic effort but faithfulness to a rhythm.",
+     "Two ideas stand out. The first is stability: Benedict's monks promised to remain in one community rather than drifting from place to place in search of something better. The second is the dignity of ordinary tasks. Tools in the kitchen are to be cared for as carefully as the vessels on the altar. Discipline here is woven into the shape of the day itself, so that the life holds you up even on mornings when your enthusiasm does not. Anyone who has kept a simple routine through a hard season knows the quiet wisdom in this."
+    ],
+    [
+     "Vivekananda: the patient taming of the mind",
+     "In 1896 Swami Vivekananda published Raja Yoga, built from talks he had given in New York, together with his own rendering of and commentary on Patanjali's Yoga Sutras. For many Western readers it was a first serious introduction to yoga as a discipline of the mind rather than of the body alone.",
+     "Vivekananda compares the untrained mind to a restless monkey that is not merely restless but intoxicated and stung, leaping from branch to branch. The image is not meant to shame us. It is meant to be honest about the starting point. You do not tame such a creature by shouting at it. You sit, you watch, you let it jump for a while, and slowly it begins to settle.",
+     "His prescription follows Patanjali: steady practice combined with non-attachment. Practice means returning, day after day, to the same simple effort of concentration. Non-attachment means not being swept away by every craving and every aversion that arises. He recommends regular times of sitting, a quiet corner kept for that purpose, and moderation in food and sleep. Above all he stresses patience. The mind, he suggests, has been running wild for a long time, and it will not become a calm lake in a week. What matters is the direction of the practice, not the speed."
+    ],
+    [
+     "Willpower: the strength that can tire",
+     "Willpower, published in 2011 by the psychologist Roy Baumeister and the science journalist John Tierney, brought decades of laboratory research to a general audience. Its central idea is that self-control behaves something like a muscle. Using it in one area, such as resisting a tempting snack or suppressing an emotion, can leave less of it available for the next challenge, at least in the short term.",
+     "The more useful lessons in the book, however, concern how people with strong self-control actually live. They do not, it turns out, spend their days in heroic battles against temptation. They set up their lives to avoid many of those battles altogether. They build routines, reduce clutter in their decisions, keep track of what they are doing, and make commitments in advance. The authors also stress the value of monitoring: simply keeping a record of spending, eating, sleep or work tends to improve all of them.",
+     "Benedict, one suspects, would have recognised this immediately. A good rule of life is a way of spending less willpower, not more."
+    ],
+    [
+     "The Marshmallow Test: cooling the fire",
+     "In the late 1960s, at a nursery school on the Stanford campus, Walter Mischel and his colleagues offered young children a choice: one treat now, or two if they could wait alone in a room for a while. In The Marshmallow Test, published in 2014, Mischel looked back on this work and on the decades of research it inspired.",
+     "What fascinated him most was not which children waited, but how. Those who managed best did not grit their teeth and stare at the treat. They looked away, sang to themselves, covered their eyes, or imagined the treat as a picture in a frame rather than something sweet to eat. Mischel describes two systems at work: a hot, quick, emotional one that reacts to what is in front of us, and a cool, reflective one that can think about goals. Self-control, in this view, is largely the skill of cooling the hot trigger and warming up the long-term goal.",
+     "His most hopeful message is that these are learnable strategies, not fixed traits. He recommends simple if-then plans, decided in advance: if I feel the urge to check my phone during work, then I will stand up and drink a glass of water. Such plans hand the job to a prepared response, so the decision does not have to be made fresh in the heat of the moment."
+    ],
+    [
+     "The Willpower Instinct: friendship with the future self",
+     "Kelly McGonigal, a health psychologist who taught a popular course on the science of willpower at Stanford, turned that course into The Willpower Instinct, first published around the turn of 2012. Her book adds warmth and a surprising emphasis on self-compassion.",
+     "She describes three related powers: the power to do what we know we should, the power to refrain from what we know we should not, and the power to remember what we really want. Much of the struggle, she suggests, happens because we treat our future self almost like a stranger, someone who will magically have more energy and time. Seeing that future person as ourselves makes the long-term choice feel more real.",
+     "Her most counter-intuitive finding concerns failure. Many people believe that harsh self-criticism after a slip will keep them in line. The research she gathers points the other way: guilt and shame often lead to giving up entirely, while a kind, honest acknowledgement of the slip makes it easier to begin again. She also describes how a few minutes of daily breath-focused meditation can strengthen self-control, which brings us, by a modern route, right back to Vivekananda's quiet corner."
+    ],
+    [
+     "What the six books share",
+     "Put these voices side by side and a common shape appears. First, discipline begins with attention. Epictetus asks us to notice what is ours to govern; Vivekananda asks us to watch the mind; McGonigal asks us to pause before acting.",
+     "Second, structure beats strain. Benedict's daily rhythm, Baumeister's routines and Mischel's if-then plans all reduce the number of times we must fight ourselves. Third, small things matter. Epictetus starts with spilled oil, Benedict with kitchen tools, and modern researchers with tiny, repeatable habits. Fourth, discipline serves something larger than itself. For Epictetus it was freedom, for Benedict a life turned towards God, for Vivekananda the calm mind and the true self, and for the psychologists the long-term goals people genuinely care about. Discipline without a purpose quickly becomes rigid. Purpose without discipline tends to stay a wish."
+    ],
+    [
+     "Common misunderstandings and traps",
+     "The first trap is confusing discipline with harshness. None of these authors recommends self-punishment. Benedict designed his rule to be bearable; McGonigal shows that kindness after failure works better than contempt. If your practice is fuelled mainly by self-loathing, it is likely to collapse.",
+     "The second trap is treating willpower as a fixed quantity you either have or lack. The muscle idea is a useful image, but it is not the whole story. Later studies struggled to reproduce some of the original findings on willpower running out, and researchers still debate how it works. Other researchers have since shown that a child's waiting time is shaped by circumstance too. In one 2012 study, children waited far less after an adult had just broken a small promise to them, and a large 2018 follow-up found the long-term link much weaker once family background was considered. A child who has learned that promises are often broken is being reasonable, not weak, by taking the treat now. Self-control is partly a skill and partly a response to how trustworthy the world has been.",
+     "The third trap is aiming too high too soon. A grand plan that begins on Monday and collapses by Thursday teaches us only that we cannot be trusted. Epictetus's small things and Vivekananda's patience are wiser guides. The fourth is mistaking busyness for discipline. A crowded schedule can be its own form of escape. Real discipline sometimes means doing less, and doing it with full attention."
+    ],
+    [
+     "A seven-day practice",
+     "Day one: list a few things that bothered you today and sort them into two columns, what was up to you and what was not. Spend your energy only on the first column. Day two: choose one small daily act you would like to make reliable, such as five minutes of quiet sitting or ten minutes of reading, and fix a time and place for it.",
+     "Day three: write two if-then plans for your most common temptation. Day four: remove one easy trigger from your surroundings, perhaps moving your phone out of the bedroom or keeping snacks out of sight. Day five: keep a simple record of one thing you care about, such as sleep, spending or focused work, without judging the numbers.",
+     "Day six: when you slip, and you probably will, speak to yourself as you would to a good friend who had done the same, then begin again within the hour. Day seven: look back over the week and ask which small structure helped most. Keep that one, and let the rest go.",
+     "Discipline, in the end, is a form of care. It is the way we keep faith with the person we hope to become, one ordinary day at a time. Go gently, start small, and trust the rhythm to carry you further than effort alone ever could."
+    ]
+   ]
+  }
+ ]
+}
