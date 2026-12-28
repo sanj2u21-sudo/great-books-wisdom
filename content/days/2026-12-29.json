@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-29",
+  "cards": [
+    {
+      "title": "Train to Pakistan",
+      "author": "Khushwant Singh",
+      "origin": "India",
+      "era": "1956",
+      "cat": "arts",
+      "learnings": [
+        "When fear spreads through a crowd, ordinary neighbours can forget years of shared bread in a single night.",
+        "Big history is lived in small villages, by people who never chose the forces sweeping over them.",
+        "Sometimes the least respectable person in the room turns out to be the one with real courage."
+      ],
+      "try": "Talk today with a neighbour or colleague from a different background, and ask one question about their family's story."
+    },
+    {
+      "title": "Bird by Bird",
+      "author": "Anne Lamott",
+      "origin": "USA",
+      "era": "1994",
+      "cat": "learn",
+      "learnings": [
+        "A huge task becomes possible when you stop staring at all of it and handle just the next small piece.",
+        "Messy first drafts are not failure; they are the normal, necessary way good work begins.",
+        "Perfectionism often wears the mask of high standards while quietly keeping you from ever starting."
+      ],
+      "try": "Pick a task you've been avoiding and do a deliberately rough fifteen-minute first draft of it, without fixing anything."
+    },
+    {
+      "title": "The Unfettered Mind",
+      "author": "Takuan Sōhō",
+      "origin": "Japan",
+      "era": "17th century",
+      "cat": "mind",
+      "learnings": [
+        "A mind that fixes on one thing gets stuck there; a mind that rests nowhere can respond everywhere.",
+        "Calm is not stillness like a stone, but steadiness like a spinning top that keeps its centre.",
+        "Fear makes us freeze on the threat; presence lets us meet the whole moment as it moves."
+      ],
+      "try": "During one conversation today, notice when your mind locks onto a single worry, then gently widen your attention to the whole person."
+    }
+  ],
+  "reads": [
+    {
+      "id": "happiness-2026-12-29",
+      "cat": "mind",
+      "scene": "mind",
+      "title": "A skill, not a prize",
+      "sub": "Happiness through Al-Ghazali, Russell, the Dalai Lama and Cutler, Ricard, Gilbert and Lyubomirsky",
+      "books": [
+        "The Alchemy of Happiness — Al-Ghazali",
+        "The Conquest of Happiness — Bertrand Russell",
+        "The Art of Happiness — The Dalai Lama & Howard C. Cutler",
+        "Happiness: A Guide to Developing Life's Most Important Skill — Matthieu Ricard",
+        "Stumbling on Happiness — Daniel Gilbert",
+        "The How of Happiness — Sonja Lyubomirsky"
+      ],
+      "sections": [
+        [
+          "The thing everyone wants",
+          "Ask almost anyone what they want for their children, and the answer comes quickly: that they be happy. Ask what they want for themselves, and after the talk of careers and homes and health, the same word usually appears at the end. Happiness is the quiet goal behind so many other goals.",
+          "And yet it is strangely hard to pin down. We chase it through achievement and find the glow fades within weeks. We wait for it to arrive when the next problem is solved, and a new problem takes its place. We sometimes feel it most unexpectedly, on an ordinary afternoon, for no reason we can name.",
+          "Six books, written across nine centuries and several cultures, help untangle this puzzle. A Persian theologian, an English philosopher, a Tibetan teacher with an American psychiatrist, a French monk trained as a scientist, and two research psychologists each come at the question from a different door. Read together, they suggest something both humbling and hopeful: happiness is less a prize we win than a skill we practise, and much of the practice happens inside our own minds."
+        ],
+        [
+          "Al-Ghazali: the alchemy within",
+          "Around the start of the twelfth century, after a personal crisis that led him to leave a celebrated teaching post in Baghdad, the scholar Abu Hamid al-Ghazali wrote The Alchemy of Happiness in Persian. The title is a deliberate image. Alchemists hoped to turn base metal into gold; Al-Ghazali believed the real transformation was of the human heart.",
+          "His starting point is self-knowledge. We are, he says, made of more than appetite and anger, which we share with animals. At our centre is a heart capable of understanding and love, and when appetite rules that heart, we live restlessly no matter how much we possess. True happiness, for him, comes from putting the inner household in order, so that reason and devotion lead and the desires serve.",
+          "One need not share his theology to feel the force of this. He is pointing at something every tradition notices: that we often look outward for what can only be found by changing how we live inside. The gold is not out there waiting to be bought. It is made, slowly, from the material we already are.",
+          "He is also practical. He urges readers to watch their own habits honestly, to notice which desires leave them calmer and which leave them hungrier, and to treat the body and its needs with care rather than contempt. Balance, not harsh denial, is the aim. The ruler of the inner household should be wise and steady, not cruel."
+        ],
+        [
+          "Russell: turning outward",
+          "In 1930 Bertrand Russell, a logician better known for difficult mathematics, wrote a warm and practical book called The Conquest of Happiness. He confessed that as a young man he had been deeply unhappy, and that he grew happier largely by thinking less about himself.",
+          "The first half of the book diagnoses common causes of misery: envy, boredom, exhausting worry, fear of what others think, an unhealthy sense of guilt, and treating life as an endless competition. The second half describes what helps: zest for many things, affection given and received, satisfying work, and what he called impersonal interests, the hobbies and curiosities that have nothing to do with our status.",
+          "His central insight is about direction. Self-absorption, he argues, is a closed room. The person who keeps checking their own mood, rank and reputation rarely finds peace there. The person whose attention flows out toward the world, toward people, ideas, gardens, history or the stars, tends to find happiness arriving as a by-product. Russell does not ask us to ignore our troubles, only to stop making ourselves the only subject worth studying.",
+          "He also offers a quieter lesson about effort and acceptance. Some things deserve our full energy; others are beyond our control, and wise resignation toward them is not defeat but freedom. Knowing the difference, Russell suggests, saves a great deal of wasted unhappiness."
+        ],
+        [
+          "The Dalai Lama and Cutler: training the mind",
+          "The Art of Happiness, published in 1998, grew out of long conversations between the Dalai Lama and the American psychiatrist Howard Cutler. Cutler arrived with a clinician's scepticism; the book records his questions and the Dalai Lama's patient, often humorous answers.",
+          "A key claim is that our state of mind shapes our happiness more than our circumstances do. Two people can face the same setback and live it very differently, depending on the habits of thought they bring. From this follows the hopeful part: if the mind can be trained, so can happiness. Just as we exercise the body, we can steadily weaken habits such as hostility and craving and strengthen habits such as patience and compassion.",
+          "Compassion is not presented as a moral duty laid on top of the search for happiness. It is presented as one of its main sources. When we care about others, the Dalai Lama suggests, our own fears shrink, our sense of isolation fades, and we feel more at home in the world."
+        ],
+        [
+          "Ricard: pleasure and deeper well-being",
+          "Matthieu Ricard trained as a molecular biologist in France before becoming a Buddhist monk in the Himalayas. In his book Happiness: A Guide to Developing Life's Most Important Skill, first published in French in 2003, he brings both backgrounds together.",
+          "His most useful distinction is between pleasure and lasting well-being. Pleasure depends on time, place and object; it fades with repetition and can even turn into its opposite, as a favourite meal does when eaten too often. Deeper well-being is a stable way of being that can remain even through difficulty, much as the depths of the ocean stay calm while waves move on the surface.",
+          "Ricard insists that this deeper state is not a fortunate temperament some are born with. It is cultivated, through attention to our thoughts, through letting destructive emotions pass without feeding them, and through altruism. He compares it to learning to read or play an instrument: nobody expects mastery without practice, so why expect it of the mind?"
+        ],
+        [
+          "Gilbert: why we misjudge our own future",
+          "If the contemplatives tell us happiness can be trained, the Harvard psychologist Daniel Gilbert explains why we so often train for the wrong thing. His 2006 book Stumbling on Happiness is lively and funny, and its message is unsettling: we are surprisingly poor at predicting what will make our future selves happy.",
+          "When we imagine a future event, a promotion, a move, a loss, our imagination quietly fills in details and leaves others out. We picture the big moment and forget the ordinary Tuesdays that follow. We assume our present feelings will persist. We underestimate how quickly we adapt, both to good fortune and to hardship, thanks to what Gilbert calls a psychological immune system that helps us find meaning and comfort after events we dreaded.",
+          "His practical suggestion is humble and clever. Instead of relying only on imagination, look at people who are already living the situation you are considering, and pay attention to how they actually feel. Their experience is often a better guide to our future than our own vivid daydreams.",
+          "Gilbert's work also brings a kind of relief. If we adapt to hardship more than we expect, we can face uncertain futures with a little less dread. And if we adapt to luxuries faster than we expect, we can hold our ambitions more lightly, choosing them for their meaning rather than for the lasting thrill we imagine they will bring."
+        ],
+        [
+          "Lyubomirsky: what is within reach",
+          "Sonja Lyubomirsky, a psychologist at the University of California, Riverside, wrote The How of Happiness in 2007 to translate research into everyday practice. She popularised a rough picture of happiness as partly shaped by temperament, partly by circumstances, and partly by what we intentionally do. The exact proportions have since been debated by researchers, but her broader point holds up well: a meaningful share of how we feel depends on our daily habits.",
+          "She describes a range of practices: expressing gratitude, performing acts of kindness, savouring good moments, nurturing relationships, pursuing meaningful goals, and learning to forgive. Her most important advice is about fit. Not every practice suits every person. Someone who finds gratitude journals forced might thrive on kindness, and a person who struggles with savouring might love working toward a goal.",
+          "She also warns against routine. A practice done mechanically the same way every day can lose its power, so variety and sincerity matter. Happiness habits, like any habits, need to stay alive."
+        ],
+        [
+          "Where the six books meet",
+          "These authors disagree on much. Al-Ghazali sees happiness as ultimately rooted in the love of God; Gilbert writes as a secular scientist; the Buddhist voices speak of training the mind toward compassion; Russell is a cheerful sceptic. Yet several themes run through all of them.",
+          "First, happiness depends heavily on the inner life. Circumstances matter, and nobody here dismisses poverty, illness or injustice, but the way we interpret and respond to circumstances shapes our experience profoundly. Second, attention matters. Russell's outward-turning interest, Ricard's watchfulness over thoughts and Al-Ghazali's self-knowledge all ask us to notice where our minds habitually go.",
+          "Third, other people are central. Compassion, affection, kindness and service appear again and again, not as sacrifices made at the cost of happiness, but as among its surest sources. And fourth, happiness is built gradually. Every one of these books describes a practice, not a purchase."
+        ],
+        [
+          "Common misunderstandings and traps",
+          "The first trap is confusing happiness with constant good feeling. Every one of these authors expects sorrow, worry and disappointment to remain part of life. Deeper well-being does not mean the waves stop; it means we are not entirely tossed by them. If you expect permanent cheerfulness, ordinary sadness will feel like failure.",
+          "A second trap is chasing happiness too directly. Russell noticed that people who monitor their mood constantly often grow more anxious. Happiness tends to arrive sideways, while we are absorbed in work, love, or curiosity. A third trap is assuming the next achievement will finally deliver it. Gilbert shows how quickly we adapt, so a life built only on the next milestone becomes a treadmill.",
+          "A fourth trap is turning happiness into a duty, blaming ourselves or others for not being happier. These books offer invitations, not verdicts. Some seasons of life are genuinely hard, and persistent low mood deserves care and support from trusted people or professionals, not a lecture about positive thinking. Finally, beware of treating happiness as a private project. Nearly every author here suggests that the self-centred search for happiness tends to defeat itself."
+        ],
+        [
+          "A seven-day practice",
+          "Here is a gentle week drawn from these books. Take one step each day, and notice what fits you.",
+          "Day one, with Al-Ghazali: spend ten quiet minutes asking what is really ruling your heart lately, and what you would like to lead instead. Day two, with Russell: give an hour to an interest that has nothing to do with your status, a walk, a book on an unfamiliar subject, a craft or a garden. Day three, with the Dalai Lama: when irritation arises, pause and imagine what the other person might be struggling with.",
+          "Day four, with Ricard: notice one pleasure that fades as you repeat it, and one moment of quiet contentment that asks for nothing. Day five, with Gilbert: think of a decision you are weighing, and talk to someone who has already lived with that choice. Day six, with Lyubomirsky: try one practice, gratitude, kindness or savouring, done freshly and sincerely rather than as a chore.",
+          "Day seven, simply reflect. Which day left you feeling most alive and most connected? Keep that one. Happiness, these six books agree, is not a destination we suddenly reach but a way of travelling we slowly learn, one ordinary day at a time."
+        ]
+      ]
+    }
+  ]
+}
