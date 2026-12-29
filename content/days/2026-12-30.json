@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-30",
+  "cards": [
+    {
+      "title": "The Narrow Road to the Deep North",
+      "author": "Matsuo Bashō",
+      "origin": "Japan",
+      "era": "1702",
+      "cat": "mind",
+      "learnings": [
+        "Setting out on a journey with few possessions can loosen the grip of old worries and open you to the present.",
+        "Places carry the memory of everyone who passed before you; walking slowly lets you feel that quiet company.",
+        "Everything is passing, and seeing this clearly makes ordinary moments feel more precious, not more sad."
+      ],
+      "try": "Take a short walk today without your phone, and notice three small things you have never paid attention to before."
+    },
+    {
+      "title": "Thinking in Systems: A Primer",
+      "author": "Donella H. Meadows",
+      "origin": "USA",
+      "era": "2008",
+      "cat": "learn",
+      "learnings": [
+        "Most stubborn problems come from how the parts are connected, not from one villain you can simply blame.",
+        "Small changes at the right point in a system can matter far more than huge effort in the wrong place.",
+        "Delays between action and result fool us into overreacting; patience is often a form of intelligence."
+      ],
+      "try": "Pick one recurring frustration in your week and sketch the loop that keeps it going, including your own part in it."
+    },
+    {
+      "title": "The Beautyful Ones Are Not Yet Born",
+      "author": "Ayi Kwei Armah",
+      "origin": "Ghana",
+      "era": "1968",
+      "cat": "dev",
+      "learnings": [
+        "Staying honest when everyone around you bends the rules can feel lonely, yet it keeps something essential alive.",
+        "Corruption rarely arrives as one big choice; it grows from countless small compromises that everyone calls normal.",
+        "Changing leaders without changing habits of the heart often leaves the same old problems wearing new clothes."
+      ],
+      "try": "Notice one small shortcut you usually take that you would not want others to see, and choose the straight path today."
+    }
+  ],
+  "reads": [
+    {
+      "id": "communication-2026-12-30",
+      "cat": "dev",
+      "scene": "dev",
+      "title": "The bridge between two worlds",
+      "sub": "Communication through Buber, Rosenberg, Stone, Patton and Heen, Tannen, Thich Nhat Hanh and Duhigg",
+      "books": [
+        "I and Thou — Martin Buber",
+        "Nonviolent Communication: A Language of Life — Marshall B. Rosenberg",
+        "Difficult Conversations: How to Discuss What Matters Most — Douglas Stone, Bruce Patton & Sheila Heen",
+        "You Just Don't Understand: Women and Men in Conversation — Deborah Tannen",
+        "The Art of Communicating — Thich Nhat Hanh",
+        "Supercommunicators: How to Unlock the Secret Language of Connection — Charles Duhigg"
+      ],
+      "sections": [
+        [
+          "Why talking is harder than it looks",
+          "Most of us talk all day. We give instructions, make plans, share news, complain, joke and apologise. Because it is so constant, we assume we are good at it. Yet when we look back on the moments that hurt most in our lives, a surprising number of them were failures of communication: the argument that spiralled out of nothing, the thing we never said, the thing we said in the worst possible way, the person who nodded along and did not hear us at all.",
+          "Communication is not just the transfer of information from one head to another. It is the place where two inner worlds meet. Every sentence carries facts, but it also carries feelings, hopes, fears and a quiet question underneath: do you see me? When that hidden question goes unanswered, even a perfectly accurate conversation can leave both people feeling alone.",
+          "This read gathers six books that approach this ordinary miracle from different directions: a philosopher, a psychologist who spent his life in conflict zones, a team of negotiation researchers, a linguist, a Zen teacher and a journalist who studied the science of connection. Together they suggest that good communication is less a technique than a way of being present with another person, and that it can be learned."
+        ],
+        [
+          "Martin Buber and the two ways of meeting",
+          "Martin Buber published I and Thou in 1923, a short and poetic book of philosophy that has influenced theologians, therapists and teachers for a century. Buber noticed that there are two basic attitudes we can take toward anything we encounter. In one, which he called I–It, we relate to the other as an object: something to be used, measured, explained or managed. In the other, I–Thou, we meet the other as a whole presence, fully and without an agenda.",
+          "Buber did not think I–It was bad. We need it to cook dinner, run a business or fix a machine. The trouble begins when it becomes the only way we relate, including to people. We start treating the colleague as a function, the spouse as a schedule, the child as a project. Conversations become transactions, and something in both people quietly withers.",
+          "The I–Thou moment cannot be forced or held onto. It happens when we turn toward someone with our whole attention and let them be more than our ideas about them. Buber's insight is a good foundation for everything that follows: before any technique of speaking or listening, there is a choice about how we stand toward the person in front of us. Are they a problem to solve, or a person to meet?"
+        ],
+        [
+          "Marshall Rosenberg and the language beneath the words",
+          "Marshall B. Rosenberg, an American psychologist who studied with Carl Rogers, spent decades mediating conflicts in schools, prisons, families and war zones. In Nonviolent Communication: A Language of Life, first published in 1999, he described a simple process he believed could turn conflict into connection.",
+          "The process has four parts. First, describe what you actually observed, without mixing in judgement. Saying that someone arrived forty minutes after the time you agreed is an observation; calling them careless is an evaluation, and it invites defence. Second, name your feeling, honestly and without disguising blame as emotion. Third, connect that feeling to a need of your own, such as rest, respect, safety or reliability. Fourth, make a clear, doable request, rather than a vague demand.",
+          "Rosenberg's deeper point is that behind every harsh word is an unmet need. When someone criticises us, we can hear it as an attack, or we can listen for the need underneath their words. This does not mean agreeing with everything. It means refusing to let the surface of language hide the human being who is speaking. Many readers find that simply asking, in the middle of a tense moment, what does this person need right now, softens their own reaction before they say a word."
+        ],
+        [
+          "Difficult Conversations and the three layers of every argument",
+          "In 1999, Douglas Stone, Bruce Patton and Sheila Heen of the Harvard Negotiation Project published Difficult Conversations: How to Discuss What Matters Most. They had studied hundreds of hard conversations and found a hidden structure in them. Every difficult conversation, they argued, is really three conversations at once.",
+          "The first is about what happened: who said what, who is right, who is to blame. The second is about feelings, which are often present but unspoken, leaking out through tone and timing. The third is about identity: what this situation says about who I am. Am I competent? Am I a good person? Am I worthy of love? When a conversation touches our identity, it can feel as though the ground is shifting, and we fight harder than the topic seems to deserve.",
+          "The authors offer several shifts. Move from arguing about the truth to exploring each person's story, since both usually have reasons for seeing things as they do. Separate intentions from impact: you can have hurt someone without meaning to, and they can have meant no harm even though you were hurt. Replace blame, which looks backward and asks who should be punished, with contribution, which asks how each of us helped create this situation so we can change it. These shifts do not remove disagreement, but they turn a battle into a shared investigation."
+        ],
+        [
+          "Deborah Tannen and the many styles of talk",
+          "Linguist Deborah Tannen's You Just Don't Understand: Women and Men in Conversation, published in 1990, became a surprise bestseller because it described something people recognised from their own kitchens and offices. Tannen argued that people often grow up in different conversational cultures, with different expectations about what talk is for.",
+          "In her account, some speakers lean toward what she called report talk, using conversation to share information, solve problems and establish standing. Others lean toward rapport talk, using conversation to build closeness, share experience and show that they understand. When one person describes a worry and the other immediately offers a solution, the first may feel dismissed, while the second believes they were being helpful. Neither is wrong; they are playing different games with the same words.",
+          "Tannen's work has been debated, and many readers rightly point out that style varies enormously by person, family, region and culture, not just by gender. Yet her central idea travels well. Every message has a surface meaning and a metamessage about the relationship. A great deal of conflict comes not from what was said but from what we heard it saying about us. When we realise another person's style simply differs from ours, we can stop taking it as an insult and start translating."
+        ],
+        [
+          "Thich Nhat Hanh and speaking from a calm heart",
+          "The Vietnamese Zen teacher Thich Nhat Hanh wrote The Art of Communicating in 2013, late in a life spent teaching mindfulness and reconciliation. His approach begins somewhere unexpected: with communicating with ourselves. If we do not know what is happening in our own body and mind, he suggests, we will pour confusion and irritation into every exchange without noticing.",
+          "He describes two practices at the heart of good communication. The first is deep listening, which means listening with one purpose only: to help the other person suffer less by being heard. While listening this way, we do not interrupt to correct their facts, even if they are mistaken. There will be time later for gentle clarification. The second is loving speech, which means speaking truthfully but in a way that can actually be received, without harshness, exaggeration or manipulation.",
+          "Thich Nhat Hanh also offers a humble piece of advice: if we are too angry to speak well, we can say so and return to the conversation later, after calming ourselves. Waiting is not avoidance when it is done with the clear intention of coming back. His view gives communication a spiritual depth. Every word we speak, he suggests, is a kind of seed planted in another person, and also in ourselves."
+        ],
+        [
+          "Charles Duhigg and the matching principle",
+          "Journalist Charles Duhigg's Supercommunicators: How to Unlock the Secret Language of Connection, published in 2024, draws on recent research and vivid stories to ask why some people seem to connect with almost anyone. His answer is that they notice what kind of conversation is happening and match it.",
+          "Duhigg describes three broad kinds of conversation. Practical conversations are about decisions and plans. Emotional conversations are about how we feel. Social conversations are about identity, belonging and how we relate to the groups we are part of. Much frustration, he argues, comes from mismatches: one person is trying to make a plan while the other needs to be understood, so neither feels satisfied. Simply asking what kind of conversation this is can reset the whole exchange.",
+          "One of his most practical ideas is to prove you are listening. After someone speaks, you summarise what you heard in your own words, ask whether you got it right, and keep going until they feel understood. It sounds slow, yet in tense situations it can be the fastest path to trust. Duhigg's work echoes the older books: connection depends less on eloquence than on attention, curiosity and the willingness to adjust."
+        ],
+        [
+          "Common traps on the way",
+          "It is easy to turn communication wisdom into a new set of weapons. Someone learns the language of feelings and needs, then uses it to win arguments, correcting other people's wording instead of hearing them. Techniques used without genuine care tend to feel scripted and can make people more guarded, not less. Each of these authors insisted that the inner attitude matters more than the formula.",
+          "A second trap is confusing kindness with avoidance. Gentle speech does not mean never saying hard things. Stone, Patton and Heen, Rosenberg and Thich Nhat Hanh all describe ways of speaking honestly about real problems. Swallowing every difficult truth may keep the peace for a week, but it tends to build quiet resentment that eventually comes out in worse ways.",
+          "A third trap is believing that understanding someone means agreeing with them. You can fully grasp another person's view, even feel the needs and fears behind it, and still disagree. In fact, people are often more open to hearing a different view after they feel genuinely heard. A final trap is trying to fix every conversation in the moment. Sometimes the wisest step is to pause, take a breath, and come back when both people are calmer. Communication is a long relationship, not a single test."
+        ],
+        [
+          "A seven-day practice",
+          "Day one: In one conversation, listen without planning your reply. When you notice yourself rehearsing, return your attention to the speaker's face and voice. Day two: Practise separating observation from judgement. Each time you feel annoyed, silently describe only what actually happened, as a camera would record it.",
+          "Day three: Before a conversation that matters, ask yourself what you need from it, and what the other person might need. Day four: When someone shares a worry, resist offering a solution for the first few minutes. Ask a question instead, such as what feels hardest about it. Day five: Try the loop for understanding. Summarise what someone said in your own words and ask whether you understood correctly.",
+          "Day six: Notice the three layers in one disagreement: what happened, what each of you feels, and what it might mean for each person's sense of who they are. Day seven: Think of one conversation you have been avoiding. Write down your observation, your feeling, your need and a clear request. You do not have to have the conversation today, but you will know what you want to say when the time is right."
+        ],
+        [
+          "Questions to carry",
+          "Who in my life do I mostly treat as a role or a function, and what would change if I met them more fully? When I feel criticised, can I hear the need hiding underneath the criticism? In my most recent argument, what was the identity conversation running beneath the surface, for me and for the other person?",
+          "Communication will never be perfect, because people are not perfect and words are clumsy tools for describing an inner life. But these six books suggest that small changes in attention can transform our relationships. Every conversation is a chance to be a little more present, a little more curious and a little kinder. Over a lifetime, those small chances add up to the difference between living beside people and truly living with them."
+        ]
+      ]
+    }
+  ]
+}
