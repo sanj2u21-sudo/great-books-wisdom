@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-31",
+  "cards": [
+    {
+      "title": "Gitanjali",
+      "author": "Rabindranath Tagore",
+      "origin": "India",
+      "era": "1910",
+      "cat": "mind",
+      "learnings": [
+        "The sacred is not hidden far away in temples; it waits in honest work, open fields and ordinary days.",
+        "Letting go of pride and ornament makes room for a simpler, truer kind of closeness with life.",
+        "Even waiting and longing can become a form of devotion when you hold them with an open heart."
+      ],
+      "try": "Do one routine task today, like washing a cup or watering a plant, slowly and with full attention, as if it were an offering."
+    },
+    {
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "origin": "England",
+      "era": "1847",
+      "cat": "dev",
+      "learnings": [
+        "Self-respect means refusing a life that asks you to betray your conscience, however tempting or comfortable it looks.",
+        "A person with little money or status still has an inner life that deserves to be taken seriously.",
+        "Love grows healthiest between equals, where each person can stand on their own feet and still choose the other."
+      ],
+      "try": "Write down one boundary you have been afraid to state, and practise saying it calmly in one clear sentence."
+    },
+    {
+      "title": "Essentialism: The Disciplined Pursuit of Less",
+      "author": "Greg McKeown",
+      "origin": "UK/USA",
+      "era": "2014",
+      "cat": "work",
+      "learnings": [
+        "Trying to do everything usually means doing nothing well; choosing less lets you give your best to what matters.",
+        "If you do not set your own priorities, someone else's urgent requests will quietly set them for you.",
+        "A gracious no protects the yes that really counts, and most people respect it more than you expect."
+      ],
+      "try": "List your commitments for next week, circle the one that matters most, and politely decline or postpone one that does not."
+    }
+  ],
+  "reads": [
+    {
+      "id": "simplicity-2026-12-31",
+      "cat": "work",
+      "scene": "work",
+      "title": "The weight of enough",
+      "sub": "Simplicity and money through Epicurus, Kumarappa, Fromm, Elgin, Robin and Dominguez, Twist and Housel",
+      "books": [
+        "Letter to Menoeceus — Epicurus",
+        "Economy of Permanence — J. C. Kumarappa",
+        "To Have or to Be? — Erich Fromm",
+        "Voluntary Simplicity — Duane Elgin",
+        "Your Money or Your Life — Vicki Robin & Joe Dominguez",
+        "The Soul of Money — Lynne Twist",
+        "The Psychology of Money — Morgan Housel"
+      ],
+      "sections": [
+        [
+          "Why enough is the hardest number",
+          "On the last day of a year, many of us take a quiet inventory. We count what we earned and spent, what we bought and what we wished we had bought, and we make promises about the year ahead. Often those promises are about more: more income, more savings, more things, more experiences. Rarely do we ask the gentler and more difficult question of what would be enough.",
+          "Enough is a strange number because it is not written anywhere. Prices are printed on labels and salaries on payslips, but enough lives only inside a person. It depends on what we value, what we fear and whom we compare ourselves with. Without a clear sense of it, every gain becomes a new starting line, and contentment keeps moving just out of reach.",
+          "This read gathers seven thinkers from different centuries and cultures who explored the link between simplicity, money and a good life. None of them asks you to live in a cave or to despise comfort. Together they suggest that money is a tool for living, not the measure of it, and that a simpler life is often a richer one. This is not financial advice; it is an invitation to look at your relationship with money with fresh, kind eyes."
+        ],
+        [
+          "Epicurus and the garden of simple pleasures",
+          "Epicurus, the Greek philosopher who taught in a garden outside Athens more than two thousand years ago, is often misunderstood as a champion of luxury. His surviving Letter to Menoeceus tells a very different story. For him, pleasure meant above all the absence of pain in the body and of turmoil in the mind, and he believed this kind of calm was surprisingly cheap.",
+          "He sorted desires into three groups. Some are natural and necessary, like food, shelter, friendship and peace of mind. Some are natural but not necessary, like fine dishes and elaborate comforts. And some are neither natural nor necessary, like the hunger for fame, power or endless wealth. The first group is easy to satisfy. The last group can never be satisfied at all, because it has no natural limit.",
+          "Epicurus noticed that a person used to plain bread and water enjoys an occasional feast far more than someone who feasts every day. Simplicity, in his view, did not shrink pleasure; it sharpened it. It also made a person less afraid of losing their fortune, because they already knew how little they truly needed. That freedom from fear was, for him, the real treasure."
+        ],
+        [
+          "J. C. Kumarappa and the economy of permanence",
+          "Joseph Cornelius Kumarappa, an Indian economist who worked closely with Gandhi, wrote Economy of Permanence in the 1940s, partly during a period in prison. He looked at the modern economy and saw something unstable at its heart. It drew heavily on resources that could not be replaced, such as coal and minerals, and it encouraged people to treat the earth as a store to be emptied rather than a living system to be tended.",
+          "Kumarappa contrasted an economy of transience, which lives off stored-up capital until it runs out, with an economy of permanence, which works with the cycles of nature the way a forest does. In a forest, nothing is wasted and every part supports the others. He believed human communities could live this way too, through local production, mutual care and work that respects both the worker and the land.",
+          "For an individual, his ideas raise searching questions. Does the way I earn and spend depend on harm that I cannot see? Do my purchases support work that dignifies people? Kumarappa did not ask everyone to spin their own cloth, but he did ask us to see that our money is never only private. Each rupee or dollar carries a story of how things were made, and simplicity can be a way of choosing better stories."
+        ],
+        [
+          "Erich Fromm and the two modes of living",
+          "In To Have or to Be?, published in 1976, the German-American psychoanalyst Erich Fromm described two basic orientations a person can take towards life. In the having mode, we relate to the world as owners. We want to possess things, knowledge, people and even experiences, and our sense of identity depends on what we hold. In the being mode, we relate to the world as participants. We are present, active and engaged, and our identity comes from how we live rather than what we own.",
+          "Fromm pointed out that the having mode carries a hidden anxiety. If I am what I have, then I am always in danger, because what I have can be lost, stolen or surpassed. This makes us defensive, competitive and restless. The being mode is not free of difficulty, but it rests on something that cannot be taken away so easily: the capacity to love, to think, to create and to share.",
+          "He used a lovely example about learning. A student in the having mode copies down lecture notes to store them, while a student in the being mode listens, reflects and is changed by what they hear. The same is true of money. We can treat it as something to pile up for its own sake, or as a means to live more fully. The difference lies less in the amount than in the attitude."
+        ],
+        [
+          "Duane Elgin and outward simplicity, inward richness",
+          "Duane Elgin's Voluntary Simplicity, first published in 1981, helped popularise a phrase that many people still use. Elgin was careful to explain that voluntary simplicity is not the same as poverty. Poverty is imposed and painful; simplicity is chosen. It is not about giving up beauty or comfort, but about removing the clutter that distracts us from what we care about most.",
+          "Elgin described a way of living that is outwardly simple and inwardly rich. Outwardly, this might mean owning fewer things, consuming more thoughtfully and making room in the calendar. Inwardly, it means more attention, more connection with others and more time for the activities that feel genuinely alive. He saw simplicity as a kind of balance, a middle path between grasping and neglect.",
+          "Importantly, Elgin did not offer one rulebook. He noticed that simplicity looks different for a student in a city flat, a farmer, a parent of young children or a retired teacher. What unites them is the conscious question behind each choice: does this help me live the life I actually want? When we ask that question honestly, many purchases and obligations fall away on their own."
+        ],
+        [
+          "Your Money or Your Life and money as life energy",
+          "Vicki Robin and Joe Dominguez wrote Your Money or Your Life, published in 1992, after years of helping people rethink their finances. Their central idea is simple and striking. Money is something we trade our life energy for. Each hour spent at work is an hour of our limited time on earth, so every purchase is really paid for in hours of life.",
+          "To make this visible, they invited readers to work out their real hourly wage, taking into account not just salary but the time and money spent commuting, recovering from work and keeping up appearances that the job requires. Many people discover that their true rate is far lower than they assumed. Seen in this light, a new gadget or an impulse purchase is no longer just a number; it is a portion of one's days.",
+          "The book also describes a curve of fulfilment. At first, spending on necessities brings a great deal of satisfaction. Then comforts add a little more. But beyond a certain point, extra spending adds clutter, worry and maintenance rather than joy. The peak of that curve is what the authors call enough. Their approach is less about strict budgeting than about honest awareness, and the steady question of whether each expense is in line with one's values."
+        ],
+        [
+          "Lynne Twist and the myth of scarcity",
+          "Lynne Twist spent decades as a fundraiser for efforts to end world hunger, which gave her an unusual view of money. She sat with the very wealthy and with families in great poverty, and in The Soul of Money, published in 2003, she reflected on what she learned. One of her strongest observations was that scarcity is not only a material condition but also a mindset that affects rich and poor alike.",
+          "Twist described three toxic beliefs that keep this mindset alive. The first is that there is not enough to go around. The second is that more is always better. The third is that this is simply how things are and nothing can change. These beliefs, she argued, make people anxious and competitive even when they are comfortable, and they push us to measure our worth by what we accumulate.",
+          "Her alternative is sufficiency. Sufficiency is not a fixed amount but a recognition that we already have resources, inside and around us, that are enough to begin. She liked to compare money to water. When it flows towards nourishing purposes, it helps life grow. When it is hoarded or rushed carelessly, it stagnates or floods. Asking where our money flows, and whether that flow expresses our deepest commitments, turns an ordinary transaction into a quiet act of meaning."
+        ],
+        [
+          "Morgan Housel and the moving goalpost",
+          "Morgan Housel's The Psychology of Money, published in 2020, brings these ancient and modern insights into the language of everyday finance. Housel argues that how we behave with money matters far more than how much technical knowledge we have. Our choices are shaped by personal history, emotion and comparison, which is why intelligent people can still make painful money decisions.",
+          "One of his most memorable themes is the danger of the moving goalpost. Each time we reach a target, our expectations rise to match it, and the satisfaction fades quickly. Housel suggests that the hardest financial skill is getting the goalpost to stop moving. Without a sense of enough, comparison with people who have more will always make us feel behind, however much we have.",
+          "Housel also points out that the highest value money can offer is control over our own time. The ability to choose what to do, when to do it and with whom, is a deep source of wellbeing. Ironically, much visible spending reduces that freedom, because it ties us to obligations. Wealth, in his telling, is often what you do not see: the purchases not made, the calm that comes from having some room to breathe."
+        ],
+        [
+          "Common traps on the way",
+          "The first trap is turning simplicity into another competition. It is easy to admire tidy homes on social media and to start measuring ourselves by how little we own, just as we once measured ourselves by how much. Elgin and Fromm would both remind us that the point is not an image but a way of being. Simplicity that leaves us anxious and judgemental has missed its own purpose.",
+          "The second trap is confusing simplicity with neglect or harshness. Epicurus enjoyed his friends and his garden, and he never praised suffering for its own sake. Refusing every comfort, or making the people around us carry the cost of our ideals, is not wisdom. A simple life should feel lighter and kinder, not grim.",
+          "The third trap is believing that money does not matter at all. Kumarappa, Twist and Housel all take money seriously, because it shapes real lives and real communities. Pretending otherwise can leave people unprepared or dependent on others. The wiser position is to respect money as a powerful tool while refusing to let it become the master.",
+          "A fourth trap is waiting for the perfect moment. People often say they will simplify after the next promotion, the next move or the next big purchase. Yet enough is not a destination reached later; it is a perspective that can begin today, with whatever we have."
+        ],
+        [
+          "A seven-day practice for the new year",
+          "Day one: write down, without judgement, what enough would look like for you in a few areas of life, such as home, work, possessions and time. Notice which areas feel clear and which feel vague. Day two: sort a handful of your current desires into Epicurus's three groups, and observe which ones bring calm and which bring restlessness.",
+          "Day three: look at one purchase you made recently and estimate how many hours of your working life it represented, in the spirit of Robin and Dominguez. Do not scold yourself; simply let the picture become clearer. Day four: notice one moment when you slip into the having mode, perhaps wanting to own an experience rather than enjoy it, and gently return to being present.",
+          "Day five: think about where one regular expense flows, in Kumarappa's and Twist's sense. Who made the thing, and does it support the kind of world you hope for? Day six: remove or pass on a few items you no longer use, and pay attention to how the space feels afterwards. Day seven: spend an hour doing something that costs nothing and makes you feel alive, such as a walk, a long conversation or reading under a tree.",
+          "As you step into the new year, carry a few questions with you. What do I already have that I have stopped noticing? Which of my wants truly belong to me, and which were borrowed from others? What would I do with more time if I needed a little less? Simplicity is not a single decision but a series of small, kind choices. Each one brings you a step closer to a life that feels like enough, and often, to your surprise, like plenty."
+        ]
+      ]
+    }
+  ]
+}
