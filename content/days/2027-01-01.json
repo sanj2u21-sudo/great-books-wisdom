@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-01",
+  "cards": [
+    {
+      "title": "Hind Swaraj",
+      "author": "Mahatma Gandhi",
+      "origin": "India",
+      "era": "1909",
+      "cat": "arts",
+      "learnings": [
+        "Real freedom begins when people learn to govern their own desires, not only when they change their rulers.",
+        "Comfort and speed are not the same as civilisation; a good society is measured by the character it builds.",
+        "The means you choose shape the ends you reach, so a just goal needs honest and gentle methods."
+      ],
+      "try": "Pick one small daily convenience you depend on and go without it today, noticing what you learn about your own self-rule."
+    },
+    {
+      "title": "The Second Sex",
+      "author": "Simone de Beauvoir",
+      "origin": "France",
+      "era": "1949",
+      "cat": "dev",
+      "learnings": [
+        "Much of what we call natural in men and women is shaped by custom, upbringing and expectation.",
+        "Freedom grows when a person stops living as an object of others' plans and starts choosing their own projects.",
+        "Relationships flourish when both people are free and whole, rather than one living through the other."
+      ],
+      "try": "Notice one assumption you hold about what a man or woman should do, and ask where you first learned it."
+    },
+    {
+      "title": "How to Read a Book",
+      "author": "Mortimer J. Adler",
+      "origin": "USA",
+      "era": "1940",
+      "cat": "learn",
+      "learnings": [
+        "Reading well is active work: question the book, find its main argument and judge it only after you understand it.",
+        "Skimming first to grasp a book's shape makes the careful second reading far richer and faster.",
+        "The books that stretch you slightly beyond your level are the ones that actually make you grow."
+      ],
+      "try": "Before reading a chapter today, scan its headings for two minutes, then write one question you want it to answer."
+    }
+  ],
+  "reads": [
+    {
+      "id": "identity-2027-01-01",
+      "cat": "dev",
+      "scene": "dev",
+      "title": "More than one name",
+      "sub": "Identity through Ramana Maharshi, Erikson, Maalouf, Sen, Appiah and Ibarra",
+      "books": [
+        "Who Am I? — Ramana Maharshi",
+        "Identity: Youth and Crisis — Erik H. Erikson",
+        "In the Name of Identity — Amin Maalouf",
+        "Identity and Violence: The Illusion of Destiny — Amartya Sen",
+        "The Lies That Bind: Rethinking Identity — Kwame Anthony Appiah",
+        "Working Identity — Herminia Ibarra"
+      ],
+      "sections": [
+        [
+          "The question underneath every new year",
+          "On the first morning of a new year, many of us make promises about who we will be: fitter, calmer, kinder, braver. Behind each resolution sits an older and stranger question. Who exactly is making the promise? Who is the person we hope to change, and who is the one doing the changing?",
+          "Identity sounds like a word for forms and passports, but it is really a word for the story we live inside. It shapes what we feel is possible, whom we feel close to and whom we fear. When it is held loosely and wisely, it gives us roots and direction. When it hardens, it can make us small, anxious and even cruel.",
+          "This read walks with six very different guides. A silent sage from South India asks who is doing the asking. A psychologist maps how identity forms across a lifetime. A Lebanese-French novelist, an Indian economist and a British-Ghanaian philosopher warn us about shrinking people down to a single label. And a management scholar shows how we actually become someone new, not by thinking, but by doing. Together they offer a gentler, more spacious way to answer the question of who we are."
+        ],
+        [
+          "Ramana Maharshi and the oldest question",
+          "In the early 1900s, a young seeker named Sivaprakasam Pillai visited a quiet sage living on the hill of Arunachala in Tamil Nadu. Ramana Maharshi spoke very little in those years, and many of his answers were written in the sand or on slate. They were later gathered into a small booklet called Who Am I?, still one of the most read texts on self-enquiry in India and beyond.",
+          "Ramana's teaching is disarmingly simple. We usually identify with the body, with our thoughts, our roles and our memories. Yet all of these come and go, and we remain aware of them. He suggests that instead of chasing each thought, we turn attention back toward the sense of I itself. When a thought arises, we can gently ask to whom it is arising, and then ask who that I is.",
+          "The aim is not to win an argument or reach a clever definition. It is to notice that beneath every label there is a quiet awareness that is not hurt by praise or blame. For Ramana, this is our deepest identity, and resting in it brings a peace that roles and achievements cannot give.",
+          "You do not need to accept every part of his philosophy to benefit from his method. Even a few moments of asking who is feeling this worry can loosen the grip of a hurt or a fear. It reminds us that we are larger than whatever we happen to be thinking right now."
+        ],
+        [
+          "Erik Erikson and the work of becoming",
+          "If Ramana looks beneath our roles, the German-American psychoanalyst Erik Erikson looked closely at how those roles are built. He coined the phrase identity crisis, and in Identity: Youth and Crisis, published in 1968, he explored how young people try to forge a sense of who they are from the pieces their families, cultures and times hand them.",
+          "Erikson described life as a series of stages, each with its own central tension. In adolescence, the tension is between a growing sense of identity and a confusing spread of possible roles. A healthy identity, in his view, is a felt sense of being the same person across time and settings, a self that others also recognise and confirm.",
+          "One of his most humane ideas is the moratorium: a period when a young person is allowed to try on different beliefs, friendships and paths before committing. Many cultures provide this in some form, through study, travel or apprenticeship. Without it, people may take on an identity too early, simply borrowing one, or they may drift without ever settling.",
+          "Erikson also insisted that identity work does not end at twenty. Later stages ask whether we can love deeply, care for the next generation and look back on life with integrity. Each season invites us to revise the story, which is a hopeful thought for anyone who feels they got stuck."
+        ],
+        [
+          "Amin Maalouf and the many threads",
+          "Amin Maalouf grew up in Lebanon as an Arab Christian and later made his life in France, writing in French. He was often asked whether he felt more Lebanese or more French. In his essay In the Name of Identity, first published in 1998, he answers that the question itself is the problem. He is both, fully, and the combination is what makes him himself.",
+          "Maalouf argues that every person's identity is made of many allegiances: language, faith, nationality, region, profession, family history, the music they love, the causes they care about. Each of these we share with many others, but the exact combination belongs to us alone. In that sense, every human being is unique and every human being is related to countless others.",
+          "Danger begins, he warns, when one of these threads is pulled out and treated as the whole. When people feel that a single affiliation is under attack, they tend to rally around it and forget everything else they are. Neighbours become strangers, and strangers become enemies. He called such reductive identities murderous, because history shows how easily they turn violent.",
+          "Maalouf also makes a striking observation: we often have more in common with our contemporaries across the world than with our own ancestors. The clothes we wear, the tools we use and the worries we share link us horizontally across borders. Remembering this horizontal inheritance can soften the sharp edges of the vertical one."
+        ],
+        [
+          "Amartya Sen and the freedom to choose",
+          "The Indian economist and Nobel laureate Amartya Sen came to similar conclusions from a different road. In Identity and Violence, published in 2006, he recalls a painful childhood memory from the communal riots of the 1940s in Dhaka, when he saw a poor Muslim labourer, who had come into a Hindu area looking for work, fatally attacked. The man had been seen only as a member of a group, and nothing else about him counted.",
+          "Sen calls this way of seeing the solitarist approach: the belief that each person belongs, above all, to one overriding group. It shrinks people, he says, and it also hides the fact that we have a choice. The same woman may be a mother, a doctor, a vegetarian, a cricket fan, a citizen of one country and a lover of another country's poetry.",
+          "Which of these matters most in a given moment is something we can reason about. Sen does not claim that we can invent ourselves from nothing. Our circumstances limit us. But within those limits, we can weigh our loyalties and decide which to place first. That responsibility, he believes, is where much of our freedom lies.",
+          "His point is not only political. In families and workplaces, too, we can catch ourselves reducing someone to one label: the difficult colleague, the rebellious child, the outsider. Seeing the other identities they carry can turn conflict into understanding."
+        ],
+        [
+          "Kwame Anthony Appiah and the labels we wear",
+          "The philosopher Kwame Anthony Appiah, raised in Ghana and England and later teaching in the United States, explores the same territory in The Lies That Bind, published in 2018 and growing out of his BBC Reith Lectures. He looks in turn at creed, country, colour, class and culture, the great identities that sort human beings into groups.",
+          "Appiah does not tell us to abandon these identities. They give people community, meaning and a sense of home. What he questions is a hidden assumption behind them: the idea that each group shares some deep inner essence that explains how its members think and act. Again and again, he shows that the reality is messier, more mixed and more changeable than the label suggests.",
+          "Religions change over centuries, nations are formed and reformed, cultures borrow from one another constantly. An identity is less like a fixed object we discover and more like a living practice we take part in and help to shape. Recognising this does not weaken our belonging. It frees us to belong thoughtfully, keeping what is good and questioning what is not.",
+          "His gentle invitation is to hold our identities with both affection and honesty, enjoying what they give us without letting them become a cage, for ourselves or for anyone else."
+        ],
+        [
+          "Herminia Ibarra and becoming by doing",
+          "The final guide brings these ideas down to the everyday question of work. Herminia Ibarra, a Cuban-born organisational scholar, studied many professionals who changed careers in midlife. In Working Identity, published in 2003, she reported something surprising. Most successful changes did not come from long introspection followed by a perfect plan.",
+          "Instead, people discovered who they were becoming by acting. They tried small experiments: a side project, a course, a volunteer role, a conversation with someone in a new field. They built fresh relationships with people who saw them in a new light. And slowly they made sense of the change, crafting a story that linked who they had been to who they were becoming.",
+          "Ibarra describes us as having many possible selves, some hoped for and some feared. We cannot know in advance which will fit. We learn by testing, then adjusting. In her phrase, we must act our way into a new way of thinking rather than wait to think our way into a new way of acting.",
+          "This is reassuring for anyone who feels stuck, waiting for clarity before taking a step. Clarity often arrives only after the step."
+        ],
+        [
+          "Weaving the threads together",
+          "These six books may seem to pull in different directions. Ramana points to a self beyond all labels. Erikson, Maalouf, Sen and Appiah examine the many labels we live through. Ibarra shows how those labels change in practice. Yet they share a common wisdom.",
+          "First, we are always more than any single description. Whether we look inward to awareness or outward to our many allegiances, no one word can capture a human being. Second, identity is not simply given; it is partly chosen and partly made, over time, in relationship with others. Third, holding identity lightly is not the same as having none. It means having roots that let us grow rather than walls that keep others out.",
+          "There is also a quiet moral thread. How we understand ourselves shapes how we treat others. If I see myself as many-sided, I am more likely to see you that way too."
+        ],
+        [
+          "Common traps along the way",
+          "The first trap is the single story. When life is hard, it is tempting to grip one identity tightly, whether a nation, a religion, a profession or a wound, and let it explain everything. It can feel strong, but it narrows our sympathy and our choices.",
+          "The second trap is the opposite: believing we can be anyone at all, with no roots or limits. This can leave us restless and shallow. Sen and Appiah both remind us that choice happens within real circumstances and real communities.",
+          "The third trap is waiting for a perfect inner certainty before changing. Ibarra's research suggests that certainty is usually the reward of experiments, not their precondition.",
+          "A fourth trap is confusing self-enquiry with self-absorption. Ramana's question is not an invitation to endless analysis of our moods. It is a way of becoming quieter, less defended and more available to life.",
+          "Finally, there is the trap of judging others by a label while asking to be seen in full ourselves. The fairness we want for our own complexity is the same fairness we owe to everyone else."
+        ],
+        [
+          "A seven-day practice for the new year",
+          "Day one: Sit quietly for five minutes. When a thought or worry appears, ask gently who is aware of it. Do not chase an answer; simply rest in the noticing.",
+          "Day two: Write down ten identities you carry, such as roles, places, languages, beliefs and passions. Notice which you mention first and which you nearly forgot.",
+          "Day three: Choose one person you tend to see through a single label. List three other things that are true of them. If you can, ask them about one of those things.",
+          "Day four: Reflect on your own season of life in Erikson's sense. What is the central question for you right now: belonging, love, care for others, or making peace with the past?",
+          "Day five: Notice a moment when one of your identities feels threatened. Pause before reacting, and remind yourself of the other threads that also make you who you are.",
+          "Day six: Run one small experiment toward a possible self you are curious about. Read an article in a new field, contact someone whose work interests you, or try a new skill for half an hour.",
+          "Day seven: Write a short paragraph telling the story of who you were last year and who you are becoming this year. Keep it kind, honest and open-ended. Carry this question through the months ahead: which part of me do I want to grow, and which label am I ready to hold more lightly?"
+        ]
+      ]
+    }
+  ]
+}
