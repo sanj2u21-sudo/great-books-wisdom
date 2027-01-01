@@ -1,0 +1,127 @@
+{
+ "date": "2027-01-02",
+ "cards": [
+  {
+   "title": "Decolonising the Mind: The Politics of Language in African Literature",
+   "author": "Ngũgĩ wa Thiong'o",
+   "origin": "Kenya",
+   "era": "1986",
+   "cat": "arts",
+   "learnings": [
+    "The language you dream in carries a whole world of memory, humour and values; losing it quietly shrinks who you are.",
+    "Stories told in a people's own tongue give them back the power to name their lives for themselves.",
+    "Respecting your mother tongue does not close you to the world; it gives you a firm place to stand while you explore."
+   ],
+   "try": "Call an elder today and ask them to teach you one saying or word from your family's first language, then use it once."
+  },
+  {
+   "title": "Reading Lolita in Tehran: A Memoir in Books",
+   "author": "Azar Nafisi",
+   "origin": "Iran/USA",
+   "era": "2003",
+   "cat": "learn",
+   "learnings": [
+    "Great novels train empathy, because they ask us to live for a while inside someone we would never otherwise understand.",
+    "Even when public life is narrowed, a small circle reading and talking honestly can keep the mind free.",
+    "Reading closely is a form of resistance against slogans, since real stories refuse to be simple."
+   ],
+   "try": "Invite one friend to read the same short story as you this week and set a time to talk about what surprised you."
+  },
+  {
+   "title": "Self-Help",
+   "author": "Samuel Smiles",
+   "origin": "Scotland/England",
+   "era": "1859",
+   "cat": "work",
+   "learnings": [
+    "Most lasting achievements come from patient, ordinary effort repeated daily, not from rare genius or lucky breaks.",
+    "Character is built in small duties done well when no one is watching or praising you.",
+    "The best help you can give others often begins by helping them grow their own strength and skill."
+   ],
+   "try": "Choose one task you have been putting off and give it twenty focused minutes before lunch, without waiting for motivation."
+  }
+ ],
+ "reads": [
+  {
+   "id": "faith-and-doubt-2027-01-02",
+   "cat": "mind",
+   "scene": "mind",
+   "title": "Two hands on one lamp",
+   "sub": "Faith and doubt through the Kalama Sutta, Pascal, Kierkegaard, William James, Tillich and Mother Teresa",
+   "books": [
+    "Kalama Sutta — The Buddha (trad.)",
+    "Pensées — Blaise Pascal",
+    "Fear and Trembling — Søren Kierkegaard",
+    "The Varieties of Religious Experience — William James",
+    "Dynamics of Faith — Paul Tillich",
+    "Come Be My Light — Mother Teresa (ed. Brian Kolodiejchuk)"
+   ],
+   "sections": [
+    [
+     "The question that visits everyone",
+     "At some point almost every thoughtful person meets doubt. It may arrive as a sharp question in a philosophy class, as a quiet emptiness during prayer, or as anger after a loss that no explanation can soften. Sometimes it is the believer who doubts; sometimes it is the sceptic who is surprised by a moment of longing or awe that reason cannot quite file away.",
+     "We often treat faith and doubt as rival teams: you must sign up for one and defend it against the other. The books in this read suggest something gentler and more interesting. Across cultures and centuries, serious seekers have described faith and doubt as partners in a single journey, each keeping the other honest. This is not a read about which beliefs are correct. It is about how to hold your deepest questions, whatever your answers, with courage, humility and care.",
+     "We will walk with six guides: the Buddha in a short discourse to a confused village, the French mathematician Blaise Pascal, the Danish thinker Søren Kierkegaard, the American psychologist William James, the theologian Paul Tillich, and Mother Teresa, whose private letters surprised the world."
+    ],
+    [
+     "The Kalama Sutta and the freedom to test",
+     "In an early Buddhist discourse, the Buddha arrives at Kesaputta, a town of the Kalama people. They tell him they are bewildered. Teacher after teacher has passed through, each praising his own doctrine and dismissing the others. Whom should they believe?",
+     "The Buddha's answer is remarkable for a religious teacher. He does not say, believe me instead. He tells them not to accept a teaching simply because it is traditional, written in scripture, cleverly argued, or spoken by someone they respect. Instead, they should look at what a teaching does when it is lived. If a way of thinking leads to greed, hatred, confusion and harm, set it down. If it leads to kindness, clarity and the wellbeing of others, take it up.",
+     "He then adds a kind of practical reassurance. A person who lives with a mind free of hostility and ill will is at peace now, whether or not there is any life beyond this one. The discourse does not ask the Kalamas to stop questioning. It gives their questioning a direction: test ideas in the laboratory of your own conduct, and judge them by their fruit. Doubt here is not a failure of devotion. It is the beginning of a mature and personal trust."
+    ],
+    [
+     "Pascal and the reasons of the heart",
+     "Blaise Pascal was one of the sharpest minds of seventeenth-century France, a pioneer of probability and the inventor of an early calculating machine. He also kept, sewn into his coat, a scrap of paper recording a night of intense religious experience in November 1654. After his death, friends gathered his notes for a book defending faith. They were published in 1670 as the Pensées, meaning thoughts.",
+     "The fragments are restless. Pascal describes human beings as poised between greatness and wretchedness: fragile as a reed, yet able to think about the universe that could crush them. He notices how much of life is spent on diversion, filling every hour with noise so that we never have to sit quietly with the big questions. He sees that reason alone cannot settle whether life has an ultimate meaning, and that the heart perceives some things in ways logic cannot fully map.",
+     "His famous wager is often misread as a cold bet. In context, it is addressed to someone who feels stuck: reason cannot prove either side, yet not choosing is itself a choice with consequences. Pascal invites that person to consider what is at stake and to act their way towards clarity. Whatever we make of his conclusion, his honesty is the gift. He admits the darkness, refuses easy comfort, and still insists that the question deserves a whole life's attention."
+    ],
+    [
+     "Kierkegaard and the leap",
+     "Two centuries later, Søren Kierkegaard published Fear and Trembling in 1843 under the playful pen name Johannes de Silentio. The book circles the ancient story of Abraham being asked to offer his son, and the narrator confesses that he cannot understand it. He can admire Abraham, but he cannot think his way into Abraham's trust.",
+     "Kierkegaard's point is aimed at his comfortable, churchgoing age, which treated faith as something everyone already had and could easily move beyond. He argues the opposite. Faith is not a simple starting point to be outgrown by cleverer ideas; it is a lifelong task that takes passion and inner struggle. He distinguishes a person who resigns himself to loss, bravely letting go of what he cannot have, from the person of faith, who lets go and yet somehow receives life back with joy.",
+     "One of his most striking images is that such a person might look entirely ordinary, like a shopkeeper walking home and looking forward to dinner. Faith, for Kierkegaard, is not a dramatic display. It is a quiet, continually renewed relationship, lived inside everyday life, and it cannot be handed over second-hand. No argument can make the leap for you."
+    ],
+    [
+     "William James and judging by fruits",
+     "In 1901 and 1902 William James gave the Gifford Lectures in Edinburgh, later published as The Varieties of Religious Experience. A psychologist and philosopher, he set out to study religion not through its official creeds but through the first-hand accounts of people whose lives had been changed by it.",
+     "James noticed two broad temperaments. Some people are naturally healthy-minded: cheerful, trusting, inclined to see goodness everywhere. Others are what he called sick souls, acutely aware of suffering and evil, who can find peace only after passing through despair. For these twice-born people, doubt and darkness are not side-issues; they are the road itself. James treats both temperaments with respect, and he admits that he himself had known deep melancholy.",
+     "His most useful principle is that we should judge spiritual experience by its fruits rather than by its roots. It matters less where an experience came from than what it produces: more courage, patience, generosity and steadiness, or more fear and cruelty. This gives believers and sceptics a shared, humane language. We may disagree about ultimate truth and still agree that a life which has grown kinder and braver has grown in something real."
+    ],
+    [
+     "Tillich and doubt inside faith",
+     "Paul Tillich, a German-American theologian who fled Nazi Germany, wrote Dynamics of Faith in 1957 as a short, clear book for general readers. He begins by defining faith not as believing things without evidence, but as being ultimately concerned: being gripped by whatever you treat as the deepest source of meaning in your life.",
+     "This definition changes everything about doubt. If faith is a whole-hearted concern for what is ultimate, and we are limited creatures, then uncertainty is always part of it. Tillich argues that serious doubt is not the opposite of faith; it is an element within faith. What faith requires is the courage to carry that uncertainty rather than pretend it away.",
+     "He also warns against a subtler danger than doubt, which he calls idolatry: giving ultimate devotion to something finite, such as a nation, a career, money, or even one's own rigid picture of God. When such things fail, as finite things do, the disappointment is shattering. Seen through Tillich's eyes, honest doubt can actually protect faith, by refusing to let anything smaller than the ultimate take its place."
+    ],
+    [
+     "Mother Teresa and the long darkness",
+     "For decades the world saw Mother Teresa as a figure of unshakeable confidence, serving the dying in the streets of Kolkata. When her private letters to spiritual advisers were published in 2007 as Come Be My Light, edited by Brian Kolodiejchuk, many readers were stunned. For close to fifty years she had described a painful inner darkness, a sense that the presence she had once felt so vividly had gone silent.",
+     "What is striking is not only the darkness but what she did with it. She kept going: rising early, caring for the sick, founding homes, smiling at visitors. A wise adviser helped her see that feeling absent was not the same as being abandoned, and that her darkness could connect her to the poor she served, who also felt unwanted. Over time she came to accept the night rather than fight it.",
+     "Her story offers comfort to anyone whose inner life feels dry. Emotion is not the measure of sincerity. One can be faithful to one's deepest values through seasons when they bring no warm feeling at all. Here faith looks less like certainty and more like loyalty: continuing to love and serve while the questions remain open."
+    ],
+    [
+     "What these guides share",
+     "Put side by side, these six voices sketch a surprising common ground. None of them treats doubt as shameful. The Buddha invites testing. Pascal confesses that reason runs out. Kierkegaard insists that real faith is hard and personal. James studies the sick soul with tenderness. Tillich places doubt inside faith. Mother Teresa lives a lifetime of questions while still serving.",
+     "They also share a concern with practice. Each in a different way shifts attention from winning arguments to how a person actually lives. This matters for believers and non-believers alike. Someone with a clear religious faith and someone with a secular sense of meaning both face the same underlying task: to hold their convictions firmly enough to act, and loosely enough to keep learning.",
+     "Perhaps the deepest shared insight is that certainty and trust are different. Certainty wants the question closed. Trust can live with the question open, and still take the next step."
+    ],
+    [
+     "Common misunderstandings and traps",
+     "The first trap is thinking that doubt means you have failed. Many sincere people hide their questions out of fear or embarrassment, which leaves them lonely. Every guide here suggests that honest questions are a sign of seriousness, not weakness.",
+     "The second trap is the opposite: treating doubt as automatically smarter than faith. Cynicism can be its own lazy certainty. James and Pascal both show that refusing to commit to anything is also a choice, and not always a wise one.",
+     "A third trap is confusing faith with feeling. Warm spiritual emotions come and go. Mother Teresa's life shows that dryness is not evidence of insincerity, and that steady action can carry us through flat seasons.",
+     "A fourth trap is using faith, or reason, to win rather than to understand. When convictions become weapons for proving others wrong, they harden into what Tillich called idolatry. The Kalama test is a good corrective: does this way of thinking make me kinder, calmer and more truthful, or more anxious and harsh?",
+     "A final trap is trying to settle everything alone and at once. Big questions are usually worked through over years, and in conversation with others. Patience is part of the path."
+    ],
+    [
+     "Questions and a gentle practice to carry",
+     "For the coming week, try a simple daily practice. Each morning, take five quiet minutes. Notice one question about meaning, purpose or faith that is genuinely alive for you, without rushing to answer it. You might simply name it to yourself and let it sit.",
+     "During the day, apply the Kalama and James test to one belief you hold strongly. Ask what fruit it bears in your behaviour today. Does it make you more patient, generous and honest? If it does, let that strengthen your trust. If it does not, get curious about why.",
+     "In the evening, write two lines: one thing you feel sure of, and one thing you are still unsure about. Over seven days you will see that both lists can coexist without crisis.",
+     "Questions to carry: What, in Tillich's sense, is my ultimate concern, and is it worthy of that place? When have I kept faith with my values even when I felt nothing? Whom could I talk with honestly about my doubts, and whose doubts could I listen to without trying to fix them?",
+     "Faith and doubt are not enemies to be chosen between. Held with care, they become two hands holding the same lamp, and by their light you can keep walking."
+    ]
+   ]
+  }
+ ]
+}
